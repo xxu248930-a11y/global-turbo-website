@@ -178,6 +178,25 @@
     "description": "2835040, 3790293, 3790294, 4033239, 403323900, 403323900H, 4033239H 44444444 "
   },
   {
+    "name": "Brand New Mitsubishi Turbochargers – Special Offer Turbocharger for Mitsubishi Generator Sets (Model: TD13-47B) 49182-010",
+    "brand": "brands/mitsubishi.json",
+    "category": "categories/turbocharger.json",
+    "model": " TD13-47B",
+    "oem": "49182-01040",
+    "image": "/media/3-3.png",
+    "images": [
+      "/media/1-4.png",
+      "/media/4-1.png",
+      "/media/7-1.png",
+      "/media/9-3.png",
+      "/media/A_preview 拷贝-2.png"
+    ],
+    "whatsapp": "8617377554610",
+    "oem_numbers": [
+      "E30498"
+    ]
+  },
+  {
     "name": "Brand new Iveco Daily 3.0d F1CE3481L twin-turbocharger (part numbers: 5801928238, 5801733487)",
     "brand": "brands/borgwarner.json",
     "category": "categories/turbocharger.json",
