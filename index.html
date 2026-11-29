@@ -1,3 +1,6 @@
+抱歉，刚才确实没把代码贴出来。下面是完整的 `index.html`。请复制代码块全部内容，替换 Pages CMS 中原来的 `index.html`：
+
+```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -216,7 +219,7 @@ async function loadCategories() {
 
 function productDetailUrl(product) {
   const type = safeText(product.type || product.product_type || "general-product");
-  const name = safeText(product.name || product.title, "Product");
+  const name = safeText(product.name || product.title || product.model, "Product");
   return "/product-details.html?type=" + encodeURIComponent(type) + "&name=" + encodeURIComponent(name);
 }
 
@@ -232,8 +235,8 @@ async function loadFeaturedProducts() {
       container.innerHTML = '<div class="empty">New featured products coming soon.</div>';
       return;
     }
-    products.slice(0, 6).forEach(product => {
-      const name = safeText(product.name || product.title, "Product");
+    products.forEach(product => {
+      const name = safeText(product.name || product.title || product.model, "Product");
       const card = document.createElement("article");
       card.className = "product reveal";
       const image = document.createElement("img");
@@ -296,3 +299,4 @@ observeReveals();
 <script src="/image-adjust.js" defer></script>
 </body>
 </html>
+```
