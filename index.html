@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -5,294 +6,275 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Global Turbo & Engine Parts Supplier</title>
 <meta name="description" content="Genuine turbochargers, Cummins engines and diesel engine parts supplier. Worldwide export and WhatsApp inquiries.">
+
 <style>
-:root{--red:#e32630;--ink:#17202b;--muted:#657181;--line:#e8edf2;--bg:#f5f7fa;--white:#fff}
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6}
-a{text-decoration:none}
-header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.96);backdrop-filter:blur(12px);border-bottom:1px solid var(--line);padding:15px 6%;display:flex;align-items:center;justify-content:space-between;gap:20px}
-.logo{font-size:22px;font-weight:800;letter-spacing:.5px;color:var(--ink)}
-.logo span{color:var(--red)}
-nav{display:flex;gap:26px;flex-wrap:wrap}
-nav a{font-size:14px;font-weight:700;color:#354152;transition:color .2s}
-nav a:hover{color:var(--red)}
-.hero{position:relative;overflow:hidden;min-height:480px;padding:88px 7%;display:grid;grid-template-columns:1.2fr .8fr;align-items:center;gap:30px;color:white;background:radial-gradient(circle at 78% 48%,rgba(227,38,48,.25),transparent 28%),linear-gradient(120deg,#111b29,#263748 65%,#182331)}
-.hero:before{content:"";position:absolute;width:430px;height:430px;border:1px solid rgba(255,255,255,.13);border-radius:50%;right:8%;top:50%;transform:translateY(-50%);box-shadow:0 0 0 35px rgba(255,255,255,.025),0 0 0 75px rgba(255,255,255,.02)}
-.hero-copy{position:relative;z-index:1;max-width:720px}
-.eyebrow{display:inline-block;color:#ffb7bb;font-size:12px;font-weight:800;letter-spacing:2px;text-transform:uppercase;margin-bottom:17px}
-.hero h1{font-size:clamp(34px,5vw,58px);line-height:1.1;letter-spacing:-1.4px}
-.hero p{max-width:650px;color:#d5dde6;font-size:17px;margin:22px 0 26px}
-.btn{display:inline-flex;align-items:center;justify-content:center;background:var(--red);color:white;padding:13px 22px;border-radius:5px;font-weight:700;font-size:14px;margin:5px 9px 5px 0;transition:transform .2s,background .2s}
-.btn:hover{background:#c91d27;transform:translateY(-2px)}
-.btn.outline{background:transparent;border:1px solid rgba(255,255,255,.5)}
-.btn.outline:hover{background:rgba(255,255,255,.1)}
-.hero-art{position:relative;z-index:1;display:flex;justify-content:center;align-items:center;min-height:290px}
-.orbit{width:min(300px,70vw);aspect-ratio:1;border:1px solid rgba(255,255,255,.28);border-radius:50%;display:grid;place-items:center;position:relative;animation:spin 28s linear infinite}
-.orbit:before,.orbit:after{content:"";position:absolute;border:1px solid rgba(255,255,255,.16);border-radius:50%}
-.orbit:before{inset:24px}.orbit:after{inset:52px}
-.core{width:112px;height:112px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(145deg,#f0444d,#9f1721);box-shadow:0 0 55px rgba(227,38,48,.45);font-size:36px;font-weight:900;animation:spin 28s linear infinite reverse}
-.dot{position:absolute;width:13px;height:13px;border-radius:50%;background:#ff5962;box-shadow:0 0 18px #ff5962}
-.dot.one{top:18%;left:18%}.dot.two{right:8%;top:48%;background:#fff}.dot.three{bottom:13%;left:35%;width:8px;height:8px}
-@keyframes spin{to{transform:rotate(360deg)}}
-section{padding:68px 6%}
-.section-title{text-align:center;margin:0 auto 34px;max-width:720px}
-.section-title .eyebrow{color:var(--red);margin-bottom:8px}
-.section-title h2{font-size:clamp(25px,3vw,34px);line-height:1.2;color:var(--ink)}
-.section-title p{color:var(--muted);margin-top:10px;font-size:15px}
-.categories{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
-.category{display:block;background:var(--white);border:1px solid var(--line);border-radius:12px;overflow:hidden;color:inherit;box-shadow:0 5px 20px rgba(23,32,43,.035);transition:transform .25s,box-shadow .25s}
-.category:hover{transform:translateY(-5px);box-shadow:0 14px 30px rgba(23,32,43,.1)}
-.category img{display:block;width:100%;height:190px;object-fit:cover;background:#edf1f5}
-.category-body{padding:18px 19px 20px}
-.category h3{font-size:18px;margin-bottom:5px}
-.category p{font-size:13px;color:var(--muted)}
-.products{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:22px}
-.product{background:white;border:1px solid var(--line);border-radius:12px;overflow:hidden;box-shadow:0 5px 20px rgba(23,32,43,.04);transition:transform .25s,box-shadow .25s}
-.product:hover{transform:translateY(-5px);box-shadow:0 14px 30px rgba(23,32,43,.1)}
-.product img{width:100%;height:230px;display:block;object-fit:contain;background:#fff;padding:10px}
-.product-info{padding:17px;border-top:1px solid #f0f2f5}
-.product-info h3{font-size:17px;margin-bottom:7px}
-.product-info p{font-size:13px;color:var(--muted);margin:4px 0}
-.product-actions{display:flex;gap:10px;margin-top:14px}
-.product-actions a{font-size:13px;font-weight:700;color:var(--red)}
-.empty{grid-column:1/-1;text-align:center;color:var(--muted);padding:30px;background:white;border-radius:10px}
-.about{background:#172331;color:white}
-.about .section-title h2{color:white}
-.about p{max-width:900px;margin:0 auto;color:#d2dbe5;text-align:center;font-size:16px}
-.features{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;max-width:950px;margin:35px auto 0}
-.feature{padding:20px;border:1px solid rgba(255,255,255,.15);border-radius:10px;text-align:center}
-.feature strong{display:block;color:white;font-size:15px;margin-bottom:5px}
-.feature span{font-size:13px;color:#c5cfda}
-.contact{text-align:center;background:#fff}
-.contact .section-title{margin-bottom:20px}
-footer{background:#101923;color:#aeb9c5;text-align:center;padding:25px 6%;font-size:13px}
-.reveal{opacity:0;transform:translateY(18px);transition:opacity .65s ease,transform .65s ease}
-.reveal.visible{opacity:1;transform:none}
-@media(max-width:760px){header{padding:13px 5%;align-items:flex-start;flex-direction:column;gap:9px}nav{gap:17px}nav a{font-size:13px}.hero{grid-template-columns:1fr;padding:65px 6% 50px;min-height:0}.hero-art{min-height:230px}.orbit{width:220px}.core{width:85px;height:85px;font-size:28px}.hero h1{font-size:37px}.hero p{font-size:15px}section{padding:52px 5%}.category img{height:125px}.product img{height:160px}.features{grid-template-columns:1fr}}
-@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+body{font-family:Arial,sans-serif;color:#222;background:#f7f7f7;line-height:1.6}
+header{background:#171717;color:white;padding:20px 6%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:15px}
+.logo{font-size:21px;font-weight:bold}
+.logo span{color:#e52b32}
+nav a{color:white;text-decoration:none;margin-left:20px;font-size:14px}
+.hero{background:linear-gradient(120deg,#171717,#4a1719);color:white;padding:85px 7%;text-align:left}
+.hero h1{font-size:clamp(32px,5vw,52px);max-width:750px;line-height:1.15}
+.hero p{margin:20px 0;color:#ddd;font-size:17px;max-width:650px}
+.btn{display:inline-block;background:#df2932;color:white;padding:13px 23px;text-decoration:none;border-radius:5px;font-weight:bold;margin-top:12px}
+section{padding:55px 6%}
+.section-title{text-align:center;margin-bottom:30px}
+.section-title h2{font-size:30px}
+.section-title p{color:#777;margin-top:8px}
+.categories{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:18px}
+.category{background:white;border-radius:8px;border:1px solid #eee;overflow:hidden;display:block;color:inherit;text-decoration:none;transition:transform .2s,box-shadow .2s}
+.category:hover{transform:translateY(-3px);box-shadow:0 5px 18px rgba(0,0,0,.08)}
+.category img{width:100%;height:160px;object-fit:cover;display:block}
+.category-info{padding:25px}
+.category h3{margin-bottom:8px;color:#b51e27}
+.category p{color:#666;font-size:14px}
+.products{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:22px}
+.product{background:white;border-radius:8px;overflow:hidden;border:1px solid #eee}
+.product img{width:100%;height:210px;object-fit:cover;background:#eee}
+.product-info{padding:18px}
+.product-info h3{font-size:18px;margin-bottom:8px}
+.product-info p{font-size:14px;color:#666;margin-bottom:8px}
+.product-info a{color:#c5222c;font-weight:bold;text-decoration:none}
+.about{background:#202020;color:white}
+.about p{max-width:850px;margin:15px auto;color:#ddd;text-align:center}
+.contact{text-align:center;background:#f0f0f0}
+footer{background:#151515;color:#bbb;text-align:center;padding:25px;font-size:13px}
+.empty{grid-column:1/-1;text-align:center;color:#777;padding:30px}
+
+@media(max-width:600px){
+header{display:block}
+nav{margin-top:15px}
+nav a{margin:0 12px 0 0}
+.hero{padding:60px 6%}
+}
+
+#featured-products{padding:50px 20px}
+#featured-products .featured-grid{
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:24px;
+  max-width:1200px;
+  margin:0 auto;
+}
+#featured-products .featured-card{
+  background:#fff;
+  border:1px solid #eee;
+  border-radius:10px;
+  overflow:hidden;
+  padding:14px;
+  text-align:center;
+}
+#featured-products .featured-card img{
+  width:100%;
+  height:220px;
+  object-fit:cover;
+  object-position:center;
+  display:block;
+  margin:0 auto 12px;
+  border-radius:8px;
+}
+#featured-products .featured-card h3{font-size:17px;margin:8px 0}
+#featured-products .featured-card a{color:#c5222c;font-weight:bold;text-decoration:none}
+@media(max-width:768px){
+  #featured-products .featured-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+  #featured-products .featured-card img{height:140px}
+}
 </style>
 </head>
+
 <body>
+
 <header>
-  <a class="logo" href="/">GLOBAL <span>TURBO</span></a>
+  <div class="logo">GLOBAL <span>TURBO</span></div>
   <nav>
-    <a href="/">Home</a>
-    <a href="/all-products.html">All Products</a>
-    <a href="#about">About Us</a>
-    <a href="#contact">Contact Us</a>
+    <a href=" ">Home</a >
+    <a href="all-products.html">All Products</a >
+    <a href="about.html">About Us</a >
+    <a href="https://wa.me/8617377554610" target="_blank" rel="noopener">Contact Us</a >
   </nav>
 </header>
 
-<main>
-  <section class="hero" id="home">
-    <div class="hero-copy">
-      <span class="eyebrow">Global Export · OEM & Aftermarket</span>
-      <h1>Genuine Turbochargers & Diesel Engine Parts Supplier</h1>
-      <p>Professional supplier of Cummins engines, Holset turbochargers and industrial engine parts. Factory-direct sourcing, stock support and worldwide shipping for global customers.</p>
-      <a class="btn" href="#homepage-category-list">Explore Products</a>
-      <a class="btn outline" href="#contact">Request a Quote</a>
-    </div>
-    <div class="hero-art" aria-hidden="true">
-      <div class="orbit"><span class="dot one"></span><span class="dot two"></span><span class="dot three"></span><div class="core">GT</div></div>
-    </div>
-  </section>
+<div class="hero" id="home">
+  <h1>Genuine Turbochargers & Diesel Engine Parts Supplier</h1>
+  <p>Professional supplier of Cummins engines, Holset turbochargers and industrial engine parts. Worldwide export support and reliable service.</p >
+  <a class="btn" href="#featured-products">Explore Products</a >
+  <a class="btn" href="#contact">Contact Us</a >
+</div>
 
-  <section id="categories">
-    <div class="section-title reveal">
-      <span class="eyebrow">What We Supply</span>
-      <h2>Our Product Categories</h2>
-      <p>Parts and solutions for diesel engines, turbocharging systems and industrial applications.</p>
-    </div>
-    <div class="categories" id="homepage-category-list">
-      <div class="empty">Loading categories...</div>
-    </div>
-  </section>
+<section>
+  <div class="section-title">
+    <h2>Our Product Categories</h2>
+    <p>Parts and solutions for diesel engines and industrial applications</p >
+  </div>
 
-  <section id="products">
-    <div class="section-title reveal">
-      <span class="eyebrow">Selected Products</span>
-      <h2>Featured Products</h2>
-      <p>Explore selected products. Contact us for availability, specifications and quotations.</p>
-    </div>
-    <div class="products" id="featured-product-list">
-      <div class="empty">Loading products...</div>
-    </div>
-  </section>
+  <div class="categories" id="homepage-category-list">
+    <div class="empty">Loading product categories...</div>
+  </div>
+</section>
 
-  <section class="about" id="about">
-    <div class="section-title reveal">
-      <span class="eyebrow">About Us</span>
-      <h2>About Our Company</h2>
-    </div>
-    <p class="reveal">We focus on the export of genuine turbochargers, Cummins diesel engines and engine parts. We support international customers with product sourcing, professional service and worldwide shipping.</p>
-    <div class="features reveal">
-      <div class="feature"><strong>OEM & Aftermarket</strong><span>Parts sourcing for different requirements</span></div>
-      <div class="feature"><strong>Stock Available</strong><span>Efficient product and order support</span></div>
-      <div class="feature"><strong>Worldwide Shipping</strong><span>Export service for global customers</span></div>
-    </div>
-  </section>
+<section id="featured-products">
+  <div class="section-title">
+    <h2>Featured Products</h2>
+    <p>Our Selected Original Turbochargers & Engines</p >
+  </div>
 
-  <section class="contact" id="contact">
-    <div class="section-title reveal">
-      <span class="eyebrow">Talk to Our Team</span>
-      <h2>Request a Quote</h2>
-      <p>Send us your part number, engine model and required quantity. Our team will help you check the details.</p>
-      <a class="btn" id="main-whatsapp" href="https://wa.me/8617377554610" target="_blank" rel="noopener">Contact Us on WhatsApp</a>
-    </div>
-  </section>
-</main>
+  <div class="featured-grid" id="featured-product-list">
+    <div class="empty">Featured products coming soon.</div>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <div class="section-title">
+    <h2>About Our Company</h2>
+  </div>
+  <p>We focus on the export of genuine turbochargers, Cummins diesel engines and engine parts. We support international customers with product sourcing, professional service and worldwide shipping.</p >
+</section>
+
+<section class="contact" id="contact">
+  <div class="section-title">
+    <h2>Request a Quote</h2>
+    <p>Send us your part number, engine model and required quantity.</p >
+    <a class="btn" id="main-whatsapp" href="https://wa.me/8617377554610" target="_blank" rel="noopener">Contact Us on WhatsApp</a >
+  </div>
+</section>
+
 <footer>© 2026 Global Turbo & Engine Parts Supplier. All Rights Reserved.</footer>
 
 <script>
-const WHATSAPP_NUMBER = "8617377554610";
+const CATEGORY_FALLBACK_URLS = {
+  "turbochargers": "turbochargers.html",
+  "cummins-engines": "cummins/cummins.html",
+  "engine-parts": "engine-parts.html",
+  "machinery-parts": "machinery-parts/machinery-parts.html"
+};
 
-function whatsappLink(productName) {
-  const message = "Hello, I would like to inquire about: " + (productName || "your products");
-  return "https://wa.me/" + WHATSAPP_NUMBER + "?text=" + encodeURIComponent(message);
+function showCategoryError(message) {
+  document.getElementById("homepage-category-list").innerHTML =
+    '<div class="empty">' + message + '</div>';
 }
 
-function safeText(value, fallback = "") {
-  return value === undefined || value === null ? fallback : String(value);
-}
+fetch("/homepage-categories-index.json")
+  .then(response => {
+    if (!response.ok) {
+      throw new Error("Homepage category index not found");
+    }
+    return response.json();
+  })
+  .then(categories => {
+    const list = document.getElementById("homepage-category-list");
+    list.innerHTML = "";
 
-function categoryUrl(category) {
-  const slug = safeText(category.slug || category.name || category.title).toLowerCase().trim();
-  const file = safeText(category.file || category.category_file || category.url);
-  if (file && /^(https?:|\/|[a-z0-9_-]+\.html)/i.test(file)) return file;
-  if (slug.includes("turbo")) return "/turbochargers.html";
-  if (slug.includes("cummins") || slug.includes("engine")) {
-    if (slug.includes("part")) return "/engine-parts.html";
-    if (slug.includes("cummins")) return "/cummins/cummins.html";
-  }
-  if (slug.includes("machinery") || slug.includes("construction")) return "/machinery-parts/machinery-parts.html";
-  return "/category.html?slug=" + encodeURIComponent(category.slug || category.name || "");
-}
-
-function categoryImage(category) {
-  return category.image || category.cover || category.thumbnail || "";
-}
-
-async function loadCategories() {
-  const container = document.getElementById("homepage-category-list");
-  try {
-    const response = await fetch("/homepage-categories-index.json", {cache:"no-store"});
-    if (!response.ok) throw new Error("Category index unavailable");
-    let categories = await response.json();
-    if (!Array.isArray(categories)) categories = categories ? [categories] : [];
-    container.innerHTML = "";
-    if (!categories.length) {
-      container.innerHTML = '<div class="empty">Product categories will be displayed here soon.</div>';
+    if (!Array.isArray(categories) || categories.length === 0) {
+      showCategoryError("No product categories available.");
       return;
     }
+
+    categories.sort((a, b) => {
+      return Number(a.sort_order || 999) - Number(b.sort_order || 999);
+    });
+
     categories.forEach(category => {
-      const name = safeText(category.name || category.title, "Product Category");
+      const slug = String(category.slug || "").trim();
+      const name = String(category.name || "").trim();
+
+      if (!name || !slug) return;
+
       const link = document.createElement("a");
-      link.className = "category reveal";
-      link.href = categoryUrl(category);
-      const image = categoryImage(category);
-      if (image) {
+      link.className = "category";
+
+      const configuredUrl = String(category.page_url || "").trim();
+
+      link.href =
+        configuredUrl ||
+        CATEGORY_FALLBACK_URLS[slug] ||
+        ("category.html?slug=" + encodeURIComponent(slug));
+
+      const imagePath = String(category.image || "").trim();
+
+      if (imagePath) {
         const img = document.createElement("img");
-        img.src = image;
+        img.src = imagePath;
         img.alt = name;
         img.loading = "lazy";
+        img.onerror = function() {
+          this.remove();
+        };
         link.appendChild(img);
       }
-      const body = document.createElement("div");
-      body.className = "category-body";
+
+      const info = document.createElement("div");
+      info.className = "category-info";
+
       const title = document.createElement("h3");
       title.textContent = name;
-      const desc = document.createElement("p");
-      desc.textContent = safeText(category.description, "Explore our products and parts.");
-      body.append(title, desc);
-      link.appendChild(body);
-      container.appendChild(link);
+
+      const description = document.createElement("p");
+      description.textContent = category.description || "";
+
+      info.append(title, description);
+      link.appendChild(info);
+      list.appendChild(link);
     });
-    observeReveals();
-  } catch (error) {
-    container.innerHTML = '<div class="empty">Product categories are being updated. Please check back soon.</div>';
-  }
-}
 
-function productDetailUrl(product) {
-  const type = safeText(product.type || product.product_type || "general-product");
-  const name = safeText(product.name || product.title, "Product");
-  return "/product-details.html?type=" + encodeURIComponent(type) + "&name=" + encodeURIComponent(name);
-}
+    if (!list.children.length) {
+      showCategoryError("No valid product categories available.");
+    }
+  })
+  .catch(error => {
+    console.error("Homepage categories loading error:", error);
+    showCategoryError("Product categories are temporarily unavailable.");
+  });
 
-async function loadFeaturedProducts() {
-  const container = document.getElementById("featured-product-list");
-  try {
-    const response = await fetch("/featured-products.json", {cache:"no-store"});
-    if (!response.ok) throw new Error("Featured product list unavailable");
-    let products = await response.json();
-    if (!Array.isArray(products)) products = products ? [products] : [];
-    container.innerHTML = "";
-    if (!products.length) {
-      container.innerHTML = '<div class="empty">New featured products coming soon.</div>';
+fetch("/featured-products.json")
+  .then(response => {
+    if (!response.ok) {
+      throw new Error("Featured products not found");
+    }
+    return response.json();
+  })
+  .then(products => {
+    const list = document.getElementById("featured-product-list");
+    list.innerHTML = "";
+
+    if (!Array.isArray(products) || products.length === 0) {
+      list.innerHTML =
+        '<div class="empty">Featured products coming soon.</div>';
       return;
     }
+
     products.slice(0, 6).forEach(product => {
-      const name = safeText(product.name || product.title, "Product");
-      const card = document.createElement("article");
-      card.className = "product reveal";
-      const image = document.createElement("img");
-      image.src = product.image || (Array.isArray(product.images) ? product.images[0] : "") || "";
-      image.alt = name;
-      image.loading = "lazy";
-      const info = document.createElement("div");
-      info.className = "product-info";
+      const card = document.createElement("div");
+      card.className = "featured-card";
+
+      const link = document.createElement("a");
+      link.href = "turbochargers.html";
+      link.className = "featured-link";
+
+      const img = document.createElement("img");
+      img.src = product.image || "";
+      img.alt = product.model || "Product";
+      img.onerror = function() {
+        this.style.display = "none";
+      };
+
       const title = document.createElement("h3");
-      title.textContent = name;
-      const number = document.createElement("p");
-      number.textContent = "Part Number: " + safeText(product.oem || product.part_number, "Contact us");
-      const actions = document.createElement("div");
-      actions.className = "product-actions";
-      const details = document.createElement("a");
-      details.href = productDetailUrl(product);
-      details.textContent = "Details →";
-      const quote = document.createElement("a");
-      quote.href = whatsappLink(name);
-      quote.target = "_blank";
-      quote.rel = "noopener";
-      quote.textContent = "Get a Quote";
-      actions.append(details, quote);
-      info.append(title, number, actions);
-      card.append(image, info);
-      container.appendChild(card);
+      title.textContent = product.model || "Product";
+
+      link.append(img, title);
+      card.appendChild(link);
+      list.appendChild(card);
     });
-    observeReveals();
-  } catch (error) {
-    container.innerHTML = '<div class="empty">Featured products will be displayed here soon.</div>';
-  }
-}
-
-let revealObserver;
-function observeReveals() {
-  const items = document.querySelectorAll(".reveal:not(.visible)");
-  if (!("IntersectionObserver" in window)) {
-    items.forEach(item => item.classList.add("visible"));
-    return;
-  }
-  if (!revealObserver) {
-    revealObserver = new IntersectionObserver(entries => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting) {
-          entry.target.classList.add("visible");
-          revealObserver.unobserve(entry.target);
-        }
-      });
-    }, {threshold:0.12});
-  }
-  items.forEach(item => revealObserver.observe(item));
-}
-
-document.getElementById("main-whatsapp").href = whatsappLink("product inquiry");
-loadCategories();
-loadFeaturedProducts();
-observeReveals();
+  })
+  .catch(error => {
+    console.error("Featured products loading error:", error);
+    document.getElementById("featured-product-list").innerHTML =
+      '<div class="empty">Featured products are temporarily unavailable.</div>';
+  });
 </script>
+
 <script src="/watermark.js" defer></script>
 <script src="/image-adjust.js" defer></script>
+
 </body>
 </html>
