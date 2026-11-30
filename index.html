@@ -239,7 +239,7 @@ async function loadFeaturedProducts() {
       container.innerHTML = '<div class="empty">New featured products coming soon.</div>';
       return;
     }
-    products.forEach(product => {
+    products.forEach((product, index) => {
       const name = safeText(product.name || product.title || product.model, "Product");
       const card = document.createElement("article");
       card.className = "product reveal";
@@ -256,7 +256,7 @@ async function loadFeaturedProducts() {
       const actions = document.createElement("div");
       actions.className = "product-actions";
       const details = document.createElement("a");
-      details.href = productDetailUrl(product);
+      details.href = index >= 6 ? "/cummins/cummins.html" : productDetailUrl(product);
       details.textContent = "Details →";
       const quote = document.createElement("a");
       quote.href = whatsappLink(name);
@@ -303,6 +303,7 @@ observeReveals();
 <script src="/image-adjust.js" defer></script>
 </body>
 </html>
+
 
 
 
