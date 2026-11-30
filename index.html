@@ -224,9 +224,7 @@ async function loadCategories() {
 }
 
 function productDetailUrl(product) {
-  const type = safeText(product.type || product.product_type || "general-product");
-  const name = safeText(product.name || product.title || product.model, "Product");
-  return "/product-details.html?type=" + encodeURIComponent(type) + "&name=" + encodeURIComponent(name);
+  return "/cummins/cummins.html";
 }
 
 async function loadFeaturedProducts() {
@@ -305,6 +303,7 @@ observeReveals();
 <script src="/image-adjust.js" defer></script>
 </body>
 </html>
+
 
 
 
