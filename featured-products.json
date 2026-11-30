@@ -24,11 +24,27 @@
     "image": "/media/微信图片_20261122170128_4222_4-1.png"
   },
   {
-    "model": "125555",
-    "image": "/media/1-7.png"
+    "model": "QSL/QSB/QSM/QSK",
+    "image": "/media/qsk1.png"
   },
   {
-    "model": "15566545",
-    "image": "/media/3-6.png"
+    "model": "Z Series (ISZ)",
+    "image": "/media/z1.png"
+  },
+  {
+    "model": "D Series (ISD) ISD4.5...",
+    "image": "/media/D1.png"
+  },
+  {
+    "model": "B Series 6BT/6BTA5.9..",
+    "image": "/media/b1.png"
+  },
+  {
+    "model": "Z Series (ISZ)...",
+    "image": "/media/isz1.png"
+  },
+  {
+    "model": "F/B/C/L/G/M/X/K/N..",
+    "image": "/media/qt.png"
   }
 ]
