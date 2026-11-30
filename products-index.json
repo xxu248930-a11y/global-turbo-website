@@ -244,6 +244,26 @@
     "description": "Brand new, original OEM BorgWarner R2S compound turbocharger assembly for 3.0L engines (FIAT-IVECO/Mitsubishi Fuso). Compatible with IVECO/LDV commercial vehicles equipped with F1C engines, as well as Isuzu and Mitsubishi applications.\n\n3.0L Twin-Turbocharger\n\nOEM Part Number: 5801928238\n\nPart Numbers: 53039700498\n\n```\n      53039700169\n```\n\n"
   },
   {
+    "name": "10009980331 BI-TURBO R2S (B01V + B03) VOLVO XC90 (ENGINE VED4 HP) 2.OLTR",
+    "brand": "brands/garrett.json",
+    "category": "categories/turbocharger.json",
+    "model": "B01V",
+    "image": "/media/1-8.png",
+    "images": [
+      "/media/3-7.png",
+      "/media/6-3.png",
+      "/media/2-1.png",
+      "/media/7-4.png",
+      "/media/4-3.png",
+      "/media/5-2.png"
+    ],
+    "whatsapp": "8617377554610",
+    "oem_numbers": [
+      "10009700111 10009700150 10009700162 10009700178 10009700218 10009700331 10009880331"
+    ],
+    "description": "1000998033110009880178\n\n10009700111 10009700150 10009700162 10009700178 10009700218 10009700331 10009880331\n\n50689818 31293653 31431983 31441451\n\n31459963 31492976 36011536 36050836 36050835 36010080\n\nTC high pressure stage R2S 16389700021 16389700015\n\nTC low pressure stage R2S 16389700022 16389700041 18539700071\n\nPojazd:Volvo XC60, XC90, S90, V90, S60, V60"
+  },
+  {
     "name": "1118010-13A2 Jqp53 turbocharger Turbine for Changan CS95",
     "brand": "brands/garrett.json",
     "category": "categories/turbocharger.json",
