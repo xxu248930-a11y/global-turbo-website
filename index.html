@@ -256,7 +256,7 @@ async function loadFeaturedProducts() {
       const actions = document.createElement("div");
       actions.className = "product-actions";
       const details = document.createElement("a");
-      details.href = index >= 6 ? "/cummins/cummins.html" : productDetailUrl(product);
+      details.href = index < 6 ? "/turbochargers.html" : "/cummins/cummins.html";
       details.textContent = "Details →";
       const quote = document.createElement("a");
       quote.href = whatsappLink(name);
@@ -303,6 +303,7 @@ observeReveals();
 <script src="/image-adjust.js" defer></script>
 </body>
 </html>
+
 
 
 
