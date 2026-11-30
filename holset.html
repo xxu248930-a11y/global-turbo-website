@@ -1,18 +1,21 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Holset Turbochargers | Global Turbo Supplier</title>
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg?v=2">
+
   <style>
     * { box-sizing: border-box; }
+
     body {
       margin: 0;
       font-family: Arial, sans-serif;
       background: #f7f7f7;
       color: #222;
     }
+
     header {
       background: #171717;
       color: white;
@@ -23,27 +26,33 @@
       flex-wrap: wrap;
       gap: 12px;
     }
+
     header a {
       color: white;
       text-decoration: none;
       margin-left: 15px;
     }
+
     .container {
       max-width: 1100px;
       margin: 45px auto;
       padding: 0 20px;
     }
+
     h1 { text-align: center; }
+
     .intro {
       text-align: center;
       color: #666;
       margin-bottom: 35px;
     }
+
     .products {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
       gap: 22px;
     }
+
     .product {
       background: white;
       border: 1px solid #eee;
@@ -51,8 +60,10 @@
       padding: 20px;
       text-align: center;
     }
+
     .product h2 { color: #b82027; }
     .product p { color: #666; }
+
     .contact {
       display: inline-block;
       background: #b82027;
@@ -62,174 +73,171 @@
       border-radius: 5px;
       margin-top: 10px;
     }
+
     footer {
       text-align: center;
       padding: 25px;
       color: #777;
     }
+
+    .product-gallery {
+      position: relative;
+      width: 100%;
+      height: 260px;
+      background: #fff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      touch-action: pan-y;
+    }
+
+    .gallery-image {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+    }
+
+    .gallery-prev,
+    .gallery-next {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      background: rgba(0, 0, 0, 0.65);
+      color: white;
+      border: none;
+      padding: 10px 14px;
+      cursor: pointer;
+      z-index: 2;
+    }
+
+    .gallery-prev { left: 10px; }
+    .gallery-next { right: 10px; }
   </style>
-  <style>
-.product-gallery {
-  position: relative;
-  width: 100%;
-  height: 260px;
-  background: #fff;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  overflow: hidden;
-  touch-action: pan-y;
-}
-
-.gallery-image {
-  width: 100%;
-  height: 100%;
-  object-fit: contain;
-}
-
-.gallery-prev,
-.gallery-next {
-  position: absolute;
-  top: 50%;
-  transform: translateY(-50%);
-  background: rgba(0,0,0,0.65);
-  color: white;
-  border: none;
-  padding: 10px 14px;
-  cursor: pointer;
-  z-index: 2;
-}
-
-.gallery-prev {
-  left: 10px;
-}
-
-.gallery-next {
-  right: 10px;
-}
-</style>
 </head>
+
 <body>
   <header>
     <strong>GLOBAL TURBO SUPPLIER</strong>
     <nav>
-      <a href="index.html">Home</a >
-      <a href="turbochargers.html">Brands</a >
-     <a href="https://wa.me/8617377554610" target="_blank" rel="noopener">Contact Us</a >
+      <a href="index.html">Home</a>
+      <a href="turbochargers.html">Brands</a>
+      <a href="index.html#contact">Contact Us</a>
     </nav>
   </header>
 
   <main class="container">
     <h1>Holset Turbochargers</h1>
-    <p class="intro">Genuine Holset turbochargers and replacement parts.</p >
+    <p class="intro">Genuine Holset turbochargers and replacement parts.</p>
 
     <div class="products">
       <div class="product">
-        <h2>Holset HX35</h2> 
-        
-<div class="product-gallery">
-  <button class="gallery-prev" onclick="changeImage(this, -1)">❮</button>
+        <h2>Holset HX35</h2>
 
-  <img
-    src="/media/微信图片_20260903154321_3010_4.jpg"
-    alt="Holset HX35 Turbocharger"
-    class="gallery-image"
-  >
+        <div class="product-gallery">
+          <button class="gallery-prev" onclick="changeImage(this, -1)">❮</button>
 
-  <button class="gallery-next" onclick="changeImage(this, 1)">❯</button>
-</div>
+          <img
+            src="/media/微信图片_20260903154321_3010_4.jpg"
+            alt="Holset HX35 Turbocharger"
+            class="gallery-image"
+          >
 
-        <p>Brand: Holset</p >
-<p>Model: HX35</p >
-<p>OEM: 2835039</p >
-<a class="details" href="/holset-hx35.html">View Details</a>
-<a class="contact" href="https://wa.me/8617377554610" target="_blank">Request a Quote</a >
+          <button class="gallery-next" onclick="changeImage(this, 1)">❯</button>
+        </div>
 
+        <p>Brand: Holset</p>
+        <p>Model: HX35</p>
+        <p>OEM: 2835039</p>
+        <a class="details" href="/holset-hx35.html">View Details</a>
+        <a
+          class="contact"
+          href="https://wa.me/8617377554610"
+          target="_blank"
+          rel="noopener"
+        >Request a Quote</a>
       </div>
 
       <div class="product">
         <h2>Holset HX40</h2>
-        <p>Model: HX40</p >
-        <p>Contact us for OEM number.</p >
-        <a class="contact" href="index.html#contact">Request a Quote</a >
+        <p>Model: HX40</p>
+        <p>Contact us for OEM number.</p>
+        <a class="contact" href="index.html#contact">Request a Quote</a>
       </div>
 
       <div class="product">
         <h2>Holset HX50</h2>
-        <p>Model: HX50</p >
-        <p>Contact us for OEM number.</p >
-        <a class="contact" href="index.html#contact">Request a Quote</a >
+        <p>Model: HX50</p>
+        <p>Contact us for OEM number.</p>
+        <a class="contact" href="index.html#contact">Request a Quote</a>
       </div>
 
       <div class="product">
         <h2>Holset HX55</h2>
-        <p>Model: HX55</p >
-        <p>Contact us for OEM number.</p >
-        <a class="contact" href="index.html#contact">Request a Quote</a >
+        <p>Model: HX55</p>
+        <p>Contact us for OEM number.</p>
+        <a class="contact" href="index.html#contact">Request a Quote</a>
       </div>
     </div>
   </main>
 
   <footer>Global Turbo Supplier | Worldwide Export</footer>
+
   <script>
-document.addEventListener("DOMContentLoaded", async function() {
-  const gallery = document.querySelector(".product-gallery");
+    document.addEventListener("DOMContentLoaded", async function () {
+      const gallery = document.querySelector(".product-gallery");
 
-  if (!gallery) return;
+      if (!gallery) return;
 
-  try {
-    const response = await fetch("/products/turbo.json");
+      try {
+        const response = await fetch("/products/turbo.json");
 
-    if (!response.ok) {
-      throw new Error("Product data could not be loaded");
-    }
+        if (!response.ok) {
+          throw new Error("Product data could not be loaded");
+        }
 
-    const product = await response.json();
+        const product = await response.json();
+        const imageList = [
+          product.image,
+          ...(Array.isArray(product.images) ? product.images : [])
+        ].filter(Boolean);
 
-    const imageList = [
-      product.image,
-      ...(Array.isArray(product.images) ? product.images : [])
-    ].filter(Boolean);
+        if (imageList.length === 0) return;
 
-    if (imageList.length === 0) return;
+        let current = 0;
+        const image = gallery.querySelector(".gallery-image");
 
-    let current = 0;
-    const image = gallery.querySelector(".gallery-image");
+        function showImage(index) {
+          current = (index + imageList.length) % imageList.length;
+          image.src = imageList[current];
+          gallery.dataset.index = current;
+        }
 
-    function showImage(index) {
-      current = (index + imageList.length) % imageList.length;
-      image.src = imageList[current];
-      gallery.dataset.index = current;
-    }
+        window.changeImage = function (button, direction) {
+          showImage(current + direction);
+        };
 
-    window.changeImage = function(button, direction) {
-      showImage(current + direction);
-    };
+        showImage(0);
 
-    showImage(0);
+        let startX = 0;
 
-    let startX = 0;
+        gallery.addEventListener("touchstart", function (event) {
+          startX = event.touches[0].clientX;
+        });
 
-    gallery.addEventListener("touchstart", function(event) {
-      startX = event.touches[0].clientX;
-    });
+        gallery.addEventListener("touchend", function (event) {
+          const distance = event.changedTouches[0].clientX - startX;
 
-    gallery.addEventListener("touchend", function(event) {
-      const distance = event.changedTouches[0].clientX - startX;
-
-      if (Math.abs(distance) > 50) {
-        showImage(current + (distance < 0 ? 1 : -1));
+          if (Math.abs(distance) > 50) {
+            showImage(current + (distance < 0 ? 1 : -1));
+          }
+        });
+      } catch (error) {
+        console.error("Image gallery error:", error);
       }
     });
+  </script>
 
-  } catch (error) {
-    console.error("Image gallery error:", error);
-  }
-});
-</script>
-  
-<script src="/watermark.js" defer></script>
-  
+  <script src="/watermark.js" defer></script>
 </body>
 </html>
-
