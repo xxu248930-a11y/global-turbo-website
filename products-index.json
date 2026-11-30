@@ -245,7 +245,7 @@
   },
   {
     "name": "10009980331 BI-TURBO R2S (B01V + B03) VOLVO XC90 (ENGINE VED4 HP) 2.OLTR",
-    "brand": "brands/garrett.json",
+    "brand": "brands/borgwarner.json",
     "category": "categories/turbocharger.json",
     "model": "B01V",
     "image": "/media/1-8.png",
