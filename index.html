@@ -36,6 +36,13 @@ nav a:hover{color:var(--red)}
 .dot.one{top:18%;left:18%}.dot.two{right:8%;top:48%;background:#fff}.dot.three{bottom:13%;left:35%;width:8px;height:8px}
 @keyframes spin{to{transform:rotate(360deg)}}
 section{padding:68px 6%}
+#categories{position:relative;isolation:isolate;overflow:hidden;background:linear-gradient(135deg,#f4f7fb 0%,#f8f9fc 50%,#f1f5fa 100%)}
+#categories:before,#categories:after{content:"";position:absolute;z-index:-1;pointer-events:none;border-radius:50%;filter:blur(2px)}
+#categories:before{width:440px;height:440px;left:-140px;top:12%;background:radial-gradient(circle,rgba(227,38,48,.10),rgba(227,38,48,0) 68%);animation:categoryGlowA 17s ease-in-out infinite alternate}
+#categories:after{width:520px;height:520px;right:-160px;bottom:-24%;background:radial-gradient(circle,rgba(68,115,170,.12),rgba(68,115,170,0) 68%);animation:categoryGlowB 21s ease-in-out infinite alternate}
+#categories>.section-title,#categories>.categories{position:relative;z-index:1}
+@keyframes categoryGlowA{from{transform:translate3d(0,0,0) scale(.92)}to{transform:translate3d(110px,28px,0) scale(1.12)}}
+@keyframes categoryGlowB{from{transform:translate3d(0,0,0) scale(1)}to{transform:translate3d(-100px,-36px,0) scale(1.1)}}
 .section-title{text-align:center;margin:0 auto 34px;max-width:720px}
 .section-title .eyebrow{color:var(--red);margin-bottom:8px}
 .section-title h2{font-size:clamp(25px,3vw,34px);line-height:1.2;color:var(--ink)}
@@ -303,6 +310,7 @@ observeReveals();
 <script src="/image-adjust.js" defer></script>
 </body>
 </html>
+
 
 
 
