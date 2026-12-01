@@ -1,0 +1,14 @@
+{
+  "name": "6409163810003 101411080650 2148800106-1 turbo",
+  "brand": "brands/other-turbocharger-brands.json",
+  "category": "categories/turbocharger.json",
+  "oem": "6409163810003 ",
+  "image": "/media/微信图片_2026-12-01_225214_119.jpg",
+  "images": [
+    "/media/微信图片_2026-12-01_225225_527.jpg",
+    "/media/微信图片_2026-12-01_225229_897.jpg",
+    "/media/微信图片_2026-12-01_225233_223.jpg",
+    "/media/微信图片_2026-12-01_225236_007.jpg"
+  ],
+  "description": "2148800106-ls  \n26526w0254"
+}
