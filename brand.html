@@ -597,18 +597,23 @@
         .replace(/^-|-$/g, "");
     }
 
-    function normalizeBrand(value) {
+        function normalizeBrand(value) {
+      if (value && typeof value === "object") {
+        value = value.name || value.value || value.id || "";
+      }
+
       return String(value || "")
         .trim()
         .replace(/\\/g, "/")
         .split("/")
         .pop()
         .replace(/\.json$/i, "")
-        .toLowerCase();
+        .toLowerCase()
+        .replace(/[^\p{L}\p{N}]/gu, "");
     }
 
-    fetch("/products-index.json")
-      .then(response => {
+   fetch("/products-index.json?v=" + Date.now(), { cache: "no-store" })
+  .then(response => {
 
         if (!response.ok) {
           throw new Error("Product index not found");
@@ -661,12 +666,15 @@
           const imageBox = document.createElement("div");
           imageBox.className = "product-image";
 
-          const img = document.createElement("img");
-          img.src = image;
-          img.alt = productName;
-          img.loading = "lazy";
-
-          imageBox.appendChild(img);
+      if (image) {
+  const img = document.createElement("img");
+  img.src = image;
+  img.alt = productName;
+  img.loading = "lazy";
+  imageBox.appendChild(img);
+} else {
+  imageBox.textContent = "Product image coming soon";
+}
 
           const info = document.createElement("div");
           info.className = "product-info";
