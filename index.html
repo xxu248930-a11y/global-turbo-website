@@ -49,18 +49,22 @@ section{padding:68px 6%}
 .section-title h2{font-size:clamp(25px,3vw,34px);line-height:1.2;color:var(--ink)}
 .section-title p{color:var(--muted);margin-top:10px;font-size:15px}
 .categories{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:20px}
-.category{position:relative;background:linear-gradient(145deg,#fff 0%,#f8fafc 100%);border:1px solid #dce4ed;border-radius:16px;box-shadow:0 10px 26px rgba(23,32,43,.07);padding-top:5px}
-.category:before{content:"";position:absolute;left:18px;right:18px;top:0;height:4px;border-radius:0 0 5px 5px;background:linear-gradient(90deg,var(--red),#ff8b4d)}
-.category:hover{transform:translateY(-7px);border-color:#f3a0a4;box-shadow:0 18px 34px rgba(23,32,43,.13)}
+.category{--card-bg:#f0f6ff;--card-border:#d3e1f3;--card-accent:#4b77a8;--card-title:#243b58;position:relative;display:block;min-height:116px;overflow:hidden;color:inherit;background:linear-gradient(145deg,#fff 0%,var(--card-bg) 100%);border:1px solid var(--card-border);border-radius:17px;box-shadow:0 9px 24px rgba(23,32,43,.055);transition:transform .24s,border-color .24s,box-shadow .24s}
+.category:nth-child(5n+2){--card-bg:#eef8f4;--card-border:#cfe8dc;--card-accent:#3d8a68;--card-title:#245641}
+.category:nth-child(5n+3){--card-bg:#f3f0ff;--card-border:#ddd5f5;--card-accent:#7560b3;--card-title:#493b78}
+.category:nth-child(5n+4){--card-bg:#fff7e9;--card-border:#f0dfbd;--card-accent:#be8a35;--card-title:#71511e}
+.category:nth-child(5n+5){--card-bg:#fff1ed;--card-border:#f3d0c7;--card-accent:#d77a55;--card-title:#773d2b}
+.category:before{content:"";position:absolute;left:16px;right:16px;top:0;height:4px;border-radius:0 0 6px 6px;background:linear-gradient(90deg,var(--card-accent),#ff8b4d)}
+.category:hover{transform:translateY(-5px);border-color:var(--card-accent);box-shadow:0 16px 32px rgba(23,32,43,.12)}
 .category:nth-child(5){order:3}
 .category:nth-child(3){order:4}
 .category:nth-child(4){order:5}
+.category--turbochargers{--card-bg:#fff0eb;--card-border:#e32630;--card-accent:#e32630;--card-title:#8f1e25;border-width:2px;box-shadow:0 12px 30px rgba(227,38,48,.15),0 0 0 4px rgba(227,38,48,.055);transform:translateY(-3px)}
+.category--turbochargers:before{left:12px;right:12px;height:6px;background:linear-gradient(90deg,#e32630,#ff8b4d)}
+.category--turbochargers:hover{transform:translateY(-8px);border-color:#c91d27;box-shadow:0 20px 38px rgba(227,38,48,.2),0 0 0 5px rgba(227,38,48,.07)}
 .category-body{padding:22px 20px 24px}
-.category{display:block;background:var(--white);border:1px solid var(--line);border-radius:12px;overflow:hidden;color:inherit;box-shadow:0 5px 20px rgba(23,32,43,.035);transition:transform .25s,box-shadow .25s}
-.category:hover{transform:translateY(-5px);box-shadow:0 14px 30px rgba(23,32,43,.1)}
 .category img{display:block;width:100%;height:190px;object-fit:cover;object-position:center;background:#edf1f5}
-.category-body{padding:18px 19px 20px}
-.category h3{font-size:18px;margin-bottom:5px}
+.category h3{font-size:18px;margin-bottom:5px;color:var(--card-title)}
 .category p{font-size:13px;color:var(--muted)}
 .products{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:22px}
 .product{background:white;border:1px solid var(--line);border-radius:12px;overflow:hidden;box-shadow:0 5px 20px rgba(23,32,43,.04);transition:transform .25s,box-shadow .25s}
@@ -206,6 +210,8 @@ async function loadCategories() {
       const name = safeText(category.name || category.title, "Product Category");
       const link = document.createElement("a");
       link.className = "category reveal";
+      const categoryKey = safeText(category.slug || category.name || category.title).toLowerCase();
+      if (categoryKey.includes("turbo") || categoryKey.includes("涡轮")) link.classList.add("category--turbochargers");
       link.href = categoryUrl(category);
       const image = categoryImage(category);
       if (image) {
