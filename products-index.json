@@ -189,6 +189,20 @@
     "description": "Part Number: 848212-5002S\n\nInterchangeable Number: 848212-0002, 848212-5002, 736554-0015,736554-5015,736554-5015S, 759622-0005, 759622-5005,759622-5005S,790032-0004, 790032-5004,790032-5004S, 800799-0002,800799-5002,800799-5002S,800799-0003,800799-5003,800799-\n\n5003S\n\nOEM Number: 12642314, 12642129\n\nTurbo Model: GT3788VA\n\nManufacturer: Garrett\n\nYear: 2011-\n\nEngine: Duramax LML\n\nEngine Manufacturer: DMAXDisplacement: 6.6LPower: 397HP\n\nSpeed: 3000 RPM\n\nApplication:2011- GM, Chevrolet with Duramax LML Engine"
   },
   {
+    "name": "T220166431 TURBO 13058037Hunan Tianyan",
+    "brand": "brands/other-turbocharger-brands.json",
+    "category": "categories/turbocharger.json",
+    "model": "K24A",
+    "oem": "TY1022 TY58037",
+    "image": "/media/微信图片_2026-12-01_174415_790.jpg",
+    "images": [
+      "/media/微信图片_2026-12-01_174400_444.jpg",
+      "/media/微信图片_2026-12-01_174419_252.jpg",
+      "/media/微信图片_2026-12-01_174423_701.jpg",
+      "/media/微信图片_2026-12-01_174428_461.jpg"
+    ]
+  },
+  {
     "name": "TD025L Turbofor Hyundai Elantra L4 1.4LGas 28231-03010 90118-01060",
     "brand": "brands/other-turbocharger-brands.json",
     "category": "categories/turbocharger.json",
