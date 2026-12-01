@@ -374,7 +374,7 @@
     "description": "2835040, 3790293, 3790294, 4033239, 403323900, 403323900H, 4033239H 44444444 "
   },
   {
-    "name": "X10018457 D20TCIF-120044 DEV-Z20 101401096650",
+    "name": "X10018457 D20TCIF-120044 DEV-Z20 101401096650 Turbocharger",
     "brand": "brands/other-turbocharger-brands.json",
     "category": "categories/turbocharger.json",
     "model": "DEV-Z20",
