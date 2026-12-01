@@ -1,5 +1,20 @@
 [
   {
+    "name": "101401144750  4A3R-T31.730100-1 JP52",
+    "brand": "brands/other-turbocharger-brands.json",
+    "category": "categories/turbocharger.json",
+    "model": "JP52",
+    "oem": "101401144750",
+    "image": "/media/微信图片_2026-12-01_224102_142.jpg",
+    "images": [
+      "/media/微信图片_2026-12-01_224114_647.jpg",
+      "/media/微信图片_2026-12-01_224118_263.jpg",
+      "/media/微信图片_2026-12-01_224121_287.jpg",
+      "/media/微信图片_2026-12-01_224126_134.jpg"
+    ],
+    "description": "101401144750  4A3R-T31.730100-1 JP52  \n26528w0273"
+  },
+  {
     "name": "HolsetHE200VG Turbo IndustrialCummins QSB 4.5L Diesel 532897 35326260",
     "brand": "Holset",
     "category": "categories/turbocharger.json",
