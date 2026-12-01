@@ -1,0 +1,14 @@
+{
+  "name": "T220166431 TURBO 13058037Hunan Tianyan",
+  "brand": "brands/other-turbocharger-brands.json",
+  "category": "categories/turbocharger.json",
+  "model": "K24A",
+  "oem": "TY1022 TY58037",
+  "image": "/media/微信图片_2026-12-01_174415_790.jpg",
+  "images": [
+    "/media/微信图片_2026-12-01_174400_444.jpg",
+    "/media/微信图片_2026-12-01_174419_252.jpg",
+    "/media/微信图片_2026-12-01_174423_701.jpg",
+    "/media/微信图片_2026-12-01_174428_461.jpg"
+  ]
+}
