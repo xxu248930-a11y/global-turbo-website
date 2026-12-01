@@ -277,6 +277,24 @@ footer {
   .section { margin-top: 32px; }
   .description { padding: 15px; }
 }
+
+  /* 详情页产品图：竖版展示，减少两侧留白 */
+.main-image {
+  aspect-ratio: 3 / 4 !important;
+}
+
+.main-image img {
+  object-fit: cover !important;
+  object-position: center;
+}
+
+/* 缩略图也按竖版显示 */
+.gallery img {
+  width: 60px !important;
+  height: 80px !important;
+  object-fit: cover !important;
+  object-position: center;
+}
 </style>
 </head>
 
