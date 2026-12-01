@@ -44,7 +44,7 @@
     "description": "Part Number: 5326260 Interchangeable Number: 5328973, 5502914, 5502914, 5326268,5326270,5328973,5326244,5326246,5321675,5502902OEM Number: 5328973, 5502914, 5502914, 5326268, 5326270, 5328973,5326244,5326246Turbo Model: HE200VG\n\nManufacturer: Holset\n\nEngine: QSB\n\nDisplacement: 4.5LEmission Standard: Tier 4\n\nEngine Manufacturer: Cummins\n\nFuel: Diesel\n\nAngle a (Compressor Housing): 270°\n\nAngle B (Turbine Housing): 133°\n\nElectric Actuator: 5454801 (24 Volt)\n\nApplication:\n\nIndustrial with Cummins QSB Engine"
   },
   {
-    "name": "260801235 s00037480",
+    "name": "260801235 s00037480 Turbocharger",
     "brand": "brands/other-turbocharger-brands.json",
     "category": "categories/turbocharger.json",
     "model": "WF70P",
