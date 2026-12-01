@@ -1,0 +1,15 @@
+{
+  "name": "4D32ZT33-19001 JP48",
+  "brand": "brands/other-turbocharger-brands.json",
+  "category": "categories/turbocharger.json",
+  "model": "JP48",
+  "oem": "4D32ZT33-19001 ",
+  "image": "/media/微信图片_2026-12-01_180851_627.jpg",
+  "images": [
+    "/media/微信图片_2026-12-01_180833_724.jpg",
+    "/media/微信图片_2026-12-01_180847_621.jpg",
+    "/media/微信图片_2026-12-01_180855_035.jpg",
+    "/media/微信图片_2026-12-01_180858_076.jpg"
+  ],
+  "description": "EY201028S113"
+}
