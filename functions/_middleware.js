@@ -19,10 +19,12 @@ const edgeArtStyles = `
     content: "";
     position: absolute;
     top: 50%;
-    width: clamp(76px, 9vw, 176px);
-    height: min(74vh, 680px);
+    width: clamp(180px, 20vw, 340px);
+    height: min(80vh, 760px);
     background: url("/assets/turbocharger-edge.svg") center / contain no-repeat;
-    opacity: 0.10;
+    mix-blend-mode: multiply;
+    opacity: 0.42;
+    filter: contrast(1.12);
     transform: translateY(-50%);
   }
 
@@ -38,9 +40,9 @@ const edgeArtStyles = `
   @media (max-width: 760px) {
     #turbocharger-edge-art::before,
     #turbocharger-edge-art::after {
-      width: 52px;
-      height: 38vh;
-      opacity: 0.055;
+      width: 96px;
+      height: 36vh;
+      opacity: 0.25;
     }
   }
 </style>`;
