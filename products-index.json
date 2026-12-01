@@ -347,6 +347,21 @@
     "description": "2835040, 3790293, 3790294, 4033239, 403323900, 403323900H, 4033239H 44444444 "
   },
   {
+    "name": "X10018457 D20TCIF-120044 DEV-Z20 101401096650",
+    "brand": "brands/other-turbocharger-brands.json",
+    "category": "categories/turbocharger.json",
+    "model": "DEV-Z20",
+    "oem": "101401096650",
+    "image": "/media/微信图片_2026-12-01_224349_007.jpg",
+    "images": [
+      "/media/微信图片_2026-12-01_224359_527.jpg",
+      "/media/微信图片_2026-12-01_224402_952.jpg",
+      "/media/微信图片_2026-12-01_224406_471.jpg",
+      "/media/微信图片_2026-12-01_224411_992.jpg"
+    ],
+    "description": "X10018457  \n D20TCIF-120044   \nDEV-Z20   \n101401096650"
+  },
+  {
     "name": "Brand New Mitsubishi Turbochargers – Special Offer Turbocharger for Mitsubishi Generator Sets (Model: TD13-47B) 49182-010",
     "brand": "brands/mitsubishi.json",
     "category": "categories/turbocharger.json",
