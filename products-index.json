@@ -72,6 +72,19 @@
     "description": "PS10010418   \n1014110812  \n26528W0965  \n2146800018-1-LS  \n101411081250"
   },
   {
+    "name": "4D32Y40-19001-4 101401110350",
+    "brand": "brands/other-turbocharger-brands.json",
+    "category": "categories/turbocharger.json",
+    "oem": "101401110350",
+    "image": "/media/微信图片_2026-12-01_224831_687.jpg",
+    "images": [
+      "/media/微信图片_2026-12-01_224842_696.jpg",
+      "/media/微信图片_2026-12-01_224845_912.jpg",
+      "/media/微信图片_2026-12-01_224848_927.jpg"
+    ],
+    "description": "4D32Y40-19001-4 101401110350"
+  },
+  {
     "name": "4D32ZT33-19001 JP48",
     "brand": "brands/other-turbocharger-brands.json",
     "category": "categories/turbocharger.json",
