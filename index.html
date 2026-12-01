@@ -28,14 +28,24 @@ nav a:hover{color:var(--red)}
 .btn:hover{background:#c91d27;transform:translateY(-2px)}
 .btn.outline{background:transparent;border:1px solid rgba(255,255,255,.5)}
 .btn.outline:hover{background:rgba(255,255,255,.1)}
-.hero-art{position:relative;z-index:1;display:flex;justify-content:center;align-items:center;min-height:290px}
-.orbit{width:min(300px,70vw);aspect-ratio:1;border:1px solid rgba(255,255,255,.28);border-radius:50%;display:grid;place-items:center;position:relative;animation:spin 28s linear infinite}
-.orbit:before,.orbit:after{content:"";position:absolute;border:1px solid rgba(255,255,255,.16);border-radius:50%}
-.orbit:before{inset:24px}.orbit:after{inset:52px}
-.core{width:112px;height:112px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(145deg,#f0444d,#9f1721);box-shadow:0 0 55px rgba(227,38,48,.45);font-size:36px;font-weight:900;animation:spin 28s linear infinite reverse}
-.dot{position:absolute;width:13px;height:13px;border-radius:50%;background:#ff5962;box-shadow:0 0 18px #ff5962}
-.dot.one{top:18%;left:18%}.dot.two{right:8%;top:48%;background:#fff}.dot.three{bottom:13%;left:35%;width:8px;height:8px}
-@keyframes spin{to{transform:rotate(360deg)}}
+.hero-art{position:relative;z-index:1;display:flex;justify-content:center;align-items:center;min-height:320px}
+.orbit-stage{position:relative;width:min(390px,78vw);aspect-ratio:1;display:grid;place-items:center}
+.orbit-glow{position:absolute;width:42%;height:42%;border-radius:50%;background:rgba(227,38,48,.22);filter:blur(34px);animation:glowPulse 4s ease-in-out infinite}
+.orbit-track{position:absolute;left:50%;top:50%;border:1px solid rgba(255,255,255,.22);border-radius:50%;transform:translate(-50%,-50%) rotate(var(--tilt))}
+.orbit-track--outer{width:94%;height:48%;--tilt:-24deg}
+.orbit-track--middle{width:76%;height:39%;--tilt:28deg;border-color:rgba(255,255,255,.28)}
+.orbit-track--inner{width:58%;height:30%;--tilt:-12deg;border-color:rgba(255,255,255,.34)}
+.orbit-spinner{position:absolute;inset:0;animation:orbitSpin var(--speed) linear infinite}
+.orbit-spinner--outer{--speed:18s}
+.orbit-spinner--middle{--speed:12s;animation-direction:reverse}
+.orbit-spinner--inner{--speed:8s}
+.orbit-satellite{position:absolute;top:0;left:50%;width:11px;height:11px;margin:-5px 0 0 -5px;border-radius:50%;background:#ff5962;box-shadow:0 0 18px rgba(255,89,98,.9)}
+.orbit-spinner--middle .orbit-satellite{width:8px;height:8px;background:#fff;box-shadow:0 0 16px rgba(255,255,255,.9)}
+.orbit-spinner--inner .orbit-satellite{width:6px;height:6px}
+.hero-core{position:relative;z-index:2;width:112px;height:112px;border-radius:50%;display:grid;place-items:center;color:#fff;background:linear-gradient(145deg,#f0444d,#9f1721);box-shadow:0 0 38px rgba(227,38,48,.38),inset 0 1px 8px rgba(255,255,255,.2);font-size:36px;font-weight:900;animation:corePulse 3.5s ease-in-out infinite}
+@keyframes orbitSpin{to{transform:rotate(360deg)}}
+@keyframes corePulse{0%,100%{box-shadow:0 0 30px rgba(227,38,48,.32),inset 0 1px 8px rgba(255,255,255,.2)}50%{box-shadow:0 0 52px rgba(227,38,48,.58),inset 0 1px 12px rgba(255,255,255,.3)}}
+@keyframes glowPulse{0%,100%{opacity:.55;transform:scale(.9)}50%{opacity:1;transform:scale(1.12)}}
 section{padding:68px 6%}
 #categories{position:relative;isolation:isolate;overflow:hidden;background:linear-gradient(135deg,#f4f7fb 0%,#f8f9fc 50%,#f1f5fa 100%)}
 #categories:before,#categories:after{content:"";position:absolute;z-index:-1;pointer-events:none;border-radius:50%;filter:blur(2px)}
@@ -89,9 +99,9 @@ footer{background:#101923;color:#aeb9c5;text-align:center;padding:25px 6%;font-s
 .reveal{opacity:0;transform:translateY(18px);transition:opacity .65s ease,transform .65s ease}
 .reveal.visible{opacity:1;transform:none}
 @media(max-width:1100px){.categories{grid-template-columns:repeat(3,minmax(0,1fr))}.category:nth-child(n){order:initial}.products{grid-template-columns:repeat(4,minmax(0,1fr))}}
-@media(max-width:760px){.categories{grid-template-columns:repeat(2,minmax(0,1fr))}.products{grid-template-columns:repeat(3,minmax(0,1fr))}header{padding:13px 5%;align-items:flex-start;flex-direction:column;gap:9px}nav{gap:17px}nav a{font-size:13px}.hero{grid-template-columns:1fr;padding:65px 6% 50px;min-height:0}.hero-art{min-height:230px}.orbit{width:220px}.core{width:85px;height:85px;font-size:28px}.hero h1{font-size:37px}.hero p{font-size:15px}section{padding:52px 5%}.category img{height:125px}.product img{height:160px}.features{grid-template-columns:1fr}}
+@media(max-width:760px){.categories{grid-template-columns:repeat(2,minmax(0,1fr))}.products{grid-template-columns:repeat(3,minmax(0,1fr))}header{padding:13px 5%;align-items:flex-start;flex-direction:column;gap:9px}nav{gap:17px}nav a{font-size:13px}.hero{grid-template-columns:1fr;padding:65px 6% 50px;min-height:0}.hero-art{min-height:260px}.orbit-stage{width:min(310px,78vw)}.hero-core{width:88px;height:88px;font-size:29px}.hero h1{font-size:37px}.hero p{font-size:15px}section{padding:52px 5%}.category img{height:125px}.product img{height:160px}.features{grid-template-columns:1fr}}
 @media(max-width:420px){.categories{grid-template-columns:1fr}.products{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.product img{height:110px;padding:0}.product-info{padding:9px}.product-info h3{font-size:13px}.product-info p{font-size:11px}.product-actions{gap:6px;flex-wrap:wrap}.product-actions a{font-size:11px}}
-@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}.orbit-spinner,.hero-core,.orbit-glow{animation:none!important}}
 </style>
 </head>
 <body>
@@ -115,7 +125,13 @@ footer{background:#101923;color:#aeb9c5;text-align:center;padding:25px 6%;font-s
       <a class="btn outline" href="#contact">Request a Quote</a>
     </div>
     <div class="hero-art" aria-hidden="true">
-      <div class="orbit"><span class="dot one"></span><span class="dot two"></span><span class="dot three"></span><div class="core">GT</div></div>
+      <div class="orbit-stage">
+        <div class="orbit-glow"></div>
+        <div class="orbit-track orbit-track--outer"><div class="orbit-spinner orbit-spinner--outer"><span class="orbit-satellite"></span></div></div>
+        <div class="orbit-track orbit-track--middle"><div class="orbit-spinner orbit-spinner--middle"><span class="orbit-satellite"></span></div></div>
+        <div class="orbit-track orbit-track--inner"><div class="orbit-spinner orbit-spinner--inner"><span class="orbit-satellite"></span></div></div>
+        <div class="hero-core">GT</div>
+      </div>
     </div>
   </section>
 
@@ -317,6 +333,7 @@ observeReveals();
 <script src="/image-adjust.js" defer></script>
 </body>
 </html>
+
 
 
 
