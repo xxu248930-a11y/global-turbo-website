@@ -1,0 +1,15 @@
+{
+  "name": "Yunnei China VI Natural Gas DEV-G20 Turbocharger 101403007050 ZJ35-G10040708 1644810010-1-LS G20TNF-120002 Supplied by Weifu Tianli",
+  "brand": "brands/other-turbocharger-brands.json",
+  "category": "categories/turbocharger.json",
+  "model": "DEV-G20",
+  "oem": "101403007050",
+  "image": "/media/微信图片_2026-12-01_165513_418.jpg",
+  "images": [
+    "/media/微信图片_2026-12-01_165458_140.jpg",
+    "/media/微信图片_2026-12-01_165517_603.jpg",
+    "/media/微信图片_2026-12-01_165521_307.jpg"
+  ],
+  "origin": "中国",
+  "description": "Yunnei China VI Natural Gas DEV-G20 Turbocharger\n\n101403007050\n\nZJ35-G10040708\n\n1644810010-1-LS\n\nG20TNF-120002\n\nSupplied by Weifu Tianli"
+}
