@@ -465,36 +465,6 @@
     "description": "Part Number: 90118-01060Interchangeable Number: 9011801060OEM Number: 28231-03010,2823103010Hyundai Mobis\n\nTurbo Model: TD025L, TD025L-4bR, TD025L-4bR-03\\*08HE1T-3.1T\n\nManufacturer: Mitsubishi Heavy Industries - MHI, Keyyang Precision -\n\nYear: 2017-20Engine: L4Displacement: 1.4LFuel:Gas\n\nApplication:\n\n2017-20 Hyundai Elantra with L4 Engine"
   },
   {
-    "name": "HX35 ",
-    "brand": "Holset",
-    "category": "categories/turbocharger.json",
-    "model": "hx35",
-    "oem": " 2835040",
-    "image": "/media/微信图片_20260903154321_3010_4-5.jpg",
-    "images": [
-      "/media/微信图片_20260903154321_3010_4-3.jpg",
-      "/media/微信图片_20260903154332_3013_4.jpg",
-      "/media/微信图片_20260903154327_3012_4.jpg",
-      "/media/微信图片_2026-11-19_214640_931.jpg"
-    ],
-    "whatsapp": "8617377554610",
-    "reference_numbers": [
-      "2835040, 3790293, 3790294, 4033239, 403323900, 403323900H, 66"
-    ],
-    "interchange_numbers": [
-      "6666666.666666.6666"
-    ],
-    "engine_models": [
-      " 光标 9，光标 9 三级 "
-    ],
-    "applications": [
-      "依维柯"
-    ],
-    "origin": "中国",
-    "warranty": "10",
-    "description": "2835040, 3790293, 3790294, 4033239, 403323900, 403323900H, 4033239H 44444444 "
-  },
-  {
     "name": "VG1038110820 Weifu-supplied turbocharger",
     "brand": "brands/other-turbocharger-brands.json",
     "category": "categories/turbocharger.json",
