@@ -285,6 +285,20 @@
     "description": "Yunnei China VI Natural Gas DEV-G20 Turbocharger\n\n101403007050\n\nZJ35-G10040708\n\n1644810010-1-LS\n\nG20TNF-120002\n\nSupplied by Weifu Tianli"
   },
   {
+    "name": "Chery 1.5T (China VI emission standard) turbocharger NGT13Z 853472-0004     E4T15C-1118010",
+    "brand": "brands/other-turbocharger-brands.json",
+    "category": "categories/turbocharger.json",
+    "model": "NCT1344",
+    "oem": "853472-0004",
+    "image": "/media/微信图片_2026-12-02_102856_578.jpg",
+    "images": [
+      "/media/微信图片_2026-12-02_102900_001.jpg",
+      "/media/微信图片_2026-12-02_102902_993.jpg",
+      "/media/微信图片_2026-12-02_102822_841.jpg"
+    ],
+    "description": "Chery 1.5T (China VI emission standard) turbocharger NGT13Z 853472-0004     E4T15C-1118010"
+  },
+  {
     "name": "GarrettGT3788VA Turbo GMChevy 6.6L Duramax LMLEngine 848212-5002S",
     "brand": "brands/garrett.json",
     "category": "categories/turbocharger.json",
