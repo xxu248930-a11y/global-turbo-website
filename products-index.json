@@ -100,6 +100,19 @@
     "description": "EY201028S113"
   },
   {
+    "name": "5410543830018 Quanchai Turbocharger",
+    "brand": "brands/other-turbocharger-brands.json",
+    "category": "categories/turbocharger.json",
+    "oem": "26723w0016",
+    "image": "/media/微信图片_2026-12-02_093212_200.jpg",
+    "images": [
+      "/media/微信图片_2026-12-02_093215_488.jpg",
+      "/media/微信图片_2026-12-02_093219_233.jpg",
+      "/media/微信图片_2026-12-02_093202_975.jpg"
+    ],
+    "description": "5410543830018 Quanchai Turbocharger  \n26723w0016"
+  },
+  {
     "name": "6406684/6372400/TURBO/HE500WG turbocharger",
     "brand": "brands/holset.json",
     "category": "categories/turbocharger.json",
