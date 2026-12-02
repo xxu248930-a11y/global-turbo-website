@@ -1,0 +1,14 @@
+{
+  "name": "823296-0003 24105975 Buick 1.4T Turbocharger",
+  "brand": "brands/other-turbocharger-brands.json",
+  "category": "categories/turbocharger.json",
+  "model": "NGT13Z",
+  "oem": "16JN43510101",
+  "image": "/media/微信图片_2026-12-02_092713_689.jpg",
+  "images": [
+    "/media/微信图片_2026-12-02_092700_840.jpg",
+    "/media/微信图片_2026-12-02_092710_497.jpg",
+    "/media/微信图片_2026-12-02_092716_672.jpg"
+  ],
+  "description": "RLC105302  \n16JN43510101  \n823296-0003   \n24105975"
+}
