@@ -1,0 +1,15 @@
+{
+  "name": "26608W0417 1LF030 TURBO",
+  "brand": "brands/other-turbocharger-brands.json",
+  "category": "categories/turbocharger.json",
+  "model": "1LF030",
+  "oem": "26608W0417",
+  "image": "/media/微信图片_2026-12-02_112639_313.jpg",
+  "images": [
+    "/media/微信图片_2026-12-02_112642_210.jpg",
+    "/media/微信图片_2026-12-02_112656_171.jpg",
+    "/media/微信图片_2026-12-02_112659_299.jpg",
+    "/media/微信图片_2026-12-02_112624_530.jpg"
+  ],
+  "description": "26608W0417  \n1LF030 TURBO"
+}
