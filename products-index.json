@@ -142,6 +142,20 @@
     "description": "852193-5002S\n\nH0001S\n\nNGT1444"
   },
   {
+    "name": "937942-5001S  1118300YAC GT17 TURBOCHARGER",
+    "brand": "brands/other-turbocharger-brands.json",
+    "category": "categories/turbocharger.json",
+    "model": "GT17",
+    "oem": "937942-5001S",
+    "image": "/media/微信图片_2026-12-02_092020_241.jpg",
+    "images": [
+      "/media/微信图片_2026-12-02_092023_585.jpg",
+      "/media/微信图片_2026-12-02_092026_442.jpg",
+      "/media/微信图片_2026-12-02_092010_576.jpg"
+    ],
+    "description": "937942-5001S\n\n937942-5001S  1118300YAC GT17 TURBOCHARGER"
+  },
+  {
     "name": "Caterpillar Industrial, Truck TV7804 Turbo 465305-0002",
     "brand": "brands/cat.json",
     "category": "categories/turbocharger.json",
