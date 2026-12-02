@@ -72,6 +72,21 @@
     "description": "PS10010418   \n1014110812  \n26528W0965  \n2146800018-1-LS  \n101411081250"
   },
   {
+    "name": "26608W0417 1LF030 TURBO",
+    "brand": "brands/other-turbocharger-brands.json",
+    "category": "categories/turbocharger.json",
+    "model": "1LF030",
+    "oem": "26608W0417",
+    "image": "/media/微信图片_2026-12-02_112639_313.jpg",
+    "images": [
+      "/media/微信图片_2026-12-02_112642_210.jpg",
+      "/media/微信图片_2026-12-02_112656_171.jpg",
+      "/media/微信图片_2026-12-02_112659_299.jpg",
+      "/media/微信图片_2026-12-02_112624_530.jpg"
+    ],
+    "description": "26608W0417  \n1LF030 TURBO"
+  },
+  {
     "name": "282302F650 Turbolader Hyundai Grand Santa Fe KIA Sorento III 28231-2F650",
     "brand": "brands/other-turbocharger-brands.json",
     "category": "categories/turbocharger.json",
