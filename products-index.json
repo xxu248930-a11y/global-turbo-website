@@ -237,27 +237,6 @@
     "description": "Part Number\n\n465305-5002S\n\nPrevious Version\n\n465305-0002, 465305-9002, 465305-2\n\nOE number\n\n7C-6609, 0R5731, 0R6958, 7C6609, 7C6615\n\nDescription\n\nTruck, 3406 DITAJWAC 802 Agricultural Tractor, Earth Moving, Truck (Class 3-8)\n\nCHRA\n\n451190-0003 (442480-0012, 442480-0005, 7C6610, 119-8516, 0R5732, 0R6952) \n\nTurbo Model\n\nTV7804\n\nEngine\n\n3406B, 3406C\n\nPrefix\n\n4MG, 5KJ, 6TB, 7FB, 7XC, WJA, 99Z, MGC\n\nKW\n\n350 HP\n\nS/N\n\n6TB3658-UP\n\nFuel\n\nDiesel\n\nBearing Housing\n\n449072-0001 (408495-0009, 408495-0010, 408495-0028)(0R5404, 160025, 9N2035)(Oil-cooled)(1101672450) \n\nTurbine Wheel\n\n451403-0001 (442479-0002)(4W5196)(Ind. 104.87 mm, Exd. 92.81 mm, Trm 15.87, 11 Blades)(1101078435) \n\nComp. Wheel\n\n451405-0004 (445241-0003)(4W5193, 6I0849) \n\nBack plate\n\n447241-0008 (430108-0004, 408487-0022)(4P8736, 7C6612, RE11590)\n\nHeat Shield\n\n407657-0009 (409794-0002, 407657-0008)(4P6527) \n\nRepair Kit\n\n468267-0010 (468103-0000, 3545824)(1101085750) \n\nTurbine Housing\n\n408804-0104 (7C6616)\n\nCompressor Cover\n\n409168-0096 (7C6611) \n\nTurbine Housing AR\n\n1.37\n\nReplaced by\n\n466905-0002, 466905-0001\n\nGasket (turbine inlet)\n\n409038-0000 (132040, 3500683, 205396, 202873, 1S4295, 9749, 210017-0000)(1900000003) \n\nGasket (oil outlet)\n\n210018 (409267-0002, 201048, 1S4810, 3709738, 3500682, 3519763, 9738, 9988, 210018-0000)(1900000025) \n\nManufacturer\n\nHoneywell-Garrett\n\nCondition\n\nNEW\n\nApplications\n\nCaterpillar Truck with 3406C/B Engine"
   },
   {
-    "name": "Holset HX40 TurboMarine Cummins 6BTAM5.9L Diesel Engine3536621 3536620",
-    "brand": "brands/holset.json",
-    "category": "categories/turbocharger.json",
-    "model": "HX40, HX40-L8294T/J16S3, HX40M",
-    "oem": "3802829",
-    "image": "/media/ScreenShot_2026-11-23_202255_735-1.png",
-    "images": [
-      "/media/ScreenShot_2026-11-23_202255_735.png",
-      "/media/ScreenShot_2026-11-23_202342_039.png",
-      "/media/ScreenShot_2026-11-23_202329_950.png"
-    ],
-    "whatsapp": "8617377554610",
-    "oem_numbers": [
-      "3536621, 3536621H"
-    ],
-    "engine_models": [
-      "6BTAM"
-    ],
-    "description": "Part Number: 3536620\n\nInterchangeable Number: 3536621, 3536621H\n\nOEM Number: 3802829,380282900, 3802829NX, 3802829RX\n\nSerial Number: P1210086017\n\nTurbo Model: HX40, HX40-L8294T/J16S3, HX40M\n\nManufacturer: Holset\n\nYear: 1995-06\n\nEngine: 6BTAM\n\nEngine Manufacturer: Cummins\n\nDisplacement: 5.9L, 5900 ccm, 6 Cylinders\n\nFuel: Diesel\n\nPower:355 HP\n\nAngle a (Compressor Housing): 241°\n\nAngle B (Turbine Housing): 189°\n\n3ack Plate:3530923 (3530923H,353092300)(1154351300)\n\nBearing Housing: 3532632 (3599943, 4027754, 4035136, 3532631)(84.50\n\nnm)(Oil Cooled)\n\nCHRA:4027283(4027283H)\n\nCompressor Wheel: 3599591 (3525358, 3537151)(Ind. 60.93 mm, Exd.\n\n81.22, 8+8 Blades, Super Back)\n\nGasket (Oil Inlet): 210023 (210023-0000, 147837,210021,215234, 55739,\n\n3709737,3500681,3519762,409266-0001,409036-0000,409026-0001,\n\n52231586500)(1900000037)\n\nGasket (Oil Outlet): 210021 (148062, 311496, 3519807, 413671-0000,\n\n409037-0000)(1900000027)\n\nGasket (Turbine Inlet): 210849 (8027510)(Stainless Steel)\n\nGasket (Turbine Outlet): 210850 (Inox Steel)\n\nHeat Shield: 3519302 (3519302H,351930200)(1152301340)\n\nRepair Kit:3575169 (1153035750)\n\nTurbine Housing: (Water Cooled)\n\nTurbine Wheel: 3536624 (3525687)(Ind. 75.92 mm, Exd. 61.59 mm, Trim\n\n10.96, 12 Blades, Super Back)\n\nApplication:\n\n1995-06 Marine with Cummins 6BTAM Engine"
-  },
-  {
     "name": "Cummins China VI Engine Turbocharger Genuine Holset OEM Unit HE300WG 6394107 6394095 6394096",
     "brand": "brands/holset.json",
     "category": "categories/turbocharger.json",
