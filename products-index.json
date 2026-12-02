@@ -286,7 +286,7 @@
   },
   {
     "name": "Chery 1.5T (China VI emission standard) turbocharger NGT13Z 853472-0004     E4T15C-1118010",
-    "brand": "brands/other-turbocharger-brands.json",
+    "brand": "brands/holset.json",
     "category": "categories/turbocharger.json",
     "model": "NCT1344",
     "oem": "853472-0004",
