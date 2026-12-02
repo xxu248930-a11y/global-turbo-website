@@ -416,6 +416,20 @@
     "description": "2835040, 3790293, 3790294, 4033239, 403323900, 403323900H, 4033239H 44444444 "
   },
   {
+    "name": "VG1038110820 Weifu-supplied turbocharger",
+    "brand": "brands/other-turbocharger-brands.json",
+    "category": "categories/turbocharger.json",
+    "model": "WF70P",
+    "oem": "VG1038110820",
+    "images": [
+      "/media/微信图片_2026-12-02_092409_696.jpg",
+      "/media/微信图片_2026-12-02_092421_040.jpg",
+      "/media/微信图片_2026-12-02_092424_744.jpg",
+      "/media/微信图片_2026-12-02_092428_448.jpg"
+    ],
+    "description": "70001305  \n180700079400"
+  },
+  {
     "name": "X10018457 D20TCIF-120044 DEV-Z20 101401096650 Turbocharger",
     "brand": "brands/other-turbocharger-brands.json",
     "category": "categories/turbocharger.json",
