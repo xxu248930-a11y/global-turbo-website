@@ -313,6 +313,20 @@
     "description": "Chery 1.5T (China VI emission standard) turbocharger NGT13Z 853472-0004     E4T15C-1118010"
   },
   {
+    "name": "GARRETT GT20 751592-5 720380 IVECO SOFIM 8140.43C 2.8L Turbocharger",
+    "brand": "brands/garrett.json",
+    "category": "categories/turbocharger.json",
+    "model": "GT20 ",
+    "oem": "5801401605",
+    "image": "/media/微信图片_2026-12-02_104307_785.jpg",
+    "images": [
+      "/media/微信图片_2026-12-02_104311_315.jpg",
+      "/media/微信图片_2026-12-02_104314_993.jpg",
+      "/media/微信图片_2026-12-02_104257_424.jpg"
+    ],
+    "description": "20380-0001/5001S, 751592-5005S/0005/5008S/0008  \n500385898  \n751592-5008 5801401605"
+  },
+  {
     "name": "GarrettGT3788VA Turbo GMChevy 6.6L Duramax LMLEngine 848212-5002S",
     "brand": "brands/garrett.json",
     "category": "categories/turbocharger.json",
