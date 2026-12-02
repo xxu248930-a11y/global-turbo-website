@@ -1,0 +1,14 @@
+{
+  "name": "TCD5.7 04516969 Dedicated Original Turbocharger",
+  "brand": "brands/borgwarner.json",
+  "category": "categories/turbocharger.json",
+  "model": "B2G",
+  "oem": "06000093",
+  "image": "/media/微信图片_2026-12-02_102329_464.jpg",
+  "images": [
+    "/media/微信图片_2026-12-02_102332_728.jpg",
+    "/media/微信图片_2026-12-02_102335_545.jpg",
+    "/media/微信图片_2026-12-02_102316_889.jpg"
+  ],
+  "description": "B2G\n\n06000093\n\n04915621\n\n04516969\n\nSany 245\n\nDeutz TCD5.7 L6\n\nDedicated Original Turbocharger"
+}
