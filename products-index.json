@@ -169,6 +169,20 @@
     "description": "852193-5002S\n\nH0001S\n\nNGT1444"
   },
   {
+    "name": "908970-0008 1010036993 TURBO",
+    "brand": "brands/garrett.json",
+    "category": "categories/turbocharger.json",
+    "model": "GTD17",
+    "oem": "908970-0008MP01",
+    "image": "/media/微信图片_2026-12-02_103358_785.jpg",
+    "images": [
+      "/media/微信图片_2026-12-02_103402_258.jpg",
+      "/media/微信图片_2026-12-02_103406_225.jpg",
+      "/media/微信图片_2026-12-02_103348_682.jpg"
+    ],
+    "description": "908970-0008   \n1010036993  \nZLZ051"
+  },
+  {
     "name": "937942-5001S  1118300YAC GT17 TURBOCHARGER",
     "brand": "brands/other-turbocharger-brands.json",
     "category": "categories/turbocharger.json",
