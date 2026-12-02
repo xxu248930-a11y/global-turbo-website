@@ -1,0 +1,15 @@
+{
+  "name": "Turbocharger for Xichai China VI Engines 885108-0010",
+  "brand": "brands/other-turbocharger-brands.json",
+  "category": "categories/turbocharger.json",
+  "model": "GT35",
+  "oem": "885108-0010",
+  "image": "/media/微信图片_2026-12-02_113736_835.jpg",
+  "images": [
+    "/media/微信图片_2026-12-02_113747_884.jpg",
+    "/media/微信图片_2026-12-02_113750_842.jpg",
+    "/media/微信图片_2026-12-02_113753_690.jpg",
+    "/media/微信图片_2026-12-02_113756_803.jpg"
+  ],
+  "description": "Turbocharger for Xichai China VI Engines\n\nGT35\n\n885108-0010\n\n1118010BL3K-2050SH\n\n885108-0008\n\n1118010BL3H-2020SH"
+}
