@@ -1,0 +1,14 @@
+{
+  "name": "Holset Foton China VI Turbocharger HE300WG 6512993 6513000",
+  "brand": "brands/holset.json",
+  "category": "categories/turbocharger.json",
+  "model": "HE300WG",
+  "oem": " 6512993",
+  "image": "/media/微信图片_2026-12-02_091625_400.jpg",
+  "images": [
+    "/media/微信图片_2026-12-02_091635_223.jpg",
+    "/media/微信图片_2026-12-02_091638_280.jpg",
+    "/media/微信图片_2026-12-02_091642_007.jpg"
+  ],
+  "description": "Holset Foton China VI Turbocharger HE300WG 6512993 6513000"
+}
