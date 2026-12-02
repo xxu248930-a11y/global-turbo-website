@@ -1,0 +1,15 @@
+{
+  "name": "Holset OE-fitment  Dongfeng Cummins QSZ13 Engine, 750 hp 5609818",
+  "brand": "brands/holset.json",
+  "category": "categories/turbocharger.json",
+  "model": "HE500WG",
+  "oem": "5609818",
+  "image": "/media/微信图片_2026-12-02_105205_521.jpg",
+  "images": [
+    "/media/微信图片_2026-12-02_105209_041.jpg",
+    "/media/微信图片_2026-12-02_105212_578.jpg",
+    "/media/微信图片_2026-12-02_105148_371.jpg",
+    "/media/微信图片_2026-12-02_105201_233.jpg"
+  ],
+  "description": "Holset OE-fitment\n\nDongfeng Cummins QSZ13 Engine, 750 hp  \n5609818 5605346 HE500WG\n\nHE500WG\n\n5605346/5605347\n\nTurbocharger"
+}
