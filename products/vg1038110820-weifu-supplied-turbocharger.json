@@ -1,0 +1,14 @@
+{
+  "name": "VG1038110820 Weifu-supplied turbocharger",
+  "brand": "brands/other-turbocharger-brands.json",
+  "category": "categories/turbocharger.json",
+  "model": "WF70P",
+  "oem": "VG1038110820",
+  "images": [
+    "/media/微信图片_2026-12-02_092409_696.jpg",
+    "/media/微信图片_2026-12-02_092421_040.jpg",
+    "/media/微信图片_2026-12-02_092424_744.jpg",
+    "/media/微信图片_2026-12-02_092428_448.jpg"
+  ],
+  "description": "70001305  \n180700079400"
+}
