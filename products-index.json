@@ -169,6 +169,22 @@
     "description": "2148800106-ls  \n26526w0254"
   },
   {
+    "name": "641980 E9C00 Longqing Natural Gas Turbocharger",
+    "brand": "brands/holset.json",
+    "category": "categories/turbocharger.json",
+    "model": "HE400WG",
+    "oem": "641980",
+    "image": "/media/微信图片_2026-12-03_103947_579.jpg",
+    "images": [
+      "/media/微信图片_2026-12-03_103911_492.jpg",
+      "/media/微信图片_2026-12-03_103923_787.jpg",
+      "/media/微信图片_2026-12-03_103951_316.jpg",
+      "/media/微信图片_2026-12-03_103954_683.jpg",
+      "/media/微信图片_2026-12-03_103957_956.jpg"
+    ],
+    "description": "Holset OE-supplied\n\nDongfeng Longqing 460 (China VI emission standard, gas-powered)\n\nHE400WG\n\n5641980/5610026\n\n1118010-E9C00\n\nTurbocharger"
+  },
+  {
     "name": "823296-0003 24105975 Buick 1.4T Turbocharger",
     "brand": "brands/other-turbocharger-brands.json",
     "category": "categories/turbocharger.json",
