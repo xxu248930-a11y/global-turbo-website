@@ -606,6 +606,21 @@
     "description": "Suitable for JMC 2.0T JX4D20A6L Turbocharger GTE14 SKP2-6K682-AA 871672-5001 871672-0001 SKP26K682AA  \n871672-5002S  KP2-6K682-AA"
   },
   {
+    "name": "KYJP055K-200J Kangyue Turbocharger",
+    "brand": "brands/other-turbocharger-brands.json",
+    "category": "categories/turbocharger.json",
+    "model": "MW526007",
+    "oem": "K2055030069",
+    "image": "/media/微信图片_2026-12-03_204201_956.jpg",
+    "images": [
+      "/media/微信图片_2026-12-03_204218_435.jpg",
+      "/media/微信图片_2026-12-03_204222_204.jpg",
+      "/media/微信图片_2026-12-03_204225_757.jpg",
+      "/media/微信图片_2026-12-03_204228_652.jpg"
+    ],
+    "description": "K2055030069  \nKYJP055K-200J"
+  },
+  {
     "name": "Premium supply of turbochargers for Yuchai China V (Euro V) engines E6000-1118100-752 ",
     "brand": "brands/other-turbocharger-brands.json",
     "category": "categories/turbocharger.json",
