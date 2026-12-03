@@ -414,6 +414,21 @@
     "description": "BV40 54409880040   \n1044100FD020   \nFD020  \nBF90104676200070"
   },
   {
+    "name": "Brand new, original Garrett 886688-0003 turbocharger for Weichai WP3N 3L 150hp engine  1004429660",
+    "brand": "brands/garrett.json",
+    "category": "categories/turbocharger.json",
+    "model": "GT1749",
+    "oem": "1004429660",
+    "image": "/media/微信图片_2026-12-03_155953_753.jpg",
+    "images": [
+      "/media/微信图片_2026-12-03_160005_256.jpg",
+      "/media/微信图片_2026-12-03_160008_617.jpg",
+      "/media/微信图片_2026-12-03_160012_848.jpg",
+      "/media/微信图片_2026-12-03_160015_784.jpg"
+    ],
+    "description": "004429660,1004429666,100334418  \n886688-0003/5003S/0011/5011S"
+  },
+  {
     "name": "Chery 1.5T (China VI emission standard) turbocharger NGT13Z 853472-0004     E4T15C-1118010",
     "brand": "brands/holset.json",
     "category": "categories/turbocharger.json",
