@@ -275,6 +275,22 @@
     "description": "908970-0008   \n1010036993  \nZLZ051"
   },
   {
+    "name": "915580-0004/5803015971/Turbocharger",
+    "brand": "brands/garrett.json",
+    "category": "categories/turbocharger.json",
+    "model": "GT17",
+    "oem": "915580-0004",
+    "image": "/media/微信图片_2026-12-03_202707_067.jpg",
+    "images": [
+      "/media/微信图片_2026-12-03_202711_260.jpg",
+      "/media/微信图片_2026-12-03_202715_380.jpg",
+      "/media/微信图片_2026-12-03_202718_779.jpg",
+      "/media/微信图片_2026-12-03_202648_884.jpg",
+      "/media/微信图片_2026-12-03_202700_804.jpg"
+    ],
+    "description": "New product\n\n915580-0004\n\n5803015971\n\nGT17"
+  },
+  {
     "name": "928382-0005 101607082 turbocharger",
     "brand": "brands/garrett.json",
     "category": "categories/turbocharger.json",
