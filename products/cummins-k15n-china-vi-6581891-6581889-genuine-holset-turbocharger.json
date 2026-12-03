@@ -1,0 +1,16 @@
+{
+  "name": "Cummins K15N (China VI) 6581891 6581889 Genuine Holset turbocharger",
+  "brand": "brands/holset.json",
+  "category": "categories/turbocharger.json",
+  "model": "HE300WG",
+  "oem": "6581889",
+  "image": "/media/微信图片_2026-12-03_104415_651.jpg",
+  "images": [
+    "/media/微信图片_2026-12-03_104419_364.jpg",
+    "/media/微信图片_2026-12-03_104422_620.jpg",
+    "/media/微信图片_2026-12-03_104426_774.jpg",
+    "/media/微信图片_2026-12-03_104430_491.jpg",
+    "/media/微信图片_2026-12-03_104405_220.jpg"
+  ],
+  "description": "6581889 6581891 HE300WG  \nTurbine Housing WK0265, 6529409 / 6529410, HE300WG, Gen 3.5, 8.5 cm² A/R, for Cummins China VI (National VI) 630 hp B-series engine, 6581889 / 6581891\n\n6581888 \n\n15N Gen 3.5"
+}
