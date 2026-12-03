@@ -677,6 +677,21 @@
     "description": "6583119 6534306 HE400WG \n\n1016437809"
   },
   {
+    "name": "Weichai WP13H (China VI Emission Standard) 888733-0024",
+    "brand": "brands/garrett.json",
+    "category": "categories/turbocharger.json",
+    "model": "GT4288",
+    "oem": "888733-0024",
+    "image": "/media/微信图片_2026-12-03_150559_726.jpg",
+    "images": [
+      "/media/微信图片_2026-12-03_150611_497-1.jpg",
+      "/media/微信图片_2026-12-03_150614_728.jpg",
+      "/media/微信图片_2026-12-03_150617_712.jpg",
+      "/media/微信图片_2026-12-03_150621_142.jpg"
+    ],
+    "description": "Weichai WP13H (China VI Emission Standard)\n\n919442-5001S\n\n1005201993\n\n888733-0024\n\nGenuine Garrett Turbocharger"
+  },
+  {
     "name": "X10018457 D20TCIF-120044 DEV-Z20 101401096650 Turbocharger",
     "brand": "brands/other-turbocharger-brands.json",
     "category": "categories/turbocharger.json",
