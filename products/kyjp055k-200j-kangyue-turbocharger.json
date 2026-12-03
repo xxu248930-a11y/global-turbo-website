@@ -1,0 +1,15 @@
+{
+  "name": "KYJP055K-200J Kangyue Turbocharger",
+  "brand": "brands/other-turbocharger-brands.json",
+  "category": "categories/turbocharger.json",
+  "model": "MW526007",
+  "oem": "K2055030069",
+  "image": "/media/微信图片_2026-12-03_204201_956.jpg",
+  "images": [
+    "/media/微信图片_2026-12-03_204218_435.jpg",
+    "/media/微信图片_2026-12-03_204222_204.jpg",
+    "/media/微信图片_2026-12-03_204225_757.jpg",
+    "/media/微信图片_2026-12-03_204228_652.jpg"
+  ],
+  "description": "K2055030069  \nKYJP055K-200J"
+}
