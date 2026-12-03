@@ -1,0 +1,14 @@
+{
+  "name": "B48F-A Turbocharger for Xichai 600hp Gas Engine 939923-5001",
+  "brand": "brands/holset.json",
+  "category": "categories/turbocharger.json",
+  "model": "GT3582",
+  "oem": "939923-5001",
+  "image": "/media/微信图片_2026-12-03_105347_026.jpg",
+  "images": [
+    "/media/微信图片_2026-12-03_105350_698.jpg",
+    "/media/微信图片_2026-12-03_105354_089.jpg",
+    "/media/微信图片_2026-12-03_105333_587.jpg"
+  ],
+  "description": "Xichai China VI-B\n\n890470-0007\n\n1118010A48F\\_B\n\n939923-0001\n\n1118010B48F-A\n\nXichai China VI\n\nAM60/.67 Upgraded Version"
+}
