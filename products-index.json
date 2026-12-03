@@ -576,6 +576,20 @@
     "description": "S00067871+01 250372291 TURBOCHARGER"
   },
   {
+    "name": "Sany Pump Truck D07S3 D07C5T1 Turbocharger",
+    "brand": "brands/other-turbocharger-brands.json",
+    "category": "categories/turbocharger.json",
+    "model": "MW625016",
+    "oem": "MW625016",
+    "image": "/media/微信图片_2026-12-03_151216_855.jpg",
+    "images": [
+      "/media/微信图片_2026-12-03_151229_454.jpg",
+      "/media/微信图片_2026-12-03_151232_791.jpg",
+      "/media/微信图片_2026-12-03_151236_158.jpg"
+    ],
+    "description": "MW625016  \nD07S3 D07C5T1   \nKYJP-085K-012T"
+  },
+  {
     "name": "Shangchai Natural Gas Turbocharger S00013411",
     "brand": "brands/other-turbocharger-brands.json",
     "category": "categories/turbocharger.json",
