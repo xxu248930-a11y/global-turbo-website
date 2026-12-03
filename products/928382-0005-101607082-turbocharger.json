@@ -1,0 +1,14 @@
+{
+  "name": "928382-0005 101607082 turbocharger",
+  "brand": "brands/garrett.json",
+  "category": "categories/turbocharger.json",
+  "model": "CD0348",
+  "oem": "928382-0005",
+  "image": "/media/微信图片_2026-12-03_142418_573.jpg",
+  "images": [
+    "/media/微信图片_2026-12-03_142422_934.jpg",
+    "/media/微信图片_2026-12-03_142426_054.jpg",
+    "/media/微信图片_2026-12-03_142406_255.jpg"
+  ],
+  "description": "928382-0005\n\n101607082"
+}
