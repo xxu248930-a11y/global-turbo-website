@@ -1,6 +1,6 @@
 {
   "name": "Turbocharger for Xichai China VI Engines 885108-0010",
-  "brand": "brands/other-turbocharger-brands.json",
+  "brand": "brands/garrett.json",
   "category": "categories/turbocharger.json",
   "model": "GT35",
   "oem": "885108-0010",
