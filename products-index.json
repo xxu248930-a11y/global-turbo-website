@@ -383,6 +383,19 @@
     "description": "Part Number: 848212-5002SInterchangeable Number: 848212-0002, 848212-5002, 736554-0015,736554-5015,736554-5015S, 759622-0005,759622-5005,759622-5005S,790032-0004,790032-5004,790032-5004S,800799-0002,800799-5002,800799-5002S,800799-0003,800799-5003,800799-\n\n5003S\n\nOEM Number: 12642314, 12642129\n\nTurbo Model: GT3788VA\n\nManufacturer: Garrett\n\nYear: 2011-\n\nEngine: Duramax LMLDisplacement: 6.6LPower: 397 HP\n\nEngine Manufacturer: DMAX\n\nSpeed:3000 RPM\n\nApplication:\n\n2011- GM, Chevrolet with Duramax LML Engine"
   },
   {
+    "name": "HA10041127 HA08169 Kangyue-supplied turbocharger with stainless steel turbine housing",
+    "brand": "brands/other-turbocharger-brands.json",
+    "category": "categories/turbocharger.json",
+    "oem": "HA10041127 ",
+    "image": "/media/微信图片_2026-12-03_103028_596.jpg",
+    "images": [
+      "/media/微信图片_2026-12-03_103032_227.jpg",
+      "/media/微信图片_2026-12-03_103035_428.jpg",
+      "/media/微信图片_2026-12-03_103038_596.jpg"
+    ],
+    "description": "K0JP055K518 YN30QNF Stainless Steel Turbine Housing\n\nHA10046371\n\nHA10046372\n\nHA10041127"
+  },
+  {
     "name": "Holset Foton China VI Turbocharger HE300WG 6512993 6513000",
     "brand": "brands/holset.json",
     "category": "categories/turbocharger.json",
