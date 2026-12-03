@@ -306,6 +306,23 @@
     "description": "Yunnei China VI Natural Gas DEV-G20 Turbocharger\n\n101403007050\n\nZJ35-G10040708\n\n1644810010-1-LS\n\nG20TNF-120002\n\nSupplied by Weifu Tianli"
   },
   {
+    "name": "BorgWarner Model：BV40 54409880040 1044100FD020 for JAC 2.0T",
+    "brand": "brands/borgwarner.json",
+    "category": "categories/turbocharger.json",
+    "model": "BV40",
+    "oem": "54409880040",
+    "image": "/media/微信图片_2026-12-03_102126_092.jpg",
+    "images": [
+      "/media/微信图片_2026-12-03_102107_319.jpg",
+      "/media/微信图片_2026-12-03_102119_212.jpg",
+      "/media/微信图片_2026-12-03_102129_523.jpg",
+      "/media/微信图片_2026-12-03_102132_845.jpg",
+      "/media/微信图片_2026-12-03_102138_044.jpg",
+      "/media/微信图片_2026-12-03_102122_740.jpg"
+    ],
+    "description": "BV40 54409880040   \n1044100FD020   \nFD020  \nBF90104676200070"
+  },
+  {
     "name": "Chery 1.5T (China VI emission standard) turbocharger NGT13Z 853472-0004     E4T15C-1118010",
     "brand": "brands/holset.json",
     "category": "categories/turbocharger.json",
