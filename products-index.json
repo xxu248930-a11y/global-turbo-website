@@ -203,6 +203,20 @@
     "description": "Holset OE-supplied\n\nDongfeng Longqing 460 (China VI emission standard, gas-powered)\n\nHE400WG\n\n5641980/5610026\n\n1118010-E9C00\n\nTurbocharger"
   },
   {
+    "name": "6521781 6521780 HE300WG TURBOCHARGER",
+    "brand": "brands/holset.json",
+    "category": "categories/turbocharger.json",
+    "model": "HE300WG",
+    "oem": "6521781 ",
+    "image": "/media/微信图片_2026-12-03_201802_491.jpg",
+    "images": [
+      "/media/微信图片_2026-12-03_201806_403.jpg",
+      "/media/微信图片_2026-12-03_201810_386.jpg",
+      "/media/微信图片_2026-12-03_201741_657.jpg"
+    ],
+    "description": "6521781 6521780 HE300WG TURBOCHARGER"
+  },
+  {
     "name": "823296-0003 24105975 Buick 1.4T Turbocharger",
     "brand": "brands/other-turbocharger-brands.json",
     "category": "categories/turbocharger.json",
