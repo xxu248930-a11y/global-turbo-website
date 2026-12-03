@@ -1,0 +1,17 @@
+{
+  "name": "BorgWarner Model：BV40 54409880040 1044100FD020 for JAC 2.0T",
+  "brand": "brands/borgwarner.json",
+  "category": "categories/turbocharger.json",
+  "model": "BV40",
+  "oem": "54409880040",
+  "image": "/media/微信图片_2026-12-03_102126_092.jpg",
+  "images": [
+    "/media/微信图片_2026-12-03_102107_319.jpg",
+    "/media/微信图片_2026-12-03_102119_212.jpg",
+    "/media/微信图片_2026-12-03_102129_523.jpg",
+    "/media/微信图片_2026-12-03_102132_845.jpg",
+    "/media/微信图片_2026-12-03_102138_044.jpg",
+    "/media/微信图片_2026-12-03_102122_740.jpg"
+  ],
+  "description": "BV40 54409880040   \n1044100FD020   \nFD020  \nBF90104676200070"
+}
