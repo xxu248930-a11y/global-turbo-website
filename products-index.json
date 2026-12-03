@@ -44,6 +44,24 @@
     "description": "Part Number: 5326260 Interchangeable Number: 5328973, 5502914, 5502914, 5326268,5326270,5328973,5326244,5326246,5321675,5502902OEM Number: 5328973, 5502914, 5502914, 5326268, 5326270, 5328973,5326244,5326246Turbo Model: HE200VG\n\nManufacturer: Holset\n\nEngine: QSB\n\nDisplacement: 4.5LEmission Standard: Tier 4\n\nEngine Manufacturer: Cummins\n\nFuel: Diesel\n\nAngle a (Compressor Housing): 270°\n\nAngle B (Turbine Housing): 133°\n\nElectric Actuator: 5454801 (24 Volt)\n\nApplication:\n\nIndustrial with Cummins QSB Engine"
   },
   {
+    "name": "1997-04 Hino Highway Truck/Bus GT3576D Turbocharger 750849-0001",
+    "brand": "brands/garrett.json",
+    "category": "categories/turbocharger.json",
+    "model": "GT3576D",
+    "oem": "17201-E0A40 ",
+    "image": "/media/微信图片_2026-12-03_105006_985.jpg",
+    "images": [
+      "/media/微信图片_2026-12-03_104954_321.jpg",
+      "/media/微信图片_2026-12-03_105003_641.jpg",
+      "/media/微信图片_2026-12-03_105010_801.jpg",
+      "/media/微信图片_2026-12-03_105013_961.jpg"
+    ],
+    "oem_numbers": [
+      "17201-E0A40, 17201E0A40, 24100-3251A, 241003251, 241003251A, 241003251B, 241003251C, S24100-3251, S24100-3251R, S241003251, S241003251R"
+    ],
+    "description": "\n|  |  |\n| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------- |\n| Part Number | 750849-5001S |\n| Previous Version | 750849-1, 479016-0001, 479016-0002, 750849-0001, 750849-0002 |\n| OE number | 17201-E0A40, 17201E0A40, 24100-3251A, 241003251, 241003251A, 241003251B, 241003251C, S24100-3251, S24100-3251R, S241003251, S241003251R |\n| Year | 1997-04 |\n| Description | Highway Truck |\n| CHRA | 700267-0001 (700267-5001S, 700267-0002)(1000010127) |\n| Model | FD, FE, FF, GC, SG |\n| Turbo Model | GT3576D, GT3576DL, GT3576LD |\n| Engine | J08C-TI |\n| Displacement | 7.96L, 8000 ccm, 6 Cylinders |\n| KW | 253 |\n| Fuel | Diesel |\n| Bearing Housing | 479822-0002 (Water Cooled)(1900011040B) |\n| Turbine Wheel | 451360-0002 (451360-0001)(Ind. 67.97 mm, Exd. 60. mm, Trm 10.89, 10 Blades)(1100016037) |\n| Comp. Wheel | 434292-0011 (434292-0009)(Ind. 76.3 mm, Exd. 57. mm, Trm 6.68, 6+6 Blades, Superback)(1200016266Z) |\n| Back plate | 480301-0001 (448301-0001)(carbon seal)(1300016135) |\n| Heat shield Number | 447553-0005 (2030016048) |\n| Repair Kit | 709147-0001 (1102032750, 5000010173) $127.00 NEW IN STOCK |\n| Turbine Housing | 447685-0060 |\n| Compressor Cover | 409589-0496 |\n| Actuator | 480021-0017 (2061016744) |\n| Manufacturer | Honeywell-Garrett |\n\n## **Applications**\n\n**1997-04 Hino Highway Truck with J08C-TI Engine**"
+  },
+  {
     "name": "260801235 s00037480 Turbocharger",
     "brand": "brands/other-turbocharger-brands.json",
     "category": "categories/turbocharger.json",
