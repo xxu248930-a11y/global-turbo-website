@@ -232,6 +232,21 @@
     "description": "852193-5002S\n\nH0001S\n\nNGT1444"
   },
   {
+    "name": "883789-5004 883789-0004 883789-5004S Turbocharger",
+    "brand": "brands/garrett.json",
+    "category": "categories/turbocharger.json",
+    "model": "GT15",
+    "oem": "883789-5004",
+    "image": "/media/微信图片_2026-12-03_155508_791.jpg",
+    "images": [
+      "/media/微信图片_2026-12-03_155512_048.jpg",
+      "/media/微信图片_2026-12-03_155515_832.jpg",
+      "/media/微信图片_2026-12-03_155518_914.jpg",
+      "/media/微信图片_2026-12-03_155458_152.jpg"
+    ],
+    "description": "883789-5004   \n883789-0004  \n860334-0011  \nXD0038S"
+  },
+  {
     "name": "908970-0008 1010036993 TURBO",
     "brand": "brands/garrett.json",
     "category": "categories/turbocharger.json",
