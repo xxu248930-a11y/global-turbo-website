@@ -354,6 +354,20 @@
     "description": "Yunnei China VI Natural Gas DEV-G20 Turbocharger\n\n101403007050\n\nZJ35-G10040708\n\n1644810010-1-LS\n\nG20TNF-120002\n\nSupplied by Weifu Tianli"
   },
   {
+    "name": "AEG08B Great Wall 1.5 (China VI emission standard) 1118100AEG08B",
+    "brand": "brands/other-turbocharger-brands.json",
+    "category": "categories/turbocharger.json",
+    "oem": "2021022283004",
+    "image": "/media/微信图片_2026-12-03_145616_321.jpg",
+    "images": [
+      "/media/微信图片_2026-12-03_145600_624.jpg",
+      "/media/微信图片_2026-12-03_145609_887.jpg",
+      "/media/微信图片_2026-12-03_145613_304.jpg",
+      "/media/微信图片_2026-12-03_145619_206.jpg"
+    ],
+    "description": "2021022283004  \n1118100AEG08B"
+  },
+  {
     "name": "B48F-A Turbocharger for Xichai 600hp Gas Engine 939923-5001",
     "brand": "brands/holset.json",
     "category": "categories/turbocharger.json",
