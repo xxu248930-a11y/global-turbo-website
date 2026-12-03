@@ -306,7 +306,7 @@
   },
   {
     "name": "937942-5001S  1118300YAC GT17 TURBOCHARGER",
-    "brand": "brands/other-turbocharger-brands.json",
+    "brand": "brands/garrett.json",
     "category": "categories/turbocharger.json",
     "model": "GT17",
     "oem": "937942-5001S",
