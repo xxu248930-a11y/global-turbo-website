@@ -518,6 +518,22 @@
     "description": "PSH0009100 101411071050 1650800006-2 26527W0275"
   },
   {
+    "name": "RPMLT Turbocharger A4710904580 A4710907280 A4710907180 for Detroit Diesel DD13 DD15 Engines",
+    "brand": "brands/other-turbocharger-brands.json",
+    "category": "categories/turbocharger.json",
+    "model": " DD15",
+    "oem": "A4710907180  A4710907280",
+    "image": "/media/微信图片_2026-12-03_105847_824.jpg",
+    "images": [
+      "/media/微信图片_2026-12-03_105851_137.jpg",
+      "/media/微信图片_2026-12-03_105853_785.jpg",
+      "/media/微信图片_2026-12-03_105838_553.jpg"
+    ],
+    "oem_numbers": [
+      "A4710904580 A4710907280 A4710907180, A4710904580, A4710907280, A4710907180, 4710904580, 4710907280, 471-090-7280, A4710904580, A4710907280, A471-090-7280, EA4710904580, EA4710907280, EA471-090-7280, R4710907280 R471-090-7280, RA4710904580,, RA4710907280, RA471-090-7280、A4710907280、DDE A4710907280、DDE RA4710907280、RA4710907280、A4710907180"
+    ]
+  },
+  {
     "name": "S00067871+01 250372291 TURBOCHARGER",
     "brand": "brands/other-turbocharger-brands.json",
     "category": "categories/turbocharger.json",
