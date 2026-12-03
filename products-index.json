@@ -517,6 +517,21 @@
     "description": "Holset OE-fitment\n\nDongfeng Cummins QSZ13 Engine, 750 hp  \n5609818 5605346 HE500WG\n\nHE500WG\n\n5605346/5605347\n\nTurbocharger"
   },
   {
+    "name": "itable for JMC 2.0T JX4D20A6L Turbocharger",
+    "brand": "brands/garrett.json",
+    "category": "categories/turbocharger.json",
+    "model": " GTE14 ",
+    "oem": " KP2-6K682-AA",
+    "image": "/media/微信图片_2026-12-03_151738_318.jpg",
+    "images": [
+      "/media/微信图片_2026-12-03_151725_055.jpg",
+      "/media/微信图片_2026-12-03_151735_174.jpg",
+      "/media/微信图片_2026-12-03_151741_855.jpg",
+      "/media/微信图片_2026-12-03_151744_838.jpg"
+    ],
+    "description": "Suitable for JMC 2.0T JX4D20A6L Turbocharger GTE14 SKP2-6K682-AA 871672-5001 871672-0001 SKP26K682AA  \n871672-5002S  KP2-6K682-AA"
+  },
+  {
     "name": "Premium supply of turbochargers for Yuchai China V (Euro V) engines E6000-1118100-752 ",
     "brand": "brands/other-turbocharger-brands.json",
     "category": "categories/turbocharger.json",
