@@ -1,0 +1,14 @@
+{
+  "name": "Garrett GT25 G1C00-1118100-135 856061-5001S Turbocharger",
+  "brand": "brands/garrett.json",
+  "category": "categories/turbocharger.json",
+  "model": " GT25",
+  "oem": "856061-5001S ",
+  "image": "/media/微信图片_2026-12-03_161635_665.jpg",
+  "images": [
+    "/media/微信图片_2026-12-03_161647_089.jpg",
+    "/media/微信图片_2026-12-03_161654_296.jpg",
+    "/media/微信图片_2026-12-03_161657_160.jpg"
+  ],
+  "description": "856061-5001S  \nGT25 G1C00-1118100-135 856061-5001S\n\nG1C00"
+}
