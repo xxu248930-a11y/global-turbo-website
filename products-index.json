@@ -634,6 +634,21 @@
     "description": "Holset OE-fitment\n\nDongfeng Cummins QSZ13 Engine, 750 hp  \n5609818 5605346 HE500WG\n\nHE500WG\n\n5605346/5605347\n\nTurbocharger"
   },
   {
+    "name": "Holset Original Equipment (OE) 5550311A 5550310 ",
+    "brand": "brands/holset.json",
+    "category": "categories/turbocharger.json",
+    "model": "HE200WG",
+    "oem": "W2603126899A0",
+    "image": "/media/微信图片_2026-12-04_103603_195.jpg",
+    "images": [
+      "/media/微信图片_2026-12-04_103553_762.jpg",
+      "/media/微信图片_2026-12-04_103559_115.jpg",
+      "/media/微信图片_2026-12-04_103607_915.jpg",
+      "/media/微信图片_2026-12-04_103610_917.jpg"
+    ],
+    "description": "5550311A 5550310 HE200WG 1118010-E4701  \nW2603126899A0\n\nDDi50\n\nHolset Original Equipment (OE)"
+  },
+  {
     "name": "itable for JMC 2.0T JX4D20A6L Turbocharger",
     "brand": "brands/garrett.json",
     "category": "categories/turbocharger.json",
