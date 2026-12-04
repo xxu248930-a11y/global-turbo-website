@@ -767,6 +767,21 @@
     "description": "Shangchai Natural Gas Turbocharger\n\nS00013411+01  \n240826032\n\n49134-04200\n\nTurbocharger for SAIC Hongyan Genlion (Natural Gas Models)\n\nImproved, upgraded version—guaranteed to perform well!\n\nLarge stock available for immediate delivery at competitive prices."
   },
   {
+    "name": "Sinotruk-MAN (one unit) 5548426 5548427 202V08200-7272",
+    "brand": "brands/holset.json",
+    "category": "categories/turbocharger.json",
+    "model": "HE200WG",
+    "oem": "5548426",
+    "image": "/media/微信图片_2026-12-04_104228_763.jpg",
+    "images": [
+      "/media/微信图片_2026-12-04_104233_020.jpg",
+      "/media/微信图片_2026-12-04_104236_923.jpg",
+      "/media/微信图片_2026-12-04_104211_498.jpg",
+      "/media/微信图片_2026-12-04_104224_707.jpg"
+    ],
+    "description": "5548427A 5548426 070V09100-7282\n\nMC04\n\nHolset OEM (Original Equipment Manufacturer) component"
+  },
+  {
     "name": "T220166431 TURBO 13058037Hunan Tianyan",
     "brand": "brands/other-turbocharger-brands.json",
     "category": "categories/turbocharger.json",
