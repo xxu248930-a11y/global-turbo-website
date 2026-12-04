@@ -1,0 +1,14 @@
+{
+  "name": "PS10006769 1144800114-1 101401099550 Weifu Tianli OE-supplied turbocharger",
+  "brand": "brands/other-turbocharger-brands.json",
+  "category": "categories/turbocharger.json",
+  "oem": "101401099550",
+  "image": "/media/微信图片_2026-12-04_105627_315.jpg",
+  "images": [
+    "/media/微信图片_2026-12-04_105631_003.jpg",
+    "/media/微信图片_2026-12-04_105633_899.jpg",
+    "/media/微信图片_2026-12-04_105613_939.jpg",
+    "/media/微信图片_2026-12-04_105623_522.jpg"
+  ],
+  "description": "PS10006769 1144800114-1 101401099550"
+}
