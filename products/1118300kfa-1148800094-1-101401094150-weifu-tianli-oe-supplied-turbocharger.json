@@ -1,0 +1,17 @@
+{
+  "name": "1118300KFA 1148800094-1 101401094150 Weifu Tianli OE-supplied turbocharger",
+  "brand": "brands/other-turbocharger-brands.json",
+  "category": "categories/turbocharger.json",
+  "model": "WP70",
+  "oem": "1118300KFA",
+  "image": "/media/微信图片_2026-12-04_105007_290.jpg",
+  "images": [
+    "/media/微信图片_2026-12-04_105010_092.jpg",
+    "/media/微信图片_2026-12-04_105014_971.jpg",
+    "/media/微信图片_2026-12-04_105026_099.jpg",
+    "/media/微信图片_2026-12-04_104948_315.jpg",
+    "/media/微信图片_2026-12-04_104959_650.jpg",
+    "/media/微信图片_2026-12-04_105003_970.jpg"
+  ],
+  "description": "Jiangxi Isuzu (China VI Emission Standard)\n\n1148800094-1-LS\n\n1118300KFA\n\n1152800077-1-LS\n\nMN16K682-MA"
+}
