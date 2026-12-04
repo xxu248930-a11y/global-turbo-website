@@ -166,6 +166,21 @@
     "description": "**OE Nr.**  \n282302F650  28231-2F650   \n282312F650  28230-2F650   \n  \n**KKK Borg Warner OEM Nr.**  \nK03-0430  BV43   \n53039880430  53039980430  53039700430    \n  \n**Hyundai**  \nHyundai Grand Santa Fé 2013/09-2021/12 -- 2.2 CRDi AWD 2199 ccm, 147 KW, 200 PS  \n  \nHyundai Santa Fé III 2015/10-2021/12 DM, DMA 2.2 CRDi 2199 ccm, 147 KW, 200 PS  \nHyundai Santa Fé III 2015/10-2021/12 DM, DMA 2.2 CRDi 4WD 2199 ccm, 147 KW, 200 PS  \n  \n**KIA**  \nKIA Sorento III 2015/01-2021/12 UM 2.2 CRDi 2199 ccm, 147 KW, 200 PS  \nKIA Sorento III 2015/01-2021/12 UM 2.2 CRDi 4WD 2199 ccm, 147 KW, 200 PS"
   },
   {
+    "name": "4047828 3785391 HX50 612601110947 Turbo",
+    "brand": "brands/holset.json",
+    "category": "categories/turbocharger.json",
+    "model": "HX50",
+    "oem": "4047828",
+    "image": "/media/微信图片_2026-12-04_155748_887.jpg",
+    "images": [
+      "/media/微信图片_2026-12-04_155753_607.jpg",
+      "/media/微信图片_2026-12-04_155756_919.jpg",
+      "/media/微信图片_2026-12-04_155726_791.jpg",
+      "/media/微信图片_2026-12-04_155744_415.jpg"
+    ],
+    "description": "4047828 3785391 HX50 612601110947"
+  },
+  {
     "name": "4D32Y40-19001-4 101401110350",
     "brand": "brands/other-turbocharger-brands.json",
     "category": "categories/turbocharger.json",
