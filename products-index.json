@@ -712,6 +712,20 @@
     "description": "Premium supply of turbochargers for Yuchai China V (Euro V) engines E6000-1118100-752"
   },
   {
+    "name": "PS10006769 1144800114-1 101401099550 Weifu Tianli OE-supplied turbocharger",
+    "brand": "brands/other-turbocharger-brands.json",
+    "category": "categories/turbocharger.json",
+    "oem": "101401099550",
+    "image": "/media/微信图片_2026-12-04_105627_315.jpg",
+    "images": [
+      "/media/微信图片_2026-12-04_105631_003.jpg",
+      "/media/微信图片_2026-12-04_105633_899.jpg",
+      "/media/微信图片_2026-12-04_105613_939.jpg",
+      "/media/微信图片_2026-12-04_105623_522.jpg"
+    ],
+    "description": "PS10006769 1144800114-1 101401099550"
+  },
+  {
     "name": "PSH0009100 101411071050 1650800006-2 26527W0275 Weifu Turbocharger",
     "brand": "brands/other-turbocharger-brands.json",
     "category": "categories/turbocharger.json",
