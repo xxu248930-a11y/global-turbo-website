@@ -1,0 +1,15 @@
+{
+  "name": "4047828 3785391 HX50 612601110947 Turbo",
+  "brand": "brands/holset.json",
+  "category": "categories/turbocharger.json",
+  "model": "HX50",
+  "oem": "4047828",
+  "image": "/media/微信图片_2026-12-04_155748_887.jpg",
+  "images": [
+    "/media/微信图片_2026-12-04_155753_607.jpg",
+    "/media/微信图片_2026-12-04_155756_919.jpg",
+    "/media/微信图片_2026-12-04_155726_791.jpg",
+    "/media/微信图片_2026-12-04_155744_415.jpg"
+  ],
+  "description": "4047828 3785391 HX50 612601110947"
+}
