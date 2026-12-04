@@ -160,6 +160,20 @@
     "description": "5410543830018 Quanchai Turbocharger  \n26723w0016"
   },
   {
+    "name": "5604881 5604582 CV060ET Genuine Holset Throttle Valve",
+    "brand": "brands/holset.json",
+    "category": "categories/turbocharger.json",
+    "model": "CV060E",
+    "oem": "5604881 ",
+    "image": "/media/微信图片_2026-12-04_101632_546.jpg",
+    "images": [
+      "/media/微信图片_2026-12-04_101646_186.jpg",
+      "/media/微信图片_2026-12-04_101649_931.jpg",
+      "/media/微信图片_2026-12-04_101653_227.jpg"
+    ],
+    "description": "W2606246747A1  \n5604881   \n5604582"
+  },
+  {
     "name": "6406684/6372400/TURBO/HE500WG turbocharger",
     "brand": "brands/holset.json",
     "category": "categories/turbocharger.json",
