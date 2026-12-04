@@ -221,6 +221,22 @@
     "description": "W2606246747A1  \n5604881   \n5604582"
   },
   {
+    "name": "5608723 6511913 HE150WG Foton Cummins ISF 2.5L NS6",
+    "brand": "brands/holset.json",
+    "category": "categories/turbocharger.json",
+    "model": "HE150WG",
+    "oem": "5608723",
+    "image": "/media/微信图片_2026-12-04_145636_110.jpg",
+    "images": [
+      "/media/微信图片_2026-12-04_145616_645.jpg",
+      "/media/微信图片_2026-12-04_145628_990.jpg",
+      "/media/微信图片_2026-12-04_145632_941.jpg",
+      "/media/微信图片_2026-12-04_145639_613.jpg",
+      "/media/微信图片_2026-12-04_145642_406.jpg"
+    ],
+    "description": "Cummins 2.8 Turbocharger (China V / Euro V standard) / Holset / 5350162 / 5350161 / ISF2.8S5129T / ISF2.8S5148T / 5608723 = 5608722 (requires drilling a hole in one of the exhaust-side bolts) - 5350161"
+  },
+  {
     "name": "6406684/6372400/TURBO/HE500WG turbocharger",
     "brand": "brands/holset.json",
     "category": "categories/turbocharger.json",
