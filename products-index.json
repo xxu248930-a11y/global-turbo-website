@@ -1055,6 +1055,23 @@
     "description": "X10018457  \n D20TCIF-120044   \nDEV-Z20   \n101401096650"
   },
   {
+    "name": "Yunnei China VI 490PLUS ZJ35-SHA10023036 1148800096 Genuine Weifu Tianli Turbocharger",
+    "brand": "brands/other-turbocharger-brands.json",
+    "category": "categories/turbocharger.json",
+    "oem": "SHA10023036",
+    "image": "/media/微信图片_2026-12-04_151049_462.jpg",
+    "images": [
+      "/media/微信图片_2026-12-04_151052_269.jpg",
+      "/media/微信图片_2026-12-04_151055_351.jpg",
+      "/media/微信图片_2026-12-04_151058_678.jpg",
+      "/media/微信图片_2026-12-04_151101_734.jpg",
+      "/media/微信图片_2026-12-04_151030_526.jpg",
+      "/media/微信图片_2026-12-04_151042_573.jpg",
+      "/media/微信图片_2026-12-04_151045_886.jpg"
+    ],
+    "description": "SHA10023036\n\n1148800096\n\n101401095750\n\nOriginal equipment for Yunnei engines"
+  },
+  {
     "name": "Brand New Mitsubishi Turbochargers – Special Offer Turbocharger for Mitsubishi Generator Sets (Model: TD13-47B) 49182-010",
     "brand": "brands/mitsubishi.json",
     "category": "categories/turbocharger.json",
