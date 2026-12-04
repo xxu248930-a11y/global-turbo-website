@@ -1,0 +1,15 @@
+{
+  "name": "KYJP-035K-328T/1010212269 Kangyue Turbocharger",
+  "brand": "brands/other-turbocharger-brands.json",
+  "category": "categories/turbocharger.json",
+  "model": "MV522148",
+  "oem": "1010212269 ",
+  "image": "/media/微信图片_2026-12-04_154148_871.jpg",
+  "images": [
+    "/media/微信图片_2026-12-04_154152_479.jpg",
+    "/media/微信图片_2026-12-04_154156_103.jpg",
+    "/media/微信图片_2026-12-04_154159_533.jpg",
+    "/media/微信图片_2026-12-04_154136_927.jpg"
+  ],
+  "description": "K2035030054  \n1010212269"
+}
