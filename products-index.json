@@ -1,5 +1,20 @@
 [
   {
+    "name": "101401059950 B546/A 1154800003-1 Weifu Tianli Original Equipment (OE) Component",
+    "brand": "brands/other-turbocharger-brands.json",
+    "category": "categories/turbocharger.json",
+    "model": "B546/A",
+    "image": "/media/微信图片_2026-12-04_110855_876.jpg",
+    "images": [
+      "/media/微信图片_2026-12-04_110858_412.jpg",
+      "/media/微信图片_2026-12-04_110901_643.jpg",
+      "/media/微信图片_2026-12-04_110904_996.jpg",
+      "/media/微信图片_2026-12-04_110848_636.jpg",
+      "/media/微信图片_2026-12-04_110852_212.jpg"
+    ],
+    "description": "101401059950 B546/A 1154800003-1 turbo"
+  },
+  {
     "name": "101401144750  4A3R-T31.730100-1 JP52 Turbocharger",
     "brand": "brands/other-turbocharger-brands.json",
     "category": "categories/turbocharger.json",
