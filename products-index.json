@@ -252,6 +252,19 @@
     "description": "Cummins 2.8 Turbocharger (China V / Euro V standard) / Holset / 5350162 / 5350161 / ISF2.8S5129T / ISF2.8S5148T / 5608723 = 5608722 (requires drilling a hole in one of the exhaust-side bolts) - 5350161"
   },
   {
+    "name": "5610523 Turbocharger",
+    "brand": "brands/holset.json",
+    "category": "categories/turbocharger.json",
+    "model": "HE3500WG",
+    "oem": "5610523",
+    "image": "/media/微信图片_2026-12-04_153457_630.jpg",
+    "images": [
+      "/media/微信图片_2026-12-04_153500_486.jpg",
+      "/media/微信图片_2026-12-04_153503_375.jpg",
+      "/media/微信图片_2026-12-04_153447_230.jpg"
+    ]
+  },
+  {
     "name": "6406684/6372400/TURBO/HE500WG turbocharger",
     "brand": "brands/holset.json",
     "category": "categories/turbocharger.json",
