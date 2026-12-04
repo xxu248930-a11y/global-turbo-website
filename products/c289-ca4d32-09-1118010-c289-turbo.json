@@ -1,0 +1,14 @@
+{
+  "name": "C289 CA4D32-09 1118010-C289 TURBO",
+  "brand": "brands/other-turbocharger-brands.json",
+  "category": "categories/turbocharger.json",
+  "model": "JP60S",
+  "oem": "1118010-C289",
+  "image": "/media/微信图片_2026-12-04_145451_053.jpg",
+  "images": [
+    "/media/微信图片_2026-12-04_145454_237.jpg",
+    "/media/微信图片_2026-12-04_145457_078.jpg",
+    "/media/微信图片_2026-12-04_145440_910.jpg"
+  ],
+  "description": "1118010-C289  \n00JP06S042  \nML529062"
+}
