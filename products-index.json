@@ -1055,6 +1055,20 @@
     "description": "X10018457  \n D20TCIF-120044   \nDEV-Z20   \n101401096650"
   },
   {
+    "name": "Xichai China VI Engine Turbocharger 1118010-E50-0000WY 101411067350 2148800060-1-LS",
+    "brand": "brands/other-turbocharger-brands.json",
+    "category": "categories/turbocharger.json",
+    "oem": "101411067350",
+    "image": "/media/微信图片_2026-12-04_152305_646.jpg",
+    "images": [
+      "/media/微信图片_2026-12-04_152256_302.jpg",
+      "/media/微信图片_2026-12-04_152259_422.jpg",
+      "/media/微信图片_2026-12-04_152302_512.jpg",
+      "/media/微信图片_2026-12-04_152308_557.jpg"
+    ],
+    "description": "CA4DB2-16E68\n\n1118010-E50-0000WY  \n\n2148800060 \n\n101411067350\n\nE45-0000SH"
+  },
+  {
     "name": "Xichai Power (FAW Jiefang Engine) – China VI Emission Standard 1118010AE50-2001WY 2148800113 101411083050 Genuine Weifu Tianli Turbocharger",
     "brand": "brands/other-turbocharger-brands.json",
     "category": "categories/turbocharger.json",
