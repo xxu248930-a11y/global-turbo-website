@@ -249,6 +249,24 @@
     "description": "Holset OE-supplied\n\nDongfeng Longqing 460 (China VI emission standard, gas-powered)\n\nHE400WG\n\n5641980/5610026\n\n1118010-E9C00\n\nTurbocharger"
   },
   {
+    "name": "6517861A 6517839 HE400WG 1015489488 Holset Original Equipment (OE)",
+    "brand": "brands/holset.json",
+    "category": "categories/turbocharger.json",
+    "model": "HE400WG",
+    "oem": "6517839 ",
+    "image": "/media/微信图片_2026-12-04_110040_154.jpg",
+    "images": [
+      "/media/微信图片_2026-12-04_110043_698.jpg",
+      "/media/微信图片_2026-12-04_110046_595.jpg",
+      "/media/微信图片_2026-12-04_110049_747.jpg",
+      "/media/微信图片_2026-12-04_110054_243.jpg",
+      "/media/微信图片_2026-12-04_110020_691.jpg",
+      "/media/微信图片_2026-12-04_110031_363.jpg",
+      "/media/微信图片_2026-12-04_110035_731.jpg"
+    ],
+    "description": "W2512157640A1  \n6517861A 6517839 HE400WG 1015489488"
+  },
+  {
     "name": "6521781 6521780 HE300WG TURBOCHARGER",
     "brand": "brands/holset.json",
     "category": "categories/turbocharger.json",
