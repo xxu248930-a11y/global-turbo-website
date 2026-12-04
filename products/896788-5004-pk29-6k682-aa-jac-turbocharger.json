@@ -1,0 +1,14 @@
+{
+  "name": "896788-5004 PK29-6K682-AA JAC Turbocharger",
+  "brand": "brands/garrett.json",
+  "category": "categories/turbocharger.json",
+  "model": " GTE14",
+  "oem": "896788-5004 ",
+  "image": "/media/微信图片_2026-12-04_152943_301.jpg",
+  "images": [
+    "/media/微信图片_2026-12-04_152946_678.jpg",
+    "/media/微信图片_2026-12-04_152949_582.jpg",
+    "/media/微信图片_2026-12-04_152933_526.jpg"
+  ],
+  "description": "JMC 2.0L China VI Turbocharger (4D20C6H = 4D20B6H)\n\nPK29-6K682-AA\n\n896788-5004 / 896788-5009\n\nPK29-6K682-AB\n\nTransit V362 - 896788-5009"
+}
