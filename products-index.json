@@ -473,6 +473,20 @@
     "description": "Chery 1.5T (China VI emission standard) turbocharger NGT13Z 853472-0004     E4T15C-1118010"
   },
   {
+    "name": "Cummins China VI HE550WG 5645968 5645971",
+    "brand": "brands/holset.json",
+    "category": "categories/turbocharger.json",
+    "model": "HE550WG",
+    "oem": "5645968 ",
+    "image": "/media/微信图片_2026-12-04_100439_937.jpg",
+    "images": [
+      "/media/微信图片_2026-12-04_100443_403.jpg",
+      "/media/微信图片_2026-12-04_100446_681.jpg",
+      "/media/微信图片_2026-12-04_100408_570.jpg"
+    ],
+    "description": "Cummins China VI HE550WG 5645968 5645971"
+  },
+  {
     "name": "Cummins K15N (China VI) 6581891 6581889 Genuine Holset turbocharger",
     "brand": "brands/holset.json",
     "category": "categories/turbocharger.json",
