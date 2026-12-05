@@ -906,6 +906,20 @@
     "description": "251170367600  \nT0AAF00M7D  \nWT05NP  \n1531002261"
   },
   {
+    "name": "Mitsubishi Japan ​49185-04020 TE06H-16M",
+    "brand": "brands/mitsubishi.json",
+    "category": "categories/turbocharger.json",
+    "model": "​TE06H-16M",
+    "oem": " ​49185-04020",
+    "image": "/media/微信图片_2026-12-05_113548_179.jpg",
+    "images": [
+      "/media/微信图片_2026-12-05_113537_947.jpg",
+      "/media/微信图片_2026-12-05_113551_603.jpg",
+      "/media/微信图片_2026-12-05_113554_604.jpg"
+    ],
+    "description": "49185-04020\n\n​TE06H-16M"
+  },
+  {
     "name": "Premium supply of turbochargers for Yuchai China V (Euro V) engines E6000-1118100-752 ",
     "brand": "brands/other-turbocharger-brands.json",
     "category": "categories/turbocharger.json",
