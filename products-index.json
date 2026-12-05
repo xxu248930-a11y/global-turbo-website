@@ -965,6 +965,21 @@
     "description": "Shangchai Natural Gas Turbocharger\n\nS00013411+01  \n240826032\n\n49134-04200\n\nTurbocharger for SAIC Hongyan Genlion (Natural Gas Models)\n\nImproved, upgraded version—guaranteed to perform well!\n\nLarge stock available for immediate delivery at competitive prices."
   },
   {
+    "name": "Sinotruk MAN MC07 (China VI Emission Standard)  11589880057",
+    "brand": "brands/borgwarner.json",
+    "category": "categories/turbocharger.json",
+    "model": "WF70P",
+    "oem": "11589880057",
+    "image": "/media/微信图片_2026-12-05_105216_770.jpg",
+    "images": [
+      "/media/微信图片_2026-12-05_105227_626.jpg",
+      "/media/微信图片_2026-12-05_105230_571.jpg",
+      "/media/微信图片_2026-12-05_105233_794.jpg",
+      "/media/微信图片_2026-12-05_105244_803.jpg"
+    ],
+    "description": "Sinotruk MAN MC07 (China VI Emission Standard)\n\n11589880057\n\n082V09100-7725  \n260601015700\n\n1014011268\n\n1531001212\n\nGenuine Weifu-Intermech Turbocharger"
+  },
+  {
     "name": "Sinotruk-MAN (one unit) 5548426 5548427 202V08200-7272",
     "brand": "brands/holset.json",
     "category": "categories/turbocharger.json",
