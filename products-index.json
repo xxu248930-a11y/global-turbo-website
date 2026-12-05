@@ -355,6 +355,21 @@
     "description": "6521781 6521780 HE300WG TURBOCHARGER"
   },
   {
+    "name": "7409063810003 Kangyue Turbocharger",
+    "brand": "brands/other-turbocharger-brands.json",
+    "category": "categories/turbocharger.json",
+    "model": "MVB03001",
+    "oem": "7409063810003",
+    "image": "/media/微信图片_2026-12-05_103524_915.jpg",
+    "images": [
+      "/media/微信图片_2026-12-05_103527_962.jpg",
+      "/media/微信图片_2026-12-05_103531_250.jpg",
+      "/media/微信图片_2026-12-05_103534_721.jpg",
+      "/media/微信图片_2026-12-05_103506_507.jpg"
+    ],
+    "description": "7409063810003  \nK0JP035K378  \nK2035030051"
+  },
+  {
     "name": "823296-0003 24105975 Buick 1.4T Turbocharger",
     "brand": "brands/other-turbocharger-brands.json",
     "category": "categories/turbocharger.json",
