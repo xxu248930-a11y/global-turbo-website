@@ -1,0 +1,13 @@
+{
+  "name": "28231-2JTA0 Hyundai 2.0T",
+  "brand": "brands/other-turbocharger-brands.json",
+  "category": "categories/turbocharger.json",
+  "oem": "28231-2JA0",
+  "image": "/media/微信图片_2026-12-05_111316_083.jpg",
+  "images": [
+    "/media/微信图片_2026-12-05_111311_763.jpg",
+    "/media/微信图片_2026-12-05_111319_339.jpg"
+  ],
+  "origin": "中国",
+  "description": "28231-2JA0  \nKVAADF5501  \nF02A2008260022"
+}
