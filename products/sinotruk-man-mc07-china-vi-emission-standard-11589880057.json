@@ -1,0 +1,15 @@
+{
+  "name": "Sinotruk MAN MC07 (China VI Emission Standard)  11589880057",
+  "brand": "brands/borgwarner.json",
+  "category": "categories/turbocharger.json",
+  "model": "WF70P",
+  "oem": "11589880057",
+  "image": "/media/微信图片_2026-12-05_105216_770.jpg",
+  "images": [
+    "/media/微信图片_2026-12-05_105227_626.jpg",
+    "/media/微信图片_2026-12-05_105230_571.jpg",
+    "/media/微信图片_2026-12-05_105233_794.jpg",
+    "/media/微信图片_2026-12-05_105244_803.jpg"
+  ],
+  "description": "Sinotruk MAN MC07 (China VI Emission Standard)\n\n11589880057\n\n082V09100-7725  \n260601015700\n\n1014011268\n\n1531001212\n\nGenuine Weifu-Intermech Turbocharger"
+}
