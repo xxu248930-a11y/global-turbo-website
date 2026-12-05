@@ -179,6 +179,22 @@
     "description": "28231-2JA0  \nKVAADF5501  \nF02A2008260022"
   },
   {
+    "name": "3770925 3770924 MC3L2 Turbo",
+    "brand": "brands/holset.json",
+    "category": "categories/turbocharger.json",
+    "model": "HX40W",
+    "oem": "3770925 ",
+    "image": "/media/微信图片_2026-12-05_112416_875.jpg",
+    "images": [
+      "/media/微信图片_2026-12-05_112420_611.jpg",
+      "/media/微信图片_2026-12-05_112424_178.jpg",
+      "/media/微信图片_2026-12-05_112427_147.jpg",
+      "/media/微信图片_2026-12-05_112401_899.jpg",
+      "/media/微信图片_2026-12-05_112413_515.jpg"
+    ],
+    "description": "3770925 3770924  \nW1909223168A"
+  },
+  {
     "name": "4047828 3785391 HX50 612601110947 Turbo",
     "brand": "brands/holset.json",
     "category": "categories/turbocharger.json",
