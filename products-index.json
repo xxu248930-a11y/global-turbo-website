@@ -906,6 +906,15 @@
     "description": "251170367600  \nT0AAF00M7D  \nWT05NP  \n1531002261"
   },
   {
+    "name": "Mercedes-Benz Actros Turbocharger 5358039 5644817 HE500WG A4730961899",
+    "brand": "brands/holset.json",
+    "category": "categories/turbocharger.json",
+    "model": "HE500WG",
+    "oem": "5358039",
+    "image": "/media/微信图片_2026-12-05_113917_411.jpg",
+    "description": "5358039 5644817 HE500WG A4730961899"
+  },
+  {
     "name": "Mitsubishi Japan ​49185-04020 TE06H-16M",
     "brand": "brands/mitsubishi.json",
     "category": "categories/turbocharger.json",
