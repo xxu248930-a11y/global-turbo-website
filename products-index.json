@@ -875,6 +875,21 @@
     "description": "5550311A 5550310 HE200WG 1118010-E4701  \nW2603126899A0\n\nDDi50\n\nHolset Original Equipment (OE)"
   },
   {
+    "name": "IHI RHF55V TurboIsuzu NPR NRR NQR GMC3500 4500 24V 4HK1-E2NVDA40016 VIET",
+    "brand": "brands/holset.json",
+    "category": "categories/turbocharger.json",
+    "model": "RHF55V",
+    "oem": "VIET",
+    "image": "/media/微信图片_2026-12-06_143751_864.jpg",
+    "images": [
+      "/media/微信图片_2026-12-06_143800_238.jpg",
+      "/media/微信图片_2026-12-06_143804_222.jpg",
+      "/media/微信图片_2026-12-06_143808_391.jpg",
+      "/media/微信图片_2026-12-06_143746_615.jpg"
+    ],
+    "description": "Part Number: VDA40016\n\nInterchangeable Number: F58VED-S0016B, F58VED-S0016S, VAA40016,Part Number: VA550022Short Spec.: CIKEInterchangeable Number: CIHC, VIET,CIHE, CIKL, F58VED-S0029B, F58VED-S0029G, F5BVED-S0022B, F5BVED-S0022BN, G82VED-S0056B,G82VED-S0056BN, G87VED-S0020B, G87VED-S0020BN, VA520056,VAA40029, VABAG800020, VB520056, VB550022, VBA40029,VBBAG800020, VC520056, VC550022, VCA40029, VCBAG800020,VD520056,VD550022,VDA40029,VDBAG800020OEM Number: 114400-4581, 1144004581,84389483, 84389483R,8981518590,8981518591,8981518592,8981518593,8981518594,8981518595,8981797630,8981797631,8981797632,8983250940,8983250941,8983698710,8983698711,8983698712\n\nVBA40016, VCA40016, VFA40016, VGA40016, VHA40016, VIA40016,VJA40016,VKA40016OEM Number: 8980277720, 8980277721,8980277722,8980277725Turbo Model: RHF55V, RHF55V-88006P19NHBRS4910, RHF55V-88006P19NHBRS4910DUManufacturer: IHI Turbo - CloverTurbo\n\nYear: 2006-\n\nEngine: 4HK1-E2N, 700PEngine Manufacturer: IsuzuDisplacement: 5.2L, 5193 ccmFuel: Diesel\n\nPower: 150 HP\n\nAngle a (Compressor Housing): 200°Angle B (Turbine Housing): 35°Actuator: Electronic, 24VBearing Housing: (1450055460)CHRA: VAX55004 (VAX55007)\n\nCompressor Wheel: (Ind. 48.7 mm, Exd. 65 mm, 6+6 Blades, Titanium\n\nBillet)\n\nRepair Kit: (Major, RHF55)(14050055753)\n\nTurbine Housing A/R: VNT\n\nTurbine Wheel: (Ind. 56.3 mm, Exd. 55.9 mm, 11 Blades)\n\nNOTE: This turbocharger is for 24 volt trucks, mainly used outside of\n\nUSA. For 12 volt trucks, use VIFH.\n\nApplication:2006-GMC 3500, 4500, W-Series with 4HK1-E2N Engine2006-Isuzu NPR, NRR, NQR 75L with 4HK1-E2N Engine"
+  },
+  {
     "name": "itable for JMC 2.0T JX4D20A6L Turbocharger",
     "brand": "brands/garrett.json",
     "category": "categories/turbocharger.json",
