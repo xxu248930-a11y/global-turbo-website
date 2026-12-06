@@ -1,0 +1,15 @@
+{
+  "name": "For John Deere Tractors J60E 4R4ZT3730100",
+  "brand": "brands/other-turbocharger-brands.json",
+  "category": "categories/turbocharger.json",
+  "model": "J60E",
+  "oem": "4R4ZT3730100",
+  "image": "/media/微信图片_2026-12-06_145812_166.jpg",
+  "images": [
+    "/media/微信图片_2026-12-06_145758_440.jpg",
+    "/media/微信图片_2026-12-06_145808_783.jpg",
+    "/media/微信图片_2026-12-06_145815_823.jpg",
+    "/media/微信图片_2026-12-06_145818_880.jpg"
+  ],
+  "description": "4R4ZT3730100  \nT0539241107565"
+}
