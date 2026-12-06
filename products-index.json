@@ -756,6 +756,21 @@
     "description": "6581889 6581891 HE300WG  \nTurbine Housing WK0265, 6529409 / 6529410, HE300WG, Gen 3.5, 8.5 cm² A/R, for Cummins China VI (National VI) 630 hp B-series engine, 6581889 / 6581891\n\n6581888 \n\n15N Gen 3.5"
   },
   {
+    "name": "For John Deere Tractors J60E 4R4ZT3730100",
+    "brand": "brands/other-turbocharger-brands.json",
+    "category": "categories/turbocharger.json",
+    "model": "J60E",
+    "oem": "4R4ZT3730100",
+    "image": "/media/微信图片_2026-12-06_145812_166.jpg",
+    "images": [
+      "/media/微信图片_2026-12-06_145758_440.jpg",
+      "/media/微信图片_2026-12-06_145808_783.jpg",
+      "/media/微信图片_2026-12-06_145815_823.jpg",
+      "/media/微信图片_2026-12-06_145818_880.jpg"
+    ],
+    "description": "4R4ZT3730100  \nT0539241107565"
+  },
+  {
     "name": "GARRETT GT20 751592-5 720380 IVECO SOFIM 8140.43C 2.8L Turbocharger",
     "brand": "brands/garrett.json",
     "category": "categories/turbocharger.json",
