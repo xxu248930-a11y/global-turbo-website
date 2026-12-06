@@ -1455,6 +1455,21 @@
     "description": "SHA10023036\n\n1148800096\n\n101401095750\n\nOriginal equipment for Yunnei engines"
   },
   {
+    "name": "Yunnei D20TCIF (China VI emission standard) X10023461 X10018752 Genuine Weifu Tianli turbocharger",
+    "brand": "brands/other-turbocharger-brands.json",
+    "category": "categories/turbocharger.json",
+    "model": "DEV-Z20",
+    "oem": "X10023461",
+    "image": "/media/微信图片_2026-12-06_151838_391.jpg",
+    "images": [
+      "/media/微信图片_2026-12-06_151843_111.jpg",
+      "/media/微信图片_2026-12-06_151846_175.jpg",
+      "/media/微信图片_2026-12-06_151849_304.jpg",
+      "/media/微信图片_2026-12-06_151852_489.jpg"
+    ],
+    "description": "Yunnei D20TCIF (China VI emission standard)\n\nX10023461  \nD20TCIF-120072\n\nZJ35-X10023461\n\nX10018752\n\nGenuine Weifu Tianli turbocharger"
+  },
+  {
     "name": "Brand New Mitsubishi Turbochargers – Special Offer Turbocharger for Mitsubishi Generator Sets (Model: TD13-47B) 49182-010",
     "brand": "brands/mitsubishi.json",
     "category": "categories/turbocharger.json",
