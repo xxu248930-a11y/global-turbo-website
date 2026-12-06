@@ -669,6 +669,22 @@
     "description": "BorgWarner Turbocharger  \nBD901009431001026\n\n12709880175\n\nA39"
   },
   {
+    "name": "BorgWarner Turbocharger 62623 460 Gas 5765988310",
+    "brand": "brands/borgwarner.json",
+    "category": "categories/turbocharger.json",
+    "oem": "5765988310",
+    "image": "/media/微信图片_2026-12-06_150708_703.jpg",
+    "images": [
+      "/media/微信图片_2026-12-06_150711_791.jpg",
+      "/media/微信图片_2026-12-06_150714_912.jpg",
+      "/media/微信图片_2026-12-06_150717_759.jpg",
+      "/media/微信图片_2026-12-06_150720_719.jpg",
+      "/media/微信图片_2026-12-06_150655_023.jpg",
+      "/media/微信图片_2026-12-06_150705_551.jpg"
+    ],
+    "description": "5765988310  \nBA90096334700006"
+  },
+  {
     "name": "Borgwarner Turbosprężarka Deutz 53049700214 53049880214",
     "brand": "brands/borgwarner.json",
     "category": "categories/turbocharger.json",
