@@ -1,0 +1,17 @@
+{
+  "name": "GTC14446VZ Turbocharger 1118100AED12 815479-0007 832453-0002, for Great Wall Haval 2.0L GW4D20 2.0T 110kW",
+  "brand": "brands/garrett.json",
+  "category": "categories/turbocharger.json",
+  "model": "GTC14446VZ",
+  "oem": "832453-5002S",
+  "image": "/media/微信图片_2026-12-06_155606_081.jpg",
+  "images": [
+    "/media/微信图片_2026-12-06_155609_440.jpg",
+    "/media/微信图片_2026-12-06_155613_039.jpg",
+    "/media/微信图片_2026-12-06_155616_192.jpg",
+    "/media/微信图片_2026-12-06_155619_231.jpg",
+    "/media/微信图片_2026-12-06_155554_423.jpg"
+  ],
+  "origin": "1118100AED12, YJ200-1118100-135, 815479-0007, 832453-0002, 832453-5002",
+  "description": "GK3Q6K682AA / GK3Q6K682AB / GK3Q6K682AC / GK3Q6K682AD/ GK3Q6K682AE / 2323637 / 2011904 / 2023081 / 2179947 / 2614507 815479-0007 832453-0002 832453-5002S 815479-5017s 118100AED12 YJ200-1118100-135"
+}
