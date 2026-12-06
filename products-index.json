@@ -1159,6 +1159,19 @@
     "description": "BK0015S  \n87658-003  \nC00333788  \nSAIC Maxus (China VI emission standard), part number C00333788;\n\nGarrett 876358-5003;\n\nWeifu Tianli 1448800031-1-LS"
   },
   {
+    "name": "Sany Heavy Industry – China VI (National VI) Emission Standard D13C6.10.2-14 5608358 5610060 Genuine Holset Turbocharger",
+    "brand": "brands/holset.json",
+    "category": "categories/turbocharger.json",
+    "model": "HE500WG",
+    "oem": " 5610060",
+    "image": "/media/微信图片_2026-12-06_152211_176.jpg",
+    "images": [
+      "/media/微信图片_2026-12-06_152215_759.jpg",
+      "/media/微信图片_2026-12-06_152218_840.jpg"
+    ],
+    "description": "D13C6.10.2-14  \n5608359A 5610060 D13C6\n\n5608359  \n​5608358\n\n​5610060"
+  },
+  {
     "name": "Sany Pump Truck D07S3 D07C5T1 Turbocharger",
     "brand": "brands/other-turbocharger-brands.json",
     "category": "categories/turbocharger.json",
