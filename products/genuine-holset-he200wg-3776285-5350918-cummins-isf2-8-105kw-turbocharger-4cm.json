@@ -1,0 +1,14 @@
+{
+  "name": "GENUINE HOLSET HE200WG 3776285 5350918 CUMMINS ISF2.8 105KW Turbocharger 4CM",
+  "brand": "brands/holset.json",
+  "category": "categories/turbocharger.json",
+  "model": "HE200WG",
+  "oem": "3776285 ",
+  "image": "/media/微信图片_2026-12-06_160006_783.jpg",
+  "images": [
+    "/media/微信图片_2026-12-06_160009_704.jpg",
+    "/media/微信图片_2026-12-06_160012_783.jpg",
+    "/media/微信图片_2026-12-06_155956_584.jpg"
+  ],
+  "description": "3778529,3778528,3778429"
+}
