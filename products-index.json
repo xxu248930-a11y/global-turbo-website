@@ -742,6 +742,21 @@
     "description": "Chery 1.5T (China VI emission standard) turbocharger NGT13Z 853472-0004     E4T15C-1118010"
   },
   {
+    "name": "Cummins China VI Dongfeng Tianlong Long-Nose Truck 5552754 5637879 Genuine Holset Turbocharger",
+    "brand": "brands/holset.json",
+    "category": "categories/turbocharger.json",
+    "model": "HE400W",
+    "oem": "5552754A",
+    "image": "/media/微信图片_2026-12-06_152832_830.jpg",
+    "images": [
+      "/media/微信图片_2026-12-06_152836_287.jpg",
+      "/media/微信图片_2026-12-06_152839_319.jpg",
+      "/media/微信图片_2026-12-06_152842_983.jpg",
+      "/media/微信图片_2026-12-06_152828_255.jpg"
+    ],
+    "description": "W2508171241A3  \n5552754A 5637879 HE400WG"
+  },
+  {
     "name": "Cummins China VI HE550WG 5645968 5645971",
     "brand": "brands/holset.json",
     "category": "categories/turbocharger.json",
