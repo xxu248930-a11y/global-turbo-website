@@ -893,6 +893,23 @@
     "description": "Part Number: 848212-5002SInterchangeable Number: 848212-0002, 848212-5002, 736554-0015,736554-5015,736554-5015S, 759622-0005,759622-5005,759622-5005S,790032-0004,790032-5004,790032-5004S,800799-0002,800799-5002,800799-5002S,800799-0003,800799-5003,800799-\n\n5003S\n\nOEM Number: 12642314, 12642129\n\nTurbo Model: GT3788VA\n\nManufacturer: Garrett\n\nYear: 2011-\n\nEngine: Duramax LMLDisplacement: 6.6LPower: 397 HP\n\nEngine Manufacturer: DMAX\n\nSpeed:3000 RPM\n\nApplication:\n\n2011- GM, Chevrolet with Duramax LML Engine"
   },
   {
+    "name": "GTC14446VZ Turbocharger 1118100AED12 815479-0007 832453-0002, for Great Wall Haval 2.0L GW4D20 2.0T 110kW",
+    "brand": "brands/garrett.json",
+    "category": "categories/turbocharger.json",
+    "model": "GTC14446VZ",
+    "oem": "832453-5002S",
+    "image": "/media/微信图片_2026-12-06_155606_081.jpg",
+    "images": [
+      "/media/微信图片_2026-12-06_155609_440.jpg",
+      "/media/微信图片_2026-12-06_155613_039.jpg",
+      "/media/微信图片_2026-12-06_155616_192.jpg",
+      "/media/微信图片_2026-12-06_155619_231.jpg",
+      "/media/微信图片_2026-12-06_155554_423.jpg"
+    ],
+    "origin": "1118100AED12, YJ200-1118100-135, 815479-0007, 832453-0002, 832453-5002",
+    "description": "GK3Q6K682AA / GK3Q6K682AB / GK3Q6K682AC / GK3Q6K682AD/ GK3Q6K682AE / 2323637 / 2011904 / 2023081 / 2179947 / 2614507 815479-0007 832453-0002 832453-5002S 815479-5017s 118100AED12 YJ200-1118100-135"
+  },
+  {
     "name": "HA10041127 HA08169 Kangyue-supplied turbocharger with stainless steel turbine housing",
     "brand": "brands/other-turbocharger-brands.json",
     "category": "categories/turbocharger.json",
