@@ -639,6 +639,22 @@
     "description": "2021022283004  \n1118100AEG08B"
   },
   {
+    "name": "Anhui Cummins 4.5L (China VI) 6441889 6510612 Genuine Holset Turbocharger",
+    "brand": "brands/holset.json",
+    "category": "categories/turbocharger.json",
+    "model": "HE200WG",
+    "oem": "6441889 ",
+    "images": [
+      "/media/微信图片_2026-12-06_154216_912.jpg",
+      "/media/微信图片_2026-12-06_154219_679.jpg",
+      "/media/微信图片_2026-12-06_154222_599.jpg",
+      "/media/微信图片_2026-12-06_154157_999.jpg",
+      "/media/微信图片_2026-12-06_154208_055.jpg",
+      "/media/微信图片_2026-12-06_154211_007.jpg"
+    ],
+    "description": "W2508246941A5  \n6441889 6510612 HE200WG"
+  },
+  {
     "name": "B48F-A Turbocharger for Xichai 600hp Gas Engine 939923-5001",
     "brand": "brands/holset.json",
     "category": "categories/turbocharger.json",
