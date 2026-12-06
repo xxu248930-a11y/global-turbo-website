@@ -1,0 +1,15 @@
+{
+  "name": "796911-5002S Turbocharger GTB1756VK for Jeep Wrangler CRDI 2.80L (Engine: ENS P428CWJK)",
+  "brand": "brands/garrett.json",
+  "category": "categories/turbocharger.json",
+  "model": "GTB1756",
+  "oem": "796911-5002S ",
+  "image": "/media/微信图片_2026-12-06_153502_263.jpg",
+  "images": [
+    "/media/微信图片_2026-12-06_153505_887.jpg",
+    "/media/微信图片_2026-12-06_153509_128.jpg",
+    "/media/微信图片_2026-12-06_153511_894.jpg",
+    "/media/微信图片_2026-12-06_153453_639.jpg"
+  ],
+  "description": "Part Number: 796911-5002S\n\nAlternative Part Numbers: 796911-0002/796911-5002, 796911-0001/796911-5001S/796911-5001, 771954-5001S/771954-0001/771954-5001, 763148-5002S/763148-0002/763148-5002\n\nOEM Part Numbers: 35242127F / 68033479AB / 35242122G / RLX92631AB / 68092631AB / 68033479AA / RL033479AB / 68092631AA / 35242156F /\n\n35242156G"
+}
