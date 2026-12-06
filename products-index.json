@@ -655,6 +655,20 @@
     "description": "BV40 54409880040   \n1044100FD020   \nFD020  \nBF90104676200070"
   },
   {
+    "name": "BorgWarner Turbocharger 12709880175 A39",
+    "brand": "brands/borgwarner.json",
+    "category": "categories/turbocharger.json",
+    "oem": "12709880175",
+    "image": "/media/微信图片_2026-12-06_144627_647.jpg",
+    "images": [
+      "/media/微信图片_2026-12-06_144631_215.jpg",
+      "/media/微信图片_2026-12-06_144634_127.jpg",
+      "/media/微信图片_2026-12-06_144637_095.jpg",
+      "/media/微信图片_2026-12-06_144616_758.jpg"
+    ],
+    "description": "BorgWarner Turbocharger  \nBD901009431001026\n\n12709880175\n\nA39"
+  },
+  {
     "name": "Borgwarner Turbosprężarka Deutz 53049700214 53049880214",
     "brand": "brands/borgwarner.json",
     "category": "categories/turbocharger.json",
