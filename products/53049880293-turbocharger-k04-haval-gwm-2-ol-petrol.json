@@ -1,0 +1,17 @@
+{
+  "name": "53049880293 TURBOCHARGER K04 HAVAL(GWM)2.OL PETROL",
+  "brand": "brands/borgwarner.json",
+  "category": "categories/turbocharger.json",
+  "model": "k40",
+  "oem": "53049880293",
+  "image": "/media/微信图片_2026-12-08_171829_291.jpg",
+  "images": [
+    "/media/微信图片_2026-12-08_171839_152.jpg",
+    "/media/微信图片_2026-12-08_171845_471.jpg",
+    "/media/微信图片_2026-12-08_171848_364.jpg",
+    "/media/微信图片_2026-12-08_171852_014.jpg",
+    "/media/微信图片_2026-12-08_171857_469.jpg",
+    "/media/微信图片_2026-12-08_171900_719.jpg"
+  ],
+  "description": "Part No.53049880293\n\nALTERNATE PART NO: 53049700293, 53049700220OEM (HAVAL) PART NO: 1118100XEC42 BA90096044600002"
+}
