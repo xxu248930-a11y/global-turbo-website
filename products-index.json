@@ -211,6 +211,21 @@
     "description": "W2411222036A0 3787811 3787810 HE400WG"
   },
   {
+    "name": "3791867 HX50 Holset Turbocharger",
+    "brand": "brands/holset.json",
+    "category": "categories/turbocharger.json",
+    "model": "HX50",
+    "oem": "3791867",
+    "image": "/media/微信图片_2026-12-08_111825_776.jpg",
+    "images": [
+      "/media/微信图片_2026-12-08_111828_656.jpg",
+      "/media/微信图片_2026-12-08_111831_968.jpg",
+      "/media/微信图片_2026-12-08_111810_394.jpg",
+      "/media/微信图片_2026-12-08_111822_216.jpg"
+    ],
+    "description": "3791867 HX50   \nW2411240198A5"
+  },
+  {
     "name": "3797518 3797517 HE300WG Turbocharger",
     "brand": "brands/holset.json",
     "category": "categories/turbocharger.json",
