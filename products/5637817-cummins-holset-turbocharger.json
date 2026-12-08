@@ -1,0 +1,15 @@
+{
+  "name": "5637817 Cummins Holset Turbocharger",
+  "brand": "brands/holset.json",
+  "category": "categories/turbocharger.json",
+  "model": "HE550WG",
+  "oem": "5637817",
+  "image": "/media/微信图片_2026-12-08_145744_296.jpg",
+  "images": [
+    "/media/微信图片_2026-12-08_145747_656.jpg",
+    "/media/微信图片_2026-12-08_145750_648.jpg",
+    "/media/微信图片_2026-12-08_145730_001.jpg",
+    "/media/微信图片_2026-12-08_145740_152.jpg"
+  ],
+  "description": "5637817 5609917 HE550WG  \nW2311181602A5"
+}
