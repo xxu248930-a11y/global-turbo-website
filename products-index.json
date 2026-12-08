@@ -973,6 +973,21 @@
     "description": "5325398 5325394 HE551W  \nNew He551W Turbo for Dongfeng Qsz13L E3 Engine 5325394 5325398 C5325398 Turbocharger"
   },
   {
+    "name": "FAW DEUTZ (China VI) 5604000/5603999 1118010A36FY/A Genuine Holset Turbocharger",
+    "brand": "brands/holset.json",
+    "category": "categories/turbocharger.json",
+    "model": "HE200WG",
+    "oem": "5604000",
+    "image": "/media/微信图片_2026-12-08_165747_871.jpg",
+    "images": [
+      "/media/微信图片_2026-12-08_165800_574.jpg",
+      "/media/微信图片_2026-12-08_165808_574.jpg",
+      "/media/微信图片_2026-12-08_165812_732.jpg",
+      "/media/微信图片_2026-12-08_165815_698.jpg"
+    ],
+    "description": "Brand-new, high-quality turbocharger for Deutz China VI (Euro VI) engines\n\nHE200WG\n\n5603999 5604000 5458360 5458359 1118010A36FY/A A36FY/C"
+  },
+  {
     "name": "For John Deere Tractors J60E 4R4ZT3730100",
     "brand": "brands/other-turbocharger-brands.json",
     "category": "categories/turbocharger.json",
