@@ -1016,6 +1016,19 @@
     "description": "HE500WG  \nP5351588  \nS202204244735  \nVSDL0011\n\n5351587\n\n5351588"
   },
   {
+    "name": "Holset 3797517/5356830, for Cummins 210, water-cooled",
+    "brand": "brands/holset.json",
+    "category": "categories/turbocharger.json",
+    "model": "HE300WG",
+    "oem": "3797517",
+    "image": "/media/微信图片_2026-12-08_104937_587.jpg",
+    "images": [
+      "/media/微信图片_2026-12-08_104940_403.jpg",
+      "/media/微信图片_2026-12-08_104944_178.jpg"
+    ],
+    "description": "3797517  \n5356830"
+  },
+  {
     "name": "Holset Foton China VI Turbocharger HE300WG 6512993 6513000",
     "brand": "brands/holset.json",
     "category": "categories/turbocharger.json",
