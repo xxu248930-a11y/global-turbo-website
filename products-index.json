@@ -1848,6 +1848,21 @@
     "description": "AE50-2001WY\n\n2148800113\n\n101411083050"
   },
   {
+    "name": "Yuchai China VI (Euro VI) 5609085 5609084 901000-1118100-181 Genuine Holset Turbocharger",
+    "brand": "brands/holset.json",
+    "category": "categories/turbocharger.json",
+    "model": "HE300WG",
+    "oem": "5609085",
+    "image": "/media/微信图片_2026-12-08_164939_730.jpg",
+    "images": [
+      "/media/微信图片_2026-12-08_164950_245.jpg",
+      "/media/微信图片_2026-12-08_164954_917.jpg",
+      "/media/微信图片_2026-12-08_164957_667.jpg",
+      "/media/微信图片_2026-12-08_165000_400.jpg"
+    ],
+    "description": "5609085   \n5609084   \n901000-1118100-181  \n5609084 \n\n901000-1118100-181 \n\n5549376 5549377 \n\nHE400WG"
+  },
+  {
     "name": "Yunnei China VI 490PLUS ZJ35-SHA10023036 1148800096 Genuine Weifu Tianli Turbocharger",
     "brand": "brands/other-turbocharger-brands.json",
     "category": "categories/turbocharger.json",
