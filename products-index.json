@@ -1416,6 +1416,21 @@
     "description": "57709883104\n\n1007985826\n\n480 China VI-B (National VI-B emission standard)  \n6458580/6458581/1007886272、6458583/6458584/1007985826、6462703/6462702/1009202995、6462698/6462699/1009202888、6468586/6458587/1009553783、6462700/6462701/1009202993"
   },
   {
+    "name": "Ningbo Weifu Tianli Turbocharging Technology Co., Ltd. Model: JP45 1146800021-1",
+    "brand": "brands/other-turbocharger-brands.json",
+    "category": "categories/turbocharger.json",
+    "model": "JP45",
+    "oem": "PK10006611",
+    "image": "/media/微信图片_2026-12-08_170248_042.jpg",
+    "images": [
+      "/media/微信图片_2026-12-08_170235_125.jpg",
+      "/media/微信图片_2026-12-08_170244_909.jpg",
+      "/media/微信图片_2026-12-08_170251_085.jpg",
+      "/media/微信图片_2026-12-08_170253_799.jpg"
+    ],
+    "description": "JP45\n\nPK10006611   \n101401084350  \n241213W084  \n1146800021-1-LS"
+  },
+  {
     "name": "P14T, 610 hp, China VI emission standard 13919880053, 1009290572, 1009290573",
     "brand": "brands/borgwarner.json",
     "category": "categories/turbocharger.json",
