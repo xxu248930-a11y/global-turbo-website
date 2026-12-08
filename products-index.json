@@ -399,6 +399,21 @@
     "description": "6521781 6521780 HE300WG TURBOCHARGER"
   },
   {
+    "name": "711736-5028S TURBOCHARGER GT2556S PERKINS (ENGINE VISTA 4) 4.40L",
+    "brand": "brands/garrett.json",
+    "category": "categories/turbocharger.json",
+    "model": "GT2556S",
+    "oem": "711736-5028S",
+    "image": "/media/微信图片_2026-12-08_102157_644.jpg",
+    "images": [
+      "/media/微信图片_2026-12-08_102229_330.jpg",
+      "/media/微信图片_2026-12-08_102233_858.jpg",
+      "/media/微信图片_2026-12-08_102236_939.jpg",
+      "/media/微信图片_2026-12-08_102244_068.jpg"
+    ],
+    "description": "PART NUMBER SPECIFICATIONS\n\nPart No; 711736-5028S\n\nALTERNATE PART NUMBER: 711736-0028 / 711736-5028 /\n\nOEM PART NUMBER (PERKINS) ; 2674A228"
+  },
+  {
     "name": "7409063810003 Kangyue Turbocharger",
     "brand": "brands/other-turbocharger-brands.json",
     "category": "categories/turbocharger.json",
