@@ -1,0 +1,16 @@
+{
+  "name": "3787811 3787810 HE400WG Holset Turbocharger",
+  "brand": "brands/holset.json",
+  "category": "categories/turbocharger.json",
+  "model": "HE400WG ",
+  "oem": "3787811 ",
+  "image": "/media/微信图片_2026-12-08_110258_378.jpg",
+  "images": [
+    "/media/微信图片_2026-12-08_110302_096.jpg",
+    "/media/微信图片_2026-12-08_110305_968.jpg",
+    "/media/微信图片_2026-12-08_110309_656.jpg",
+    "/media/微信图片_2026-12-08_110242_376.jpg",
+    "/media/微信图片_2026-12-08_110252_392.jpg"
+  ],
+  "description": "W2411222036A0 3787811 3787810 HE400WG"
+}
