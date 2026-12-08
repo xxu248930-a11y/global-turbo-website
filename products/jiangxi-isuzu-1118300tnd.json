@@ -1,0 +1,14 @@
+{
+  "name": "Jiangxi Isuzu 1118300TND",
+  "brand": "brands/other-turbocharger-brands.json",
+  "category": "categories/turbocharger.json",
+  "model": "JEAK50",
+  "oem": "1118300TND",
+  "image": "/media/微信图片_2026-12-08_163124_583.jpg",
+  "images": [
+    "/media/微信图片_2026-12-08_163127_699.jpg",
+    "/media/微信图片_2026-12-08_163130_799.jpg",
+    "/media/微信图片_2026-12-08_163120_487.jpg"
+  ],
+  "description": "JEAK50  \n1118300TND  \n1448800010-1  \n1118300TND  \n222220034"
+}
