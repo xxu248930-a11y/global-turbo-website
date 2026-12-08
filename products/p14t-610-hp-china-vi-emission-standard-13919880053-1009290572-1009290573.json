@@ -1,0 +1,15 @@
+{
+  "name": "P14T, 610 hp, China VI emission standard 13919880053, 1009290572, 1009290573",
+  "brand": "brands/borgwarner.json",
+  "category": "categories/turbocharger.json",
+  "model": "WP14T",
+  "oem": "13919880053",
+  "image": "/media/微信图片_2026-12-08_101757_499.jpg",
+  "images": [
+    "/media/微信图片_2026-12-08_101800_443.jpg",
+    "/media/微信图片_2026-12-08_101803_683.jpg",
+    "/media/微信图片_2026-12-08_101743_643.jpg",
+    "/media/微信图片_2026-12-08_101754_195.jpg"
+  ],
+  "description": "Weichai WP14, 610 horsepower\n\n1009290573/13919700054\n\n1009290572/13919700051\n\n1009290574/13919700053\n\n1009290571/13919700052"
+}
