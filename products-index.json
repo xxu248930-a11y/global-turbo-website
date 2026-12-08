@@ -1937,6 +1937,19 @@
     "description": "5609085   \n5609084   \n901000-1118100-181  \n5609084 \n\n901000-1118100-181 \n\n5549376 5549377 \n\nHE400WG"
   },
   {
+    "name": "Yuchai Power, China VI (Euro VI) S500L1-1118100 882779-5008S Genuine Garrett Turbocharger",
+    "brand": "brands/garrett.json",
+    "category": "categories/turbocharger.json",
+    "model": "GT35",
+    "image": "/media/微信图片_2026-12-08_173133_414.jpg",
+    "images": [
+      "/media/微信图片_2026-12-08_173136_390.jpg",
+      "/media/微信图片_2026-12-08_173139_078.jpg",
+      "/media/微信图片_2026-12-08_173122_716.jpg"
+    ],
+    "description": "S500L1-1118100   \n882779-5008S   \n500L1-1118100SFI\n\n882779-5008\n\n5555168\n\n5498607"
+  },
+  {
     "name": "Yunnei China VI 490PLUS ZJ35-SHA10023036 1148800096 Genuine Weifu Tianli Turbocharger",
     "brand": "brands/other-turbocharger-brands.json",
     "category": "categories/turbocharger.json",
