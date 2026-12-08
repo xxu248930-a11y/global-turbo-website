@@ -1044,6 +1044,20 @@
     "description": "5550311A 5550310 HE200WG 1118010-E4701  \nW2603126899A0\n\nDDi50\n\nHolset Original Equipment (OE)"
   },
   {
+    "name": "Holset turbocharger for Foton Cummins construction machinery HE500WG   5554748/5554750   A/R 17.5",
+    "brand": "brands/holset.json",
+    "category": "categories/turbocharger.json",
+    "model": "HE500WG",
+    "oem": "5554750",
+    "image": "/media/微信图片_2026-12-08_102833_136.jpg",
+    "images": [
+      "/media/微信图片_2026-12-08_102836_219.jpg",
+      "/media/微信图片_2026-12-08_102839_447.jpg",
+      "/media/微信图片_2026-12-08_102822_386.jpg"
+    ],
+    "description": "5554750 5554748 HE500WG  \nHE500WG 5554748 5554750 Original; HE500WG 5498100 5327805 Original"
+  },
+  {
     "name": "IHI RHF55V TurboIsuzu NPR NRR NQR GMC3500 4500 24V 4HK1-E2NVDA40016 VIET",
     "brand": "brands/holset.json",
     "category": "categories/turbocharger.json",
