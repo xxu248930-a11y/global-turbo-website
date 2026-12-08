@@ -818,6 +818,22 @@
     "description": "6581889 6581891 HE300WG  \nTurbine Housing WK0265, 6529409 / 6529410, HE300WG, Gen 3.5, 8.5 cm² A/R, for Cummins China VI (National VI) 630 hp B-series engine, 6581889 / 6581891\n\n6581888 \n\n15N Gen 3.5"
   },
   {
+    "name": "Dongfeng Cummins QSZ13 E3 C5325398 5325394 HE551W Programmer",
+    "brand": "brands/holset.json",
+    "category": "categories/turbocharger.json",
+    "model": "HE551W",
+    "oem": " 5325394 ",
+    "image": "/media/微信图片_2026-12-08_100338_035.jpg",
+    "images": [
+      "/media/微信图片_2026-12-08_100320_292.jpg",
+      "/media/微信图片_2026-12-08_100334_130.jpg",
+      "/media/微信图片_2026-12-08_100341_266.jpg",
+      "/media/微信图片_2026-12-08_100344_058.jpg",
+      "/media/微信图片_2026-12-08_100347_059.jpg"
+    ],
+    "description": "5325398 5325394 HE551W  \nNew He551W Turbo for Dongfeng Qsz13L E3 Engine 5325394 5325398 C5325398 Turbocharger"
+  },
+  {
     "name": "For John Deere Tractors J60E 4R4ZT3730100",
     "brand": "brands/other-turbocharger-brands.json",
     "category": "categories/turbocharger.json",
