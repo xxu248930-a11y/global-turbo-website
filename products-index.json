@@ -1122,6 +1122,22 @@
     "description": "6383549 5699028 HE400WG  \n1118010BK53-B338\n\n​5699028 6383549\n\n​BK53-B338"
   },
   {
+    "name": "Holset OEM Weichai WP7 China VI Natural Gas HE250WG 1001180576/5604622/5604623 Turbocharger",
+    "brand": "brands/holset.json",
+    "category": "categories/turbocharger.json",
+    "model": "HE250WG",
+    "oem": "5604623",
+    "image": "/media/微信图片_2026-12-08_144253_648.jpg",
+    "images": [
+      "/media/微信图片_2026-12-08_144256_649.jpg",
+      "/media/微信图片_2026-12-08_144300_073.jpg",
+      "/media/微信图片_2026-12-08_144304_832.jpg",
+      "/media/微信图片_2026-12-08_144238_104.jpg",
+      "/media/微信图片_2026-12-08_144249_552.jpg"
+    ],
+    "description": "Holset OEM\n\nWeichai WP7 China VI Natural Gas\n\nHE250WG 1001180576/5604622/5604623  \n5604623 5604622 1001180576 HE250WG\n\nTurbocharger"
+  },
+  {
     "name": "Holset Original Equipment (OE) 5550311A 5550310 ",
     "brand": "brands/holset.json",
     "category": "categories/turbocharger.json",
