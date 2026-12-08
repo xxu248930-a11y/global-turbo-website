@@ -1257,6 +1257,20 @@
     "description": "Suitable for JMC 2.0T JX4D20A6L Turbocharger GTE14 SKP2-6K682-AA 871672-5001 871672-0001 SKP26K682AA  \n871672-5002S  KP2-6K682-AA"
   },
   {
+    "name": "Jiangxi Isuzu 1118300TND",
+    "brand": "brands/other-turbocharger-brands.json",
+    "category": "categories/turbocharger.json",
+    "model": "JEAK50",
+    "oem": "1118300TND",
+    "image": "/media/微信图片_2026-12-08_163124_583.jpg",
+    "images": [
+      "/media/微信图片_2026-12-08_163127_699.jpg",
+      "/media/微信图片_2026-12-08_163130_799.jpg",
+      "/media/微信图片_2026-12-08_163120_487.jpg"
+    ],
+    "description": "JEAK50  \n1118300TND  \n1448800010-1  \n1118300TND  \n222220034"
+  },
+  {
     "name": "Kangyue Turbocharger K0JP070K338 A8E200-1118100-752",
     "brand": "brands/other-turbocharger-brands.json",
     "category": "categories/turbocharger.json",
