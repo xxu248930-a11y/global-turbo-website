@@ -3,6 +3,7 @@
   "brand": "brands/garrett.json",
   "category": "categories/turbocharger.json",
   "model": "GT35",
+  "oem": "882779-5008S",
   "image": "/media/微信图片_2026-12-08_173133_414.jpg",
   "images": [
     "/media/微信图片_2026-12-08_173136_390.jpg",
