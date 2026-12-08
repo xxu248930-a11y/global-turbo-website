@@ -1,0 +1,15 @@
+{
+  "name": "771664-5004 X191517 Garrett Turbochargers",
+  "brand": "brands/garrett.json",
+  "category": "categories/turbocharger.json",
+  "model": "GT15",
+  "oem": "771664-5004",
+  "image": "/media/微信图片_2026-12-08_173810_973.jpg",
+  "images": [
+    "/media/微信图片_2026-12-08_173821_070.jpg",
+    "/media/微信图片_2026-12-08_173827_494.jpg",
+    "/media/微信图片_2026-12-08_173830_599.jpg",
+    "/media/微信图片_2026-12-08_173835_748.jpg"
+  ],
+  "description": "771664-5004 X191517"
+}
