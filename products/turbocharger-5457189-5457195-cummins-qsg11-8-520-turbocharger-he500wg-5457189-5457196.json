@@ -1,0 +1,16 @@
+{
+  "name": "Turbocharger 5457189 5457195 Cummins QSG11.8 520 Turbocharger HE500WG 5457189 5457196",
+  "brand": "brands/holset.json",
+  "category": "categories/turbocharger.json",
+  "model": "HE500WG",
+  "oem": "5457196",
+  "image": "/media/微信图片_2026-12-08_103527_834.jpg",
+  "images": [
+    "/media/微信图片_2026-12-08_103530_705.jpg",
+    "/media/微信图片_2026-12-08_103534_082.jpg",
+    "/media/微信图片_2026-12-08_103537_898.jpg",
+    "/media/微信图片_2026-12-08_103514_091.jpg",
+    "/media/微信图片_2026-12-08_103524_418.jpg"
+  ],
+  "description": "5457196 5457189 3794817 HE500WG  \nW2507164677A3"
+}
