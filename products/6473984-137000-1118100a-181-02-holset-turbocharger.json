@@ -1,0 +1,16 @@
+{
+  "name": "6473984 137000-1118100A-181-02 Holset Turbocharger",
+  "brand": "brands/holset.json",
+  "category": "categories/turbocharger.json",
+  "model": "HE500WG",
+  "oem": "6473984",
+  "image": "/media/微信图片_2026-12-08_142547_993.jpg",
+  "images": [
+    "/media/微信图片_2026-12-08_142550_960.jpg",
+    "/media/微信图片_2026-12-08_142554_785.jpg",
+    "/media/微信图片_2026-12-08_142559_321.jpg",
+    "/media/微信图片_2026-12-08_142530_169.jpg",
+    "/media/微信图片_2026-12-08_142543_889.jpg"
+  ],
+  "description": "Genuine Holset Turbocharger\n\nTurbocharger for Yuchai Mining Trucks\n\nHE500WG\n\n6513317 6473982\n\nKQ2B1-1118100A-181-04"
+}
