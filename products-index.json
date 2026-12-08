@@ -1000,6 +1000,23 @@
     "description": "856061-5001S  \nGT25 G1C00-1118100-135 856061-5001S\n\nG1C00"
   },
   {
+    "name": "Garrett (Japanese import) for Hitachi 350 excavator, Isuzu 6HK1 engine 798389-5005S 8982609301",
+    "brand": "brands/garrett.json",
+    "category": "categories/turbocharger.json",
+    "model": "GTA4082KLV",
+    "oem": "8982609301",
+    "image": "/media/微信图片_2026-12-08_162525_902.jpg",
+    "images": [
+      "/media/微信图片_2026-12-08_162528_955.jpg",
+      "/media/微信图片_2026-12-08_162532_358.jpg",
+      "/media/微信图片_2026-12-08_162515_474.jpg"
+    ],
+    "oem_numbers": [
+      "8982609300, 8982609301, 8980964170, 8980964171, 8980964172, OK00148J"
+    ],
+    "description": "\n|  |  |\n| ------------------- | -------------------------------------------------------------------- |\n| Part Number | 798389-5005S |\n| Previous Version | 798389-0002, 798389-0003, 798389-0004, 798389-0005 |\n| OE number Isuzu | 8982609300, 8982609301, 8980964170, 8980964171, 8980964172, OK00148J |\n| Year | 2011- |\n| Description | Isuzu, JCB, Hitachi Truck |\n| CHRA | N/A |\n| Turbo Model | GTA4082KLV, GTA4082AKLNV |\n| Engine | 6HK1 |\n| Engine Manufacturer | Isuzu |\n| Displacement | 7.8L, 7800 ccm |\n| Fuel | Diesel |\n| Model | ZX350LC-5B, ZX350LCN-5B |\n| Bearing Housing | (Water Cooled) NEW IN STOCK |\n| Turbine Wheel | (Ind. 62.9 mm, Exd. 71.95 mm, 10 Blades) NEW IN STOCK |\n| Comp. Wheel | (3248-1)(Ind. 55.41 mm, Exd. 81.9 mm, 7+7 Blades, Superback) |\n| Back plate | (SB00240J) NEW IN STOCK |\n| Heat shield Number | NEW IN STOCK |\n| Repair Kit | NEW IN STOCK |\n| Actuator | 812905-0026 (A4942-057)(24 V) |\n| Condition | Rebuilt |\n| Manufacturer | Honeywell-Garrett |\n\n## **Applications**\n\n**2011- Isuzu, JCB, Hitachi Truck with 6HK1 Engine**"
+  },
+  {
     "name": "GarrettGT3788VA Turbo GMChevy 6.6L Duramax LMLEngine 848212-5002S",
     "brand": "brands/garrett.json",
     "category": "categories/turbocharger.json",
