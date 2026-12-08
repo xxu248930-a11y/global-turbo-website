@@ -1120,6 +1120,20 @@
     "description": "Holset Foton China VI Turbocharger HE300WG 6512993 6513000"
   },
   {
+    "name": "HOLSET HE250WG 6580034 V036256 6M5FE-T-730150 Turbocharger 5CM T3",
+    "brand": "brands/holset.json",
+    "category": "categories/turbocharger.json",
+    "model": "HE250WG",
+    "oem": "6580034",
+    "image": "/media/微信图片_2026-12-08_150442_921.jpg",
+    "images": [
+      "/media/微信图片_2026-12-08_150445_896.jpg",
+      "/media/微信图片_2026-12-08_150451_961.jpg",
+      "/media/微信图片_2026-12-08_150427_657.jpg"
+    ],
+    "description": "V036256, 6580034  \n6580034 6M5FE-T-730150 HE250WG"
+  },
+  {
     "name": "Holset OE-fitment  Dongfeng Cummins QSZ13 Engine, 750 hp 5609818",
     "brand": "brands/holset.json",
     "category": "categories/turbocharger.json",
