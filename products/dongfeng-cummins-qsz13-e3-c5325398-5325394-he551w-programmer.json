@@ -1,0 +1,16 @@
+{
+  "name": "Dongfeng Cummins QSZ13 E3 C5325398 5325394 HE551W Programmer",
+  "brand": "brands/holset.json",
+  "category": "categories/turbocharger.json",
+  "model": "HE551W",
+  "oem": " 5325394 ",
+  "image": "/media/微信图片_2026-12-08_100338_035.jpg",
+  "images": [
+    "/media/微信图片_2026-12-08_100320_292.jpg",
+    "/media/微信图片_2026-12-08_100334_130.jpg",
+    "/media/微信图片_2026-12-08_100341_266.jpg",
+    "/media/微信图片_2026-12-08_100344_058.jpg",
+    "/media/微信图片_2026-12-08_100347_059.jpg"
+  ],
+  "description": "5325398 5325394 HE551W  \nNew He551W Turbo for Dongfeng Qsz13L E3 Engine 5325394 5325398 C5325398 Turbocharger"
+}
