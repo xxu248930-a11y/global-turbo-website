@@ -1,0 +1,15 @@
+{
+  "name": "Turbocharger 821142-0001 821142-5001 7004300X2 for JAC vehicles",
+  "brand": "brands/garrett.json",
+  "category": "categories/turbocharger.json",
+  "model": "GT20",
+  "oem": "821142-5001",
+  "image": "/media/微信图片_2026-12-08_174354_762.jpg",
+  "images": [
+    "/media/微信图片_2026-12-08_174404_994.jpg",
+    "/media/微信图片_2026-12-08_174410_711.jpg",
+    "/media/微信图片_2026-12-08_174414_094.jpg",
+    "/media/微信图片_2026-12-08_174416_654.jpg"
+  ],
+  "description": "821142-0001,821142-5001  \n7004300X2  \n​7005070C2"
+}
