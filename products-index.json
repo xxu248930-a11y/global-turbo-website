@@ -1333,6 +1333,19 @@
     "description": "JEAK50  \n1118300TND  \n1448800010-1  \n1118300TND  \n222220034"
   },
   {
+    "name": "JPQ40Z2801-00-01 LF476ZLQ00-1118100A Lifan 1.4T",
+    "brand": "brands/other-turbocharger-brands.json",
+    "category": "categories/turbocharger.json",
+    "oem": "JPQ40Z2801-00-01",
+    "image": "/media/微信图片_2026-12-08_172850_824.jpg",
+    "images": [
+      "/media/微信图片_2026-12-08_172854_293.jpg",
+      "/media/微信图片_2026-12-08_172857_381.jpg",
+      "/media/微信图片_2026-12-08_172902_422.jpg"
+    ],
+    "description": "2352810001-01 \n\nLF483ZLQOO-1118100A\n\nLifan 2.0T \n\nJPQ40Z2801-00-01\n\nLF476ZLQ00-1118100A\n\nLifan 1.4T"
+  },
+  {
     "name": "Kangyue Turbocharger K0JP070K338 A8E200-1118100-752",
     "brand": "brands/other-turbocharger-brands.json",
     "category": "categories/turbocharger.json",
