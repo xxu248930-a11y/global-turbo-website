@@ -383,6 +383,20 @@
     "description": "2148800106-ls  \n26526w0254"
   },
   {
+    "name": "6409229 6409228 Cummins Holset Turbocharger",
+    "brand": "brands/holset.json",
+    "category": "categories/turbocharger.json",
+    "model": "HE500WG",
+    "oem": "6409229",
+    "image": "/media/微信图片_2026-12-08_144846_224.jpg",
+    "images": [
+      "/media/微信图片_2026-12-08_144831_200.jpg",
+      "/media/微信图片_2026-12-08_144841_512.jpg",
+      "/media/微信图片_2026-12-08_144849_625.jpg"
+    ],
+    "description": "6409229 6409228"
+  },
+  {
     "name": "641980 E9C00 Longqing Natural Gas Turbocharger",
     "brand": "brands/holset.json",
     "category": "categories/turbocharger.json",
