@@ -1,0 +1,15 @@
+{
+  "name": "SAIC 1.5T – Maxus, MG 25203934",
+  "brand": "brands/borgwarner.json",
+  "category": "categories/turbocharger.json",
+  "model": "BMTS",
+  "oem": "25203934",
+  "image": "/media/微信图片_2026-12-09_140806_376.jpg",
+  "images": [
+    "/media/微信图片_2026-12-09_140800_128.jpg",
+    "/media/微信图片_2026-12-09_140803_241.jpg",
+    "/media/微信图片_2026-12-09_140812_201.jpg",
+    "/media/微信图片_2026-12-09_140815_392.jpg"
+  ],
+  "description": "12703829 25203934 A3946 BC408201463 40007711  \n12701700  \n12685643  \n25203934  \n10644397 SAIC Motor (SAIC) Original Equipment (OE) Boma Turbocharger (China VI Emission Standard Compliant)"
+}
