@@ -1,0 +1,15 @@
+{
+  "name": "901356-5021S  ​MN6-6K682-FA",
+  "brand": "brands/garrett.json",
+  "category": "categories/turbocharger.json",
+  "model": "GT1749",
+  "oem": "901356-5021S",
+  "image": "/media/微信图片_2026-12-09_155021_291.jpg",
+  "images": [
+    "/media/微信图片_2026-12-09_155031_418.jpg",
+    "/media/微信图片_2026-12-09_155044_682.jpg",
+    "/media/微信图片_2026-12-09_155047_451.jpg",
+    "/media/微信图片_2026-12-09_155050_515.jpg"
+  ],
+  "description": "Garrett 901356-5021S / 901356-0016 / MN6-6K682-FA\n\nEngine Model: JX4D256H (China VI-B emission standard)\n\nJMC (Jiangling Motors) New Kaiyun / New Kairui (Wide-body), 2.5L\n\n901356-0010\n\n901356-0020 / NN6-6K682-BB"
+}
