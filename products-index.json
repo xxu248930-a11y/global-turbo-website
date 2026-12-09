@@ -211,6 +211,20 @@
     "description": "26608W0417  \n1LF030 TURBO"
   },
   {
+    "name": "2674A226 Turbocharger for Caterpillar C4.4 Engine T422423 Caterpillar C4.4 4820234",
+    "brand": "brands/garrett.json",
+    "category": "categories/turbocharger.json",
+    "model": "GT25",
+    "oem": "4820234",
+    "image": "/media/微信图片_2026-12-09_171226_303.jpg",
+    "images": [
+      "/media/微信图片_2026-12-09_171242_543.jpg",
+      "/media/微信图片_2026-12-09_171248_120.jpg",
+      "/media/微信图片_2026-12-09_171251_599.jpg"
+    ],
+    "description": "Numer:833908-5007S/833908-0007/833908-7/833908-5017S/833908-0017/833908-17/4514510/451-4510/4820234/482-0234/T422423  \nGarrett - 833908-5007S 833908-0007 833908-7833908-5017S 833908-0017 833908-17\n\nOE - 4514510 451-4510 4820234 482-0234 T422423"
+  },
+  {
     "name": "282302F650 Turbolader Hyundai Grand Santa Fe KIA Sorento III 28231-2F650",
     "brand": "brands/other-turbocharger-brands.json",
     "category": "categories/turbocharger.json",
