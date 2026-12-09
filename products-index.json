@@ -2113,6 +2113,22 @@
     "description": "JP60  \n1118010FS\\_DW59UT-152N  \nAPJD110320"
   },
   {
+    "name": "Sinotruk 500 hp China VI 7892  5555786",
+    "brand": "brands/holset.json",
+    "category": "categories/turbocharger.json",
+    "model": "HE400WG",
+    "oem": "5555786",
+    "image": "/media/微信图片_2026-12-09_163333_637.jpg",
+    "images": [
+      "/media/微信图片_2026-12-09_163248_673.jpg",
+      "/media/微信图片_2026-12-09_163258_461.jpg",
+      "/media/微信图片_2026-12-09_163301_826.jpg",
+      "/media/微信图片_2026-12-09_163310_177.jpg",
+      "/media/微信图片_2026-12-09_163307_323.jpg"
+    ],
+    "description": "7892  \n202V09100-7892  \n5555786 5555785"
+  },
+  {
     "name": "Sinotruk MAN MC07 (China VI Emission Standard)  11589880057",
     "brand": "brands/borgwarner.json",
     "category": "categories/turbocharger.json",
