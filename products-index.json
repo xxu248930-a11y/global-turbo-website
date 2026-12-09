@@ -1198,6 +1198,21 @@
     "description": "3778529,3778528,3778429"
   },
   {
+    "name": "Genuine Holset Turbocharger for Foton Cummins ISF3.8 (China V Emission Standard) – Model HE200WG (Part Nos. 3795264, 3795265)",
+    "brand": "brands/holset.json",
+    "category": "categories/turbocharger.json",
+    "model": "HE200WG",
+    "oem": "3795265 ",
+    "image": "/media/微信图片_2026-12-09_104123_604.jpg",
+    "images": [
+      "/media/微信图片_2026-12-09_104126_380.jpg",
+      "/media/微信图片_2026-12-09_104129_132.jpg",
+      "/media/微信图片_2026-12-09_104132_035.jpg",
+      "/media/微信图片_2026-12-09_104114_390.jpg"
+    ],
+    "description": "3795265 3795264 HE200WG"
+  },
+  {
     "name": "GTC14446VZ Turbocharger 1118100AED12 815479-0007 832453-0002, for Great Wall Haval 2.0L GW4D20 2.0T 110kW",
     "brand": "brands/garrett.json",
     "category": "categories/turbocharger.json",
