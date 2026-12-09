@@ -2304,6 +2304,22 @@
     "description": "T271252885  \nTY2548  \nJP70A37"
   },
   {
+    "name": "Yuchai Bus Gas Engine 759134-5003S G6600-1118100",
+    "brand": "brands/garrett.json",
+    "category": "categories/turbocharger.json",
+    "model": "TBP4",
+    "oem": "759134-5003S",
+    "image": "/media/微信图片_2026-12-09_130109_661.jpg",
+    "images": [
+      "/media/微信图片_2026-12-09_130118_741.jpg",
+      "/media/微信图片_2026-12-09_130112_621-1.jpg",
+      "/media/微信图片_2026-12-09_130115_877.jpg",
+      "/media/微信图片_2026-12-09_130056_077.jpg",
+      "/media/微信图片_2026-12-09_130106_493.jpg"
+    ],
+    "description": "Yutong Bus – Yuchai Natural Gas Turbocharger TBP4 G6600-1118100 759134-5010 SD0226S"
+  },
+  {
     "name": "Yuchai China VI (Euro VI) 5609085 5609084 901000-1118100-181 Genuine Holset Turbocharger",
     "brand": "brands/holset.json",
     "category": "categories/turbocharger.json",
