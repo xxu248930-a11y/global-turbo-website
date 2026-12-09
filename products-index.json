@@ -1610,6 +1610,20 @@
     "description": "5554750 5554748 HE500WG  \nHE500WG 5554748 5554750 Original; HE500WG 5498100 5327805 Original"
   },
   {
+    "name": "Holset Turbocharger v028066 Vg1246110019 He500wg",
+    "brand": "brands/holset.json",
+    "category": "categories/turbocharger.json",
+    "model": "He500wg",
+    "oem": "v028066",
+    "image": "/media/微信图片_2026-12-09_161351_757.jpg",
+    "images": [
+      "/media/微信图片_2026-12-09_161401_845.jpg",
+      "/media/微信图片_2026-12-09_161409_324.jpg",
+      "/media/微信图片_2026-12-09_161412_501.jpg"
+    ],
+    "description": "v028066  \nv028065  \nW2309219510A2"
+  },
+  {
     "name": "HP55 Yunnei Turbocharger D25TCIE-120015 ZJ35-X10003881",
     "brand": "brands/other-turbocharger-brands.json",
     "category": "categories/turbocharger.json",
