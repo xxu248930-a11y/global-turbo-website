@@ -1,0 +1,16 @@
+{
+  "name": "HP55 Yunnei Turbocharger D25TCIE-120015 ZJ35-X10003881",
+  "brand": "brands/other-turbocharger-brands.json",
+  "category": "categories/turbocharger.json",
+  "model": "HP55 ",
+  "oem": "X10003881",
+  "image": "/media/微信图片_2026-12-09_100055_236.jpg",
+  "images": [
+    "/media/微信图片_2026-12-09_100058_428.jpg",
+    "/media/微信图片_2026-12-09_100101_676.jpg",
+    "/media/微信图片_2026-12-09_100105_036.jpg",
+    "/media/微信图片_2026-12-09_100040_356.jpg",
+    "/media/微信图片_2026-12-09_100051_305.jpg"
+  ],
+  "description": "X10003881  \nD25TCIE-120015   \nZJ35-X10003881"
+}
