@@ -1910,6 +1910,20 @@
     "description": "Holset Turbochargers\n\nTurbocharger for Weichai China VI-B / 530 hp Natural Gas Engine  \n6462701 6462700 1009202993\n\nHE400WG 6462700  6462701 \n\n1009202993"
   },
   {
+    "name": "Weichai WP10 612601111148 818354-5001 Weichai Assembly/Package",
+    "brand": "brands/garrett.json",
+    "category": "categories/turbocharger.json",
+    "model": "GT37",
+    "oem": "61260111148",
+    "image": "/media/微信图片_2026-12-09_102648_540.jpg",
+    "images": [
+      "/media/微信图片_2026-12-09_102651_420.jpg",
+      "/media/微信图片_2026-12-09_102654_148.jpg",
+      "/media/微信图片_2026-12-09_102639_148.jpg"
+    ],
+    "description": "WP10 257kW Turbocharger GT37 818354-5001S 818354-5001 818354-0001 612601111148 612601110961  \n818354-5001 61260111148 0961"
+  },
+  {
     "name": "Weichai WP10, China V emission standard, 350 hp, specialized for \"green-plate\" (environmentally compliant/eco-friendly) vehicles, 1000714569",
     "brand": "brands/garrett.json",
     "category": "categories/turbocharger.json",
