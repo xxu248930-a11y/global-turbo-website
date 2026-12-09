@@ -1889,6 +1889,22 @@
     "description": "BK0015S  \n87658-003  \nC00333788  \nSAIC Maxus (China VI emission standard), part number C00333788;\n\nGarrett 876358-5003;\n\nWeifu Tianli 1448800031-1-LS"
   },
   {
+    "name": "SAIC Maxus V80 873471-5002S C00108181 C00333792",
+    "brand": "brands/garrett.json",
+    "category": "categories/turbocharger.json",
+    "model": "GT14",
+    "oem": "C00108181",
+    "image": "/media/微信图片_2026-12-09_141432_705.jpg",
+    "images": [
+      "/media/微信图片_2026-12-09_141445_048.jpg",
+      "/media/微信图片_2026-12-09_141448_889.jpg",
+      "/media/微信图片_2026-12-09_141452_641.jpg",
+      "/media/微信图片_2026-12-09_141457_521.jpg",
+      "/media/微信图片_2026-12-09_141500_448.jpg"
+    ],
+    "description": "Maxus V80 (China VI) 2.0 Turbocharger Assembly\n\n873471-5002\n\nC00108181\n\nC0033792  \n873471-5002S C00108181 C00333792"
+  },
+  {
     "name": "Sany Heavy Industry – China VI (National VI) Emission Standard D13C6.10.2-14 5608358 5610060 Genuine Holset Turbocharger",
     "brand": "brands/holset.json",
     "category": "categories/turbocharger.json",
