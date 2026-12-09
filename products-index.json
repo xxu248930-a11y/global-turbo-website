@@ -521,6 +521,24 @@
     "description": "# Turbolader 6313516 HE500FG Deutz 3786596 3786596H 3794528 3794529 5801674803 6313516, 3786596, 3786596H, 3794528, 3794529, 5801674803"
   },
   {
+    "name": "6323625 6323624 HE300WG Foton Gas Turbocharger",
+    "brand": "brands/holset.json",
+    "category": "categories/turbocharger.json",
+    "model": "HE300WG",
+    "oem": "6323625 ",
+    "image": "/media/微信图片_2026-12-09_144704_233.jpg",
+    "images": [
+      "/media/微信图片_2026-12-09_144720_556.jpg",
+      "/media/微信图片_2026-12-09_144723_921.jpg",
+      "/media/微信图片_2026-12-09_144729_777.jpg",
+      "/media/微信图片_2026-12-09_144733_770.jpg",
+      "/media/微信图片_2026-12-09_144737_328.jpg",
+      "/media/微信图片_2026-12-09_144740_145.jpg",
+      "/media/微信图片_2026-12-09_144743_746.jpg"
+    ],
+    "description": "HE300WG 6323624/6323625  \nTurbocharger for Foton Cummins China VI-B Natural Gas Engines"
+  },
+  {
     "name": "6406684/6372400/TURBO/HE500WG turbocharger",
     "brand": "brands/holset.json",
     "category": "categories/turbocharger.json",
