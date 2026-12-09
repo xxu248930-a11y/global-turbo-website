@@ -1461,6 +1461,21 @@
     "description": "K0JP055K518 YN30QNF Stainless Steel Turbine Housing\n\nHA10046371\n\nHA10046372\n\nHA10041127"
   },
   {
+    "name": "HE500 Turbocharger 5351572 5454661 5351573 5355541 5359438 2838533 21319874",
+    "brand": "brands/holset.json",
+    "category": "categories/turbocharger.json",
+    "model": "HE500",
+    "oem": "5454661",
+    "image": "/media/微信图片_2026-12-09_160624_069.jpg",
+    "images": [
+      "/media/微信图片_2026-12-09_160637_253.jpg",
+      "/media/微信图片_2026-12-09_160642_117.jpg",
+      "/media/微信图片_2026-12-09_160645_124.jpg",
+      "/media/微信图片_2026-12-09_160633_780.jpg"
+    ],
+    "description": "5351572 5454661 5351573 5355541 5359438 2838533 21319874 W2311247724A4"
+  },
+  {
     "name": "HE500WG 5351587 5351588 Genuine Original Turbocharger for Cummins Natural Gas Engines",
     "brand": "brands/holset.json",
     "category": "categories/turbocharger.json",
