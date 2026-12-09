@@ -1,0 +1,16 @@
+{
+  "name": "SAIC Maxus V80 873471-5002S C00108181 C00333792",
+  "brand": "brands/garrett.json",
+  "category": "categories/turbocharger.json",
+  "model": "GT14",
+  "oem": "C00108181",
+  "image": "/media/微信图片_2026-12-09_141432_705.jpg",
+  "images": [
+    "/media/微信图片_2026-12-09_141445_048.jpg",
+    "/media/微信图片_2026-12-09_141448_889.jpg",
+    "/media/微信图片_2026-12-09_141452_641.jpg",
+    "/media/微信图片_2026-12-09_141457_521.jpg",
+    "/media/微信图片_2026-12-09_141500_448.jpg"
+  ],
+  "description": "Maxus V80 (China VI) 2.0 Turbocharger Assembly\n\n873471-5002\n\nC00108181\n\nC0033792  \n873471-5002S C00108181 C00333792"
+}
