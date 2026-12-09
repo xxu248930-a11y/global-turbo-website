@@ -1135,6 +1135,19 @@
     "description": "6581889 6581891 HE300WG  \nTurbine Housing WK0265, 6529409 / 6529410, HE300WG, Gen 3.5, 8.5 cm² A/R, for Cummins China VI (National VI) 630 hp B-series engine, 6581889 / 6581891\n\n6581888 \n\n15N Gen 3.5"
   },
   {
+    "name": "Dachai Guoliu 1118010AK30-H600B",
+    "brand": "brands/other-turbocharger-brands.json",
+    "category": "categories/turbocharger.json",
+    "image": "/media/微信图片_2026-12-09_121723_165.jpg",
+    "images": [
+      "/media/微信图片_2026-12-09_121743_717.jpg",
+      "/media/微信图片_2026-12-09_121746_755.jpg",
+      "/media/微信图片_2026-12-09_121749_789.jpg",
+      "/media/微信图片_2026-12-09_121757_204.jpg"
+    ],
+    "description": "Kangyue Turbocharger for Dachai China VI Engines\n\nDachai-Deutz China VI 1118010BK30-H600B\n\nDachai-Deutz China VI Turbocharger (Kangyue OEM)\n\n5503072 1118010B40FY K0HP055K295 1118010AK30-H600B\n\n4DK2 (China VI Emission Standard)\n\nTURBOCHARGERS\n\n5645442\n\n1118010-K29-62F\n\nK0HP055K295"
+  },
+  {
     "name": "Dongfeng Commercial Vehicle 1118010-E4700 5548006 5547997 HE200VG China VI X7 Engine 250",
     "brand": "brands/holset.json",
     "category": "categories/turbocharger.json",
