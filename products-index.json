@@ -2230,6 +2230,22 @@
     "description": "Holset Turbochargers\n\nTurbocharger for Weichai China VI-B / 530 hp Natural Gas Engine  \n6462701 6462700 1009202993\n\nHE400WG 6462700  6462701 \n\n1009202993"
   },
   {
+    "name": "Weichai \"Sharp Power\" (Ruidongli) – China VI Emission Standard WP2.3, 130 hp 896645-5001S 1004041157 Genuine Garrett Turbocharger",
+    "brand": "brands/garrett.json",
+    "category": "categories/turbocharger.json",
+    "model": "GT1546",
+    "oem": "896645-5001S",
+    "image": "/media/微信图片_2026-12-09_143942_145.jpg",
+    "images": [
+      "/media/微信图片_2026-12-09_143954_713.jpg",
+      "/media/微信图片_2026-12-09_143957_816.jpg",
+      "/media/微信图片_2026-12-09_144001_649.jpg",
+      "/media/微信图片_2026-12-09_144004_377.jpg",
+      "/media/微信图片_2026-12-09_144007_257.jpg"
+    ],
+    "description": "Weichai \"Sharp Power\" (Ruidongli) – China VI Emission Standard\n\nWP2.3, 130 hp\n\n896645-5001S\n\n1004041157\n\nGenuine Garrett Turbocharger"
+  },
+  {
     "name": "Weichai WP10 612601111148 818354-5001 Weichai Assembly/Package",
     "brand": "brands/garrett.json",
     "category": "categories/turbocharger.json",
