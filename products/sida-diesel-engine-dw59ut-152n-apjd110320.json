@@ -1,0 +1,15 @@
+{
+  "name": "Sida Diesel Engine DW59UT-152N  APJD110320 ",
+  "brand": "brands/other-turbocharger-brands.json",
+  "category": "categories/turbocharger.json",
+  "model": "JP60",
+  "oem": "APJD110320 ",
+  "image": "/media/微信图片_2026-12-09_125538_685.jpg",
+  "images": [
+    "/media/微信图片_2026-12-09_125554_462.jpg",
+    "/media/微信图片_2026-12-09_125558_693.jpg",
+    "/media/微信图片_2026-12-09_125602_093.jpg",
+    "/media/微信图片_2026-12-09_125550_869.jpg"
+  ],
+  "description": "JP60  \n1118010FS\\_DW59UT-152N  \nAPJD110320"
+}
