@@ -1,0 +1,15 @@
+{
+  "name": "5699543 5699542 HE250WGA",
+  "brand": "brands/holset.json",
+  "category": "categories/turbocharger.json",
+  "model": "HE250WGA",
+  "oem": "5699542 ",
+  "image": "/media/微信图片_2026-12-09_115916_716.jpg",
+  "images": [
+    "/media/微信图片_2026-12-09_115926_676.jpg",
+    "/media/微信图片_2026-12-09_115930_044.jpg",
+    "/media/微信图片_2026-12-09_115933_204.jpg",
+    "/media/微信图片_2026-12-09_115936_885.jpg"
+  ],
+  "description": "Holset-equipped\n\nDongfeng Cummins D6.7N China VI Gas Engine\n\nHE250WG\n\n5699542/5699543/5639114/5639115\n\nTurbocharger"
+}
