@@ -821,6 +821,21 @@
     "description": "JMC 2.0L China VI Turbocharger (4D20C6H = 4D20B6H)\n\nPK29-6K682-AA\n\n896788-5004 / 896788-5009\n\nPK29-6K682-AB\n\nTransit V362 - 896788-5009"
   },
   {
+    "name": "901356-5021S  ​MN6-6K682-FA",
+    "brand": "brands/garrett.json",
+    "category": "categories/turbocharger.json",
+    "model": "GT1749",
+    "oem": "901356-5021S",
+    "image": "/media/微信图片_2026-12-09_155021_291.jpg",
+    "images": [
+      "/media/微信图片_2026-12-09_155031_418.jpg",
+      "/media/微信图片_2026-12-09_155044_682.jpg",
+      "/media/微信图片_2026-12-09_155047_451.jpg",
+      "/media/微信图片_2026-12-09_155050_515.jpg"
+    ],
+    "description": "Garrett 901356-5021S / 901356-0016 / MN6-6K682-FA\n\nEngine Model: JX4D256H (China VI-B emission standard)\n\nJMC (Jiangling Motors) New Kaiyun / New Kairui (Wide-body), 2.5L\n\n901356-0010\n\n901356-0020 / NN6-6K682-BB"
+  },
+  {
     "name": "908970-0008 1010036993 TURBO",
     "brand": "brands/garrett.json",
     "category": "categories/turbocharger.json",
