@@ -1,0 +1,17 @@
+{
+  "name": "Isuzu 700P, Euro IV, 8980277726 7725 IHI (Ishikawajima-Harima Heavy Industries), Japan",
+  "brand": "brands/other-turbocharger-brands.json",
+  "category": "categories/turbocharger.json",
+  "model": "VIET",
+  "oem": "8980277726",
+  "image": "/media/微信图片_2026-12-09_104442_612.jpg",
+  "images": [
+    "/media/微信图片_2026-12-09_104427_043.jpg",
+    "/media/微信图片_2026-12-09_104437_149.jpg",
+    "/media/微信图片_2026-12-09_104439_948.jpg",
+    "/media/微信图片_2026-12-09_104447_740.jpg",
+    "/media/微信图片_2026-12-09_104450_708.jpg",
+    "/media/微信图片_2026-12-09_104453_740.jpg"
+  ],
+  "description": "IHI Part No: VIET\n\nREPLACED BY:VILG\n\nF58VED-S0016B, F58VED-S0016S\n\nAlternate Part No: VDA40016, VAA40016, VBA40016, VCA40016.\n\nOEM (ISUZU) PART NO: 8980277733, 8980277720, 8980277721,8980277722,8980277723,8980277724,8980277725,8980277726,8980277727  \nManufacturer: Isuzu\n\nApplication: Highway\n\nVehicle Type: Truck\n\nModel: N-Series, F-Series\n\nSeries: NPR, NQR, NPS, FRR\n\nEngine: 4HK1-TCC\n\nDisplacement: 5.2L\n\nEmissions: Euro 4, Euro 5"
+}
