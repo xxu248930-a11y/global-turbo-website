@@ -1986,6 +1986,20 @@
     "description": "PSH0009100 101411071050 1650800006-2 26527W0275"
   },
   {
+    "name": "Qingling 4KK1 2.5T (China VI Emission Standard) 5646284 5646286 1118010-NE59J Genuine Holset Turbocharger",
+    "brand": "brands/holset.json",
+    "category": "categories/turbocharger.json",
+    "model": "HE150WG",
+    "oem": "5646284",
+    "image": "/media/微信图片_2026-12-09_170505_471.jpg",
+    "images": [
+      "/media/微信图片_2026-12-09_170515_156.jpg",
+      "/media/微信图片_2026-12-09_170519_271.jpg",
+      "/media/微信图片_2026-12-09_170521_783.jpg"
+    ],
+    "description": "Qingling 4HK1 2.5T (China VI Emission Standard)  \n5646284 5646286 1118010NE59J  KV1000 KV600\n\n5646284\n\n5646286\n\n1118010-NE59J\n\nGenuine Holset Turbocharger"
+  },
+  {
     "name": "Qingling T17 Daka Pickup 4KH1CT6H1 3.0T (China VI) Turbocharger 884286-5001 1118010-TP10R",
     "brand": "brands/garrett.json",
     "category": "categories/turbocharger.json",
