@@ -1,0 +1,14 @@
+{
+  "name": "Holset Turbocharger v028066 Vg1246110019 He500wg",
+  "brand": "brands/holset.json",
+  "category": "categories/turbocharger.json",
+  "model": "He500wg",
+  "oem": "v028066",
+  "image": "/media/微信图片_2026-12-09_161351_757.jpg",
+  "images": [
+    "/media/微信图片_2026-12-09_161401_845.jpg",
+    "/media/微信图片_2026-12-09_161409_324.jpg",
+    "/media/微信图片_2026-12-09_161412_501.jpg"
+  ],
+  "description": "v028066  \nv028065  \nW2309219510A2"
+}
