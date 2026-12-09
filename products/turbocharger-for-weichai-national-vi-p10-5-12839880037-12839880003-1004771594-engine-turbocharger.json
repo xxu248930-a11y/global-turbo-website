@@ -1,0 +1,15 @@
+{
+  "name": "Turbocharger for Weichai National VI P10.5 12839880037 12839880003 1004771594 Engine Turbocharger",
+  "brand": "brands/borgwarner.json",
+  "category": "categories/turbocharger.json",
+  "model": "B27",
+  "oem": "12839880037",
+  "image": "/media/微信图片_2026-12-09_105632_243.jpg",
+  "images": [
+    "/media/微信图片_2026-12-09_105621_915.jpg",
+    "/media/微信图片_2026-12-09_105635_371.jpg",
+    "/media/微信图片_2026-12-09_105638_188.jpg",
+    "/media/微信图片_2026-12-09_105641_029.jpg"
+  ],
+  "description": "Weichai P10.5H Turbocharger (with port) - B27 / BorgWarner / 1006540096 / 12839700023 / 1005847176 / 12839700010 / 1004771583 / 1005482692 / 1005482689 / 1004742650 / 1004771594 / 12839880003 / 1004237715 / 12839880037-12839880037"
+}
