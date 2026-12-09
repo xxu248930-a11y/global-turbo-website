@@ -1,0 +1,15 @@
+{
+  "name": "Holset-equipped Cummins QSM15, 620 hp, for mining applications HE600WG 6436126 6436128",
+  "brand": "brands/holset.json",
+  "category": "categories/turbocharger.json",
+  "model": "HE600WG",
+  "oem": "6436126",
+  "image": "/media/微信图片_2026-12-09_165649_551.jpg",
+  "images": [
+    "/media/微信图片_2026-12-09_165658_814.jpg",
+    "/media/微信图片_2026-12-09_165704_182.jpg",
+    "/media/微信图片_2026-12-09_165707_231.jpg",
+    "/media/微信图片_2026-12-09_165710_199.jpg"
+  ],
+  "description": "Holset OEM turbocharger for Cummins mining applications, water-cooled, 620 HP; turbine housing part number 6321726, A/R 19.6.\n\nHE600WG 6436126, 6436127, 6436128, 6318441, 6318442, 6501202, 6501203\n\nCummins QSM15 – HE600WG\n\n6485632, 6485633, 6515130, 6501202, 6501199"
+}
