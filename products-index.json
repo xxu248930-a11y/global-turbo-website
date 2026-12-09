@@ -505,6 +505,23 @@
     "description": "Holset-equipped\n\nDongfeng Cummins D6.7N China VI Gas Engine\n\nHE250WG\n\n5699542/5699543/5639114/5639115\n\nTurbocharger"
   },
   {
+    "name": "57709883107 Xichai Turbocharger 510, China VI Gas-Powered, EMH0",
+    "brand": "brands/borgwarner.json",
+    "category": "categories/turbocharger.json",
+    "model": "DB70",
+    "oem": "57709883107",
+    "image": "/media/微信图片_2026-12-09_155907_796.jpg",
+    "images": [
+      "/media/微信图片_2026-12-09_155922_148.jpg",
+      "/media/微信图片_2026-12-09_155925_422.jpg",
+      "/media/微信图片_2026-12-09_155930_229.jpg",
+      "/media/微信图片_2026-12-09_155933_220.jpg",
+      "/media/微信图片_2026-12-09_155936_037.jpg",
+      "/media/微信图片_2026-12-09_155939_012.jpg"
+    ],
+    "description": "57709883107  \nA190091766700031"
+  },
+  {
     "name": "6313646 6313516 KQ301 HE500WG Holset Turbocharger",
     "brand": "brands/holset.json",
     "category": "categories/turbocharger.json",
