@@ -1,0 +1,14 @@
+{
+  "name": "JP60A  ​030V09100-7102/1 Turbocharger",
+  "brand": "brands/other-turbocharger-brands.json",
+  "category": "categories/turbocharger.json",
+  "model": "JP60A  ",
+  "oem": "030V09100-7102",
+  "image": "/media/微信图片_2026-12-09_144348_744.jpg",
+  "images": [
+    "/media/微信图片_2026-12-09_144358_609.jpg",
+    "/media/微信图片_2026-12-09_144403_592.jpg",
+    "/media/微信图片_2026-12-09_144406_577.jpg"
+  ],
+  "description": "JP60A  ​030V09100-7102/1 Turbocharger"
+}
