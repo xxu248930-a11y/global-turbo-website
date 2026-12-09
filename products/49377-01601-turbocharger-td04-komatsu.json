@@ -1,0 +1,14 @@
+{
+  "name": "49377-01601 TURBOCHARGER TD04 KOMATSU",
+  "brand": "brands/mitsubishi.json",
+  "category": "categories/turbocharger.json",
+  "model": "TD04",
+  "oem": "49377-01601",
+  "image": "/media/微信图片_2026-12-09_101813_612.jpg",
+  "images": [
+    "/media/微信图片_2026-12-09_101816_780.jpg",
+    "/media/微信图片_2026-12-09_101820_100.jpg",
+    "/media/微信图片_2026-12-09_101801_445.jpg"
+  ],
+  "description": "PART NUMBER: 49377-01601\n\nALTERNATE (KOMATSU) PART NO: 6205-81-8270/6205818270 /4089795  \nTurbocharger TD04L-10T 49377-01600 49377-01601 49377-01522 49377-01500 49377-01502 49377-01503 49377-01504 6205-81-8270 3800880 4089794 4089795 6205818211 6205818212 6205818213 6205818214 for Komatsu Excavator PC60-8 PC70-8 with B3.3 S4D95L Engine"
+}
