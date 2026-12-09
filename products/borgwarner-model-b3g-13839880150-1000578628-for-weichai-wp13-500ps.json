@@ -1,0 +1,16 @@
+{
+  "name": "BorgWarner Model：B3G 13839880150 1000578628 for Weichai WP13 500PS",
+  "brand": "brands/borgwarner.json",
+  "category": "categories/turbocharger.json",
+  "model": "B3G",
+  "oem": "13839880150",
+  "image": "/media/微信图片_2026-12-09_142210_105.jpg",
+  "images": [
+    "/media/微信图片_2026-12-09_142222_307.jpg",
+    "/media/微信图片_2026-12-09_142225_645.jpg",
+    "/media/微信图片_2026-12-09_142231_240.jpg",
+    "/media/微信图片_2026-12-09_142234_294.jpg",
+    "/media/微信图片_2026-12-09_142237_422.jpg"
+  ],
+  "description": "### **BorgWarner turbocharger**\n\nBorgWarner Model: B3G Turbo part No. 13839880150  OE No. 1000578628 for Weichai WP13 500PS  \n**OE Number:**  \n1000578628  \n**Turbo Part Number:**\n\n13839880150"
+}
