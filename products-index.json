@@ -1916,6 +1916,21 @@
     "description": "Shangchai Natural Gas Turbocharger\n\nS00013411+01  \n240826032\n\n49134-04200\n\nTurbocharger for SAIC Hongyan Genlion (Natural Gas Models)\n\nImproved, upgraded version—guaranteed to perform well!\n\nLarge stock available for immediate delivery at competitive prices."
   },
   {
+    "name": "Sida Diesel Engine DW59UT-152N  APJD110320 ",
+    "brand": "brands/other-turbocharger-brands.json",
+    "category": "categories/turbocharger.json",
+    "model": "JP60",
+    "oem": "APJD110320 ",
+    "image": "/media/微信图片_2026-12-09_125538_685.jpg",
+    "images": [
+      "/media/微信图片_2026-12-09_125554_462.jpg",
+      "/media/微信图片_2026-12-09_125558_693.jpg",
+      "/media/微信图片_2026-12-09_125602_093.jpg",
+      "/media/微信图片_2026-12-09_125550_869.jpg"
+    ],
+    "description": "JP60  \n1118010FS\\_DW59UT-152N  \nAPJD110320"
+  },
+  {
     "name": "Sinotruk MAN MC07 (China VI Emission Standard)  11589880057",
     "brand": "brands/borgwarner.json",
     "category": "categories/turbocharger.json",
