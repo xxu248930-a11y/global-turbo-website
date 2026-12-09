@@ -1,0 +1,16 @@
+{
+  "name": "Yuchai A5C63 Hunan Tianyan Turbocharger",
+  "brand": "brands/other-turbocharger-brands.json",
+  "category": "categories/turbocharger.json",
+  "model": "JP70A37",
+  "oem": "TY2548",
+  "image": "/media/微信图片_2026-12-09_110015_164.jpg",
+  "images": [
+    "/media/微信图片_2026-12-09_110019_211.jpg",
+    "/media/微信图片_2026-12-09_110022_348.jpg",
+    "/media/微信图片_2026-12-09_110025_160.jpg",
+    "/media/微信图片_2026-12-09_110001_612.jpg",
+    "/media/微信图片_2026-12-09_110011_524.jpg"
+  ],
+  "description": "T271252885  \nTY2548  \nJP70A37"
+}
