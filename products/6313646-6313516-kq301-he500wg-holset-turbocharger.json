@@ -1,0 +1,16 @@
+{
+  "name": "6313646 6313516 KQ301 HE500WG Holset Turbocharger",
+  "brand": "brands/holset.json",
+  "category": "categories/turbocharger.json",
+  "model": "HE500WG",
+  "oem": "6313646",
+  "image": "/media/微信图片_2026-12-09_111123_413.jpg",
+  "images": [
+    "/media/微信图片_2026-12-09_111110_400.jpg",
+    "/media/微信图片_2026-12-09_111120_662.jpg",
+    "/media/微信图片_2026-12-09_111127_109.jpg",
+    "/media/微信图片_2026-12-09_111130_330.jpg",
+    "/media/微信图片_2026-12-09_111133_763-1.jpg"
+  ],
+  "description": "# Turbolader 6313516 HE500FG Deutz 3786596 3786596H 3794528 3794529 5801674803 6313516, 3786596, 3786596H, 3794528, 3794529, 5801674803"
+}
