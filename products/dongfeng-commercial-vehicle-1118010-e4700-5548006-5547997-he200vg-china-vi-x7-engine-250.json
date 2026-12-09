@@ -1,0 +1,17 @@
+{
+  "name": "Dongfeng Commercial Vehicle 1118010-E4700 5548006 5547997 HE200VG China VI X7 Engine 250",
+  "brand": "brands/holset.json",
+  "category": "categories/turbocharger.json",
+  "model": "HE200VG",
+  "oem": "​5548006",
+  "image": "/media/微信图片_2026-12-09_115208_700.jpg",
+  "images": [
+    "/media/微信图片_2026-12-09_115211_995.jpg",
+    "/media/微信图片_2026-12-09_115215_100.jpg",
+    "/media/微信图片_2026-12-09_115218_004.jpg",
+    "/media/微信图片_2026-12-09_115221_212.jpg",
+    "/media/微信图片_2026-12-09_115154_164.jpg",
+    "/media/微信图片_2026-12-09_115204_285.jpg"
+  ],
+  "description": "Holset turbocharger for Dongfeng Commercial Vehicle \"China VI\" (National VI) X7 engine (250 hp)\n\nHE200VG  5547997 5548006 5548006 5547997 E4700 HE200VG\n\n1118010-E4700"
+}
