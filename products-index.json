@@ -1546,6 +1546,18 @@
     "description": "X10003881  \nD25TCIE-120015   \nZJ35-X10003881"
   },
   {
+    "name": "IHI (Ishikawajima-Harima) J65 Turbocharger",
+    "brand": "brands/other-turbocharger-brands.json",
+    "category": "categories/turbocharger.json",
+    "model": "J65",
+    "image": "/media/微信图片_2026-12-09_143117_177.jpg",
+    "images": [
+      "/media/微信图片_2026-12-09_143120_177.jpg",
+      "/media/微信图片_2026-12-09_143123_209.jpg",
+      "/media/微信图片_2026-12-09_143106_953.jpg"
+    ]
+  },
+  {
     "name": "IHI RHF55V TurboIsuzu NPR NRR NQR GMC3500 4500 24V 4HK1-E2NVDA40016 VIET",
     "brand": "brands/holset.json",
     "category": "categories/turbocharger.json",
