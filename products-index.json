@@ -1635,6 +1635,20 @@
     "description": "JEAK50  \n1118300TND  \n1448800010-1  \n1118300TND  \n222220034"
   },
   {
+    "name": "JP60A  ​030V09100-7102/1 Turbocharger",
+    "brand": "brands/other-turbocharger-brands.json",
+    "category": "categories/turbocharger.json",
+    "model": "JP60A  ",
+    "oem": "030V09100-7102",
+    "image": "/media/微信图片_2026-12-09_144348_744.jpg",
+    "images": [
+      "/media/微信图片_2026-12-09_144358_609.jpg",
+      "/media/微信图片_2026-12-09_144403_592.jpg",
+      "/media/微信图片_2026-12-09_144406_577.jpg"
+    ],
+    "description": "JP60A  ​030V09100-7102/1 Turbocharger"
+  },
+  {
     "name": "JPQ40Z2801-00-01 LF476ZLQ00-1118100A Lifan 1.4T",
     "brand": "brands/other-turbocharger-brands.json",
     "category": "categories/turbocharger.json",
