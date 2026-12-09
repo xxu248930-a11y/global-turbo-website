@@ -744,6 +744,21 @@
     "description": "852193-5002S\n\nH0001S\n\nNGT1444"
   },
   {
+    "name": "854800-5001W TURBOCHARGER GTB1749V FORD RANGER 2.2L, MAZDA BT50 2.2L, FORD TRANSIT VAN2.2L",
+    "brand": "brands/garrett.json",
+    "category": "categories/turbocharger.json",
+    "model": "GTB1749V",
+    "oem": "854800-5001S",
+    "image": "/media/微信图片_2026-12-09_120931_564.jpg",
+    "images": [
+      "/media/微信图片_2026-12-09_120918_012.jpg",
+      "/media/微信图片_2026-12-09_120928_500.jpg",
+      "/media/微信图片_2026-12-09_120934_459.jpg",
+      "/media/微信图片_2026-12-09_120937_004.jpg"
+    ],
+    "description": "Brand: Garrett\n\nModel: GTB1749V\n\nGarrett Part No: 854800-5001W\n\nAlternate Part No: 854800-0001, 854800-5001,854800-5001S\n\nPrevious Part No: 787556-5016, 787556-5016S, 787556-0016, 787556-5017,787556-0017,787556-5017S,787556-5022S,787556-5022,\n\n78755-0022\n\nFord Part No: BK3Q6K682PC, BK3Q6K682CB, BK3Q6K682CC,BK3Q6K682DA, BK3Z6K682T, BK3Q-6K682-PC, BK3Q-6K682-CBBK3Q-6K682-CC, BK3Q-6K682-DA, BK3Z-6K682-T, 2175582,BK3Q6C887BA,BK3Q6-C887-BA\n\n1D0113700,1D01-13-700\n\nMazda Part No: U20313700A, U20313700, U203-13-700A, U203-13-700,\n\nTechnology: Variable Nozzle Turbine (VNT)"
+  },
+  {
     "name": "883789-5004 883789-0004 883789-5004S Turbocharger",
     "brand": "brands/garrett.json",
     "category": "categories/turbocharger.json",
