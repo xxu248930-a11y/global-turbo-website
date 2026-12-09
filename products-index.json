@@ -1105,6 +1105,23 @@
     "description": "6581889 6581891 HE300WG  \nTurbine Housing WK0265, 6529409 / 6529410, HE300WG, Gen 3.5, 8.5 cm² A/R, for Cummins China VI (National VI) 630 hp B-series engine, 6581889 / 6581891\n\n6581888 \n\n15N Gen 3.5"
   },
   {
+    "name": "Dongfeng Commercial Vehicle 1118010-E4700 5548006 5547997 HE200VG China VI X7 Engine 250",
+    "brand": "brands/holset.json",
+    "category": "categories/turbocharger.json",
+    "model": "HE200VG",
+    "oem": "​5548006",
+    "image": "/media/微信图片_2026-12-09_115208_700.jpg",
+    "images": [
+      "/media/微信图片_2026-12-09_115211_995.jpg",
+      "/media/微信图片_2026-12-09_115215_100.jpg",
+      "/media/微信图片_2026-12-09_115218_004.jpg",
+      "/media/微信图片_2026-12-09_115221_212.jpg",
+      "/media/微信图片_2026-12-09_115154_164.jpg",
+      "/media/微信图片_2026-12-09_115204_285.jpg"
+    ],
+    "description": "Holset turbocharger for Dongfeng Commercial Vehicle \"China VI\" (National VI) X7 engine (250 hp)\n\nHE200VG  5547997 5548006 5548006 5547997 E4700 HE200VG\n\n1118010-E4700"
+  },
+  {
     "name": "Dongfeng Cummins QSZ13 E3 C5325398 5325394 HE551W Programmer",
     "brand": "brands/holset.json",
     "category": "categories/turbocharger.json",
