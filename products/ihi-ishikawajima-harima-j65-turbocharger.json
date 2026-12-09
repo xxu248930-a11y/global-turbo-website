@@ -1,0 +1,12 @@
+{
+  "name": "IHI (Ishikawajima-Harima) J65 Turbocharger",
+  "brand": "brands/other-turbocharger-brands.json",
+  "category": "categories/turbocharger.json",
+  "model": "J65",
+  "image": "/media/微信图片_2026-12-09_143117_177.jpg",
+  "images": [
+    "/media/微信图片_2026-12-09_143120_177.jpg",
+    "/media/微信图片_2026-12-09_143123_209.jpg",
+    "/media/微信图片_2026-12-09_143106_953.jpg"
+  ]
+}
