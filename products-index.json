@@ -2044,6 +2044,21 @@
     "description": "5609085   \n5609084   \n901000-1118100-181  \n5609084 \n\n901000-1118100-181 \n\n5549376 5549377 \n\nHE400WG"
   },
   {
+    "name": "Yuchai Power – China VI (Euro VI equivalent) S50000-1118100 5642842/5642841 Genuine Holset Turbocharger",
+    "brand": "brands/holset.json",
+    "category": "categories/turbocharger.json",
+    "model": "HE250WG",
+    "oem": "5642842",
+    "image": "/media/微信图片_2026-12-09_102142_492.jpg",
+    "images": [
+      "/media/微信图片_2026-12-09_102145_908.jpg",
+      "/media/微信图片_2026-12-09_102148_844.jpg",
+      "/media/微信图片_2026-12-09_102151_908.jpg",
+      "/media/微信图片_2026-12-09_102132_052.jpg"
+    ],
+    "description": "Holset Turbocharger for Yuchai S06\n\nHE250WG\n\n5642841/5642842\n\nS06-1118100-181-01SF7\n\nS50000-1118100SF6-181\n\nTurbocharger"
+  },
+  {
     "name": "Yuchai Power, China VI (Euro VI) S500L1-1118100 882779-5008S Genuine Garrett Turbocharger",
     "brand": "brands/garrett.json",
     "category": "categories/turbocharger.json",
