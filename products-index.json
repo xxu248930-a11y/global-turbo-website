@@ -1476,6 +1476,19 @@
     "description": "K0JP055K518 YN30QNF Stainless Steel Turbine Housing\n\nHA10046371\n\nHA10046372\n\nHA10041127"
   },
   {
+    "name": "Harima-Ishikawajima (High-Spec Version) P12 GTA42 0348 8628 0581 0752",
+    "brand": "brands/other-turbocharger-brands.json",
+    "category": "categories/turbocharger.json",
+    "model": "GTA42 ",
+    "image": "/media/微信图片_2026-12-09_170112_319.jpg",
+    "images": [
+      "/media/微信图片_2026-12-09_170100_216.jpg",
+      "/media/微信图片_2026-12-09_170109_435.jpg",
+      "/media/微信图片_2026-12-09_170115_250.jpg"
+    ],
+    "description": "P12 GTA42 0348 8628 0581 0752"
+  },
+  {
     "name": "HE500 Turbocharger 5351572 5454661 5351573 5355541 5359438 2838533 21319874",
     "brand": "brands/holset.json",
     "category": "categories/turbocharger.json",
