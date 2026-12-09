@@ -1,0 +1,15 @@
+{
+  "name": "GTB17 Turbocharger 5802040843 802250-5004 For Iveco 2045 Sofim 2.8L 8140.43N4",
+  "brand": "brands/garrett.json",
+  "category": "categories/turbocharger.json",
+  "model": "GTB17",
+  "oem": "802250-5004",
+  "image": "/media/微信图片_2026-12-09_115624_965.jpg",
+  "images": [
+    "/media/微信图片_2026-12-09_115640_988.jpg",
+    "/media/微信图片_2026-12-09_115646_051.jpg",
+    "/media/微信图片_2026-12-09_115648_851.jpg",
+    "/media/微信图片_2026-12-09_115651_515.jpg"
+  ],
+  "description": "802250-0003, 802250-5003S, 802250-0004, 802250-5004S,, 802250 5801379078, 5802040843"
+}
