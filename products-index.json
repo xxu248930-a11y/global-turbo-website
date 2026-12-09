@@ -1531,6 +1531,22 @@
     "description": "Suitable for JMC 2.0T JX4D20A6L Turbocharger GTE14 SKP2-6K682-AA 871672-5001 871672-0001 SKP26K682AA  \n871672-5002S  KP2-6K682-AA"
   },
   {
+    "name": "JAC Refine M3 1.5T (China VI Emission Standard) GH510 1644910008-1-LS",
+    "brand": "brands/other-turbocharger-brands.json",
+    "category": "categories/turbocharger.json",
+    "model": "JEAP45",
+    "oem": "1644910008-1-LS",
+    "image": "/media/微信图片_2026-12-09_120652_604.jpg",
+    "images": [
+      "/media/微信图片_2026-12-09_120705_037.jpg",
+      "/media/微信图片_2026-12-09_120708_116.jpg",
+      "/media/微信图片_2026-12-09_120712_668.jpg",
+      "/media/微信图片_2026-12-09_120715_469.jpg",
+      "/media/微信图片_2026-12-09_120718_548.jpg"
+    ],
+    "description": "JAC 1.5T (China VI Emission Standard) HFC4GB2-4E  \n1044200GH510  \n240302W026  \nG15P9A026-001  \n1644910008-1-LS"
+  },
+  {
     "name": "Jiangxi Isuzu 1118300TND",
     "brand": "brands/other-turbocharger-brands.json",
     "category": "categories/turbocharger.json",
