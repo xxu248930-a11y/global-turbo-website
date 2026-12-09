@@ -689,6 +689,21 @@
     "description": "7409063810003  \nK0JP035K378  \nK2035030051"
   },
   {
+    "name": "755513-5019 -5032 Yuchai 375 Natural Gas",
+    "brand": "brands/garrett.json",
+    "category": "categories/turbocharger.json",
+    "model": "GT40",
+    "oem": "755513-5032",
+    "image": "/media/微信图片_2026-12-09_145437_865.jpg",
+    "images": [
+      "/media/微信图片_2026-12-09_145450_978.jpg",
+      "/media/微信图片_2026-12-09_145453_978.jpg",
+      "/media/微信图片_2026-12-09_145457_866.jpg",
+      "/media/微信图片_2026-12-09_145500_601.jpg"
+    ],
+    "description": "755513-5032S  \nBL0010S  \nGT40"
+  },
+  {
     "name": "771664-5004 X191517 Garrett Turbochargers",
     "brand": "brands/garrett.json",
     "category": "categories/turbocharger.json",
