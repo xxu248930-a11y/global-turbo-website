@@ -556,6 +556,21 @@
     "description": "HE300WG 6323624/6323625  \nTurbocharger for Foton Cummins China VI-B Natural Gas Engines"
   },
   {
+    "name": "6375243 6316503 202V09100-7906 HE550WG  New Sinotruk MAN",
+    "brand": "brands/holset.json",
+    "category": "categories/turbocharger.json",
+    "model": "HE550WG",
+    "oem": "6375243",
+    "image": "/media/微信图片_2026-12-09_162823_249.jpg",
+    "images": [
+      "/media/微信图片_2026-12-09_162833_147.jpg",
+      "/media/微信图片_2026-12-09_162838_237.jpg",
+      "/media/微信图片_2026-12-09_162846_129.jpg",
+      "/media/微信图片_2026-12-09_162850_091.jpg"
+    ],
+    "description": "6375243 6316503 202V09100-7906 HE550WG  \nSinotruk MAN 7906 Turbocharger - H15.9 / Holset / MC13H.54-61 / 202V09100-7906 / K13-1118100-181-20SF2=6417281=6375243 / 6323535=6519603=6519597 / 202V09100-7883 / 202V09100-7919 / 202V09100-7932"
+  },
+  {
     "name": "6406684/6372400/TURBO/HE500WG turbocharger",
     "brand": "brands/holset.json",
     "category": "categories/turbocharger.json",
