@@ -1,0 +1,17 @@
+{
+  "name": "2004-08 Scania Truck HX50 Turbo 4039692",
+  "brand": "brands/holset.json",
+  "category": "categories/turbocharger.json",
+  "model": "HX50",
+  "oem": "4039692",
+  "image": "/media/微信图片_2026-12-09_103242_220.jpg",
+  "images": [
+    "/media/微信图片_2026-12-09_103244_996.jpg",
+    "/media/微信图片_2026-12-09_103247_837-1.jpg",
+    "/media/微信图片_2026-12-09_103250_931.jpg",
+    "/media/微信图片_2026-12-09_103254_004.jpg",
+    "/media/微信图片_2026-12-09_103229_692.jpg",
+    "/media/微信图片_2026-12-09_103239_452.jpg"
+  ],
+  "description": "\n|  |  |\n| ---------------------------- | ------------------------------------------------------------------------------------------- |\n| Part Number | 4039692 |\n| Previous Version | 3796942, 4033122, 4033122H, 4039693 |\n| OE number | 1732490 |\n| Year | 2004-08 |\n| Description | Truck, Bus |\n| CHRA | 4031318 (403131800) |\n| Turbo Model | HX50-D9864PBA/B86L90NP22HC, HX50 |\n| Engine Manufacturer | Scania |\n| Manufacturer Part Number | 4033122 |\n| Angle α (compressor housing) | 302.5° |\n| Angle β (turbine housing) | 165° |\n| Bearing Housing | 3591794 (3592695)(Oil Cooled)(1900011253D) |\n| Turbine Wheel | 3534287 (3522773)(Ind. 86.0 mm, Exd. 77.0 mm, Trm 13.41, 12 Blades)(1153050436, 1100016122) |\n| Comp. Wheel | 4036530 (3593688, 4040738)(Ind. 63. mm, Exd. 97.79 mm, Trm 5.48, 7+7 Blades Superback) |\n| Back plate | 3528096 (1153055300, 1800016024) |\n| Heat shield Number | 3529846 (3533038)(1153055340) |\n| Repair Kit | 3580758 (3575181)(1153050755, 5000020028B) |\n| Superseded | 3796942 |\n| Manufacturer | HOLSET |\n\n## **Applications**\n\n**2004-08 Scania Truck**"
+}
