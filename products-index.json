@@ -2549,6 +2549,20 @@
     "description": "821142-0001,821142-5001  \n7004300X2  \n​7005070C2"
   },
   {
+    "name": "Turbocharger for Tata Daewoo trucks, compatible with Doosan DV15 engines; part numbers: 65.09100-7042 and 65.09100-7041",
+    "brand": "brands/garrett.json",
+    "category": "categories/turbocharger.json",
+    "model": "TO4E55",
+    "oem": "466721-0010 ",
+    "image": "/media/微信图片_2026-12-10_164519_139.jpg",
+    "images": [
+      "/media/微信图片_2026-12-10_164539_434.jpg",
+      "/media/微信图片_2026-12-10_164544_565.jpg",
+      "/media/微信图片_2026-12-10_164547_306.jpg"
+    ],
+    "description": "Model: TO4E55\n\nPart Number: 466721-11\n\nPrevious Versions: 466721-5011S, 466721-0011 466721-0010 \n\n​65.09100-7041\n\nOE Number: 65091007042, 65.09100-7042\n\nCHRA: 447450-0143\n\nEngine: DV15TI\n\nApplication: Daewoo"
+  },
+  {
     "name": "Turbocharger for Weichai National VI P10.5 12839880037 12839880003 1004771594 Engine Turbocharger",
     "brand": "brands/borgwarner.json",
     "category": "categories/turbocharger.json",
