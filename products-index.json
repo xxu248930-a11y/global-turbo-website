@@ -1490,6 +1490,21 @@
     "description": "3795265 3795264 HE200WG"
   },
   {
+    "name": "GT17 822158-5017 Turbocharger for Diesel Engines",
+    "brand": "brands/garrett.json",
+    "category": "categories/turbocharger.json",
+    "model": "GT17",
+    "oem": "822158-5017",
+    "image": "/media/微信图片_2026-12-10_100615_614.jpg",
+    "images": [
+      "/media/微信图片_2026-12-10_100630_903.jpg",
+      "/media/微信图片_2026-12-10_100637_054.jpg",
+      "/media/微信图片_2026-12-10_100640_742.jpg",
+      "/media/微信图片_2026-12-10_100644_063.jpg"
+    ],
+    "description": "822158-5017  \n822158-5017S  \nAK0032S"
+  },
+  {
     "name": "GTB17 Turbocharger 5802040843 802250-5004 For Iveco 2045 Sofim 2.8L 8140.43N4",
     "brand": "brands/garrett.json",
     "category": "categories/turbocharger.json",
