@@ -2037,6 +2037,21 @@
     "description": "5358039 5644817 HE500WG A4730961899"
   },
   {
+    "name": "MHI TD04HL 49377-05600 BAIC BJ40 B237R 2.3T 170KW Euro VI Turbocharger",
+    "brand": "brands/other-turbocharger-brands.json",
+    "category": "categories/turbocharger.json",
+    "model": "TD04HL",
+    "oem": "49377-05600",
+    "image": "/media/微信图片_2026-12-10_152024_688.jpg",
+    "images": [
+      "/media/微信图片_2026-12-10_152036_186.jpg",
+      "/media/微信图片_2026-12-10_152044_061.jpg",
+      "/media/微信图片_2026-12-10_152051_237.jpg",
+      "/media/微信图片_2026-12-10_152054_394.jpg"
+    ],
+    "description": "49377-05600  \nK00340019"
+  },
+  {
     "name": "Mitsubishi Heavy Industries NEW Mitsubishi TD08H Turbo Hitachi ZX450 ZX470 ZX500 ZX5206WG1X 49188-01832",
     "brand": "brands/mitsubishi.json",
     "category": "categories/turbocharger.json",
