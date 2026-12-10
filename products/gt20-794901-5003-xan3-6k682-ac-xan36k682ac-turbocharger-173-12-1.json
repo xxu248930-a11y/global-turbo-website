@@ -1,0 +1,16 @@
+{
+  "name": " GT20 794901-5003 XAN3-6K682-AC XAN36K682AC turbocharger 173/12",
+  "brand": "brands/garrett.json",
+  "category": "categories/turbocharger.json",
+  "model": "GT20",
+  "oem": "794901-5003",
+  "image": "/media/微信图片_2026-12-10_101932_047.jpg",
+  "images": [
+    "/media/微信图片_2026-12-10_101937_995.jpg",
+    "/media/微信图片_2026-12-10_101941_622.jpg",
+    "/media/微信图片_2026-12-10_101947_032.jpg",
+    "/media/微信图片_2026-12-10_101950_173.jpg",
+    "/media/微信图片_2026-12-10_101953_150.jpg"
+  ],
+  "description": "\nTurbo Model:GT20\n\nOEM/Part No.:794901-5003、XAN3-6K682-AC、XAN36K682AC\n\nEngine:JX4D24\n\nDisplacement:\n\nPower:\n\nApplication:FOR JMC LIGHT TRUCK"
+}
