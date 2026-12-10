@@ -1,0 +1,15 @@
+{
+  "name": "MHI TD04HL 49377-05600 BAIC BJ40 B237R 2.3T 170KW Euro VI Turbocharger",
+  "brand": "brands/other-turbocharger-brands.json",
+  "category": "categories/turbocharger.json",
+  "model": "TD04HL",
+  "oem": "49377-05600",
+  "image": "/media/微信图片_2026-12-10_152024_688.jpg",
+  "images": [
+    "/media/微信图片_2026-12-10_152036_186.jpg",
+    "/media/微信图片_2026-12-10_152044_061.jpg",
+    "/media/微信图片_2026-12-10_152051_237.jpg",
+    "/media/微信图片_2026-12-10_152054_394.jpg"
+  ],
+  "description": "49377-05600  \nK00340019"
+}
