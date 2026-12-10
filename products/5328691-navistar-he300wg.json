@@ -1,0 +1,15 @@
+{
+  "name": "5328691 Navistar HE300WG",
+  "brand": "brands/holset.json",
+  "category": "categories/turbocharger.json",
+  "model": "HE300WG",
+  "oem": "5328691 ",
+  "image": "/media/微信图片_2026-12-10_094557_223.jpg",
+  "images": [
+    "/media/微信图片_2026-12-10_094614_472.jpg",
+    "/media/微信图片_2026-12-10_094619_359.jpg",
+    "/media/微信图片_2026-12-10_094622_447.jpg",
+    "/media/微信图片_2026-12-10_094624_973.jpg"
+  ],
+  "description": "5328692 5328691 HE300WG"
+}
