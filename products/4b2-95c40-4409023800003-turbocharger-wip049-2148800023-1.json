@@ -1,0 +1,16 @@
+{
+  "name": "4B2-95C40 4409023800003 turbocharger WIP049 2148800023-1",
+  "brand": "brands/other-turbocharger-brands.json",
+  "category": "categories/turbocharger.json",
+  "model": "WIP049",
+  "oem": "4409023800003",
+  "image": "/media/微信图片_2026-12-10_110415_396.jpg",
+  "images": [
+    "/media/微信图片_2026-12-10_110428_908.jpg",
+    "/media/微信图片_2026-12-10_110434_532.jpg",
+    "/media/微信图片_2026-12-10_110437_660.jpg",
+    "/media/微信图片_2026-12-10_110440_780.jpg",
+    "/media/微信图片_2026-12-10_110443_644.jpg"
+  ],
+  "description": "4B2-95C40 4409023800003 Turbocharger WIP049 2148800023-1  \nJSM05E00042"
+}
