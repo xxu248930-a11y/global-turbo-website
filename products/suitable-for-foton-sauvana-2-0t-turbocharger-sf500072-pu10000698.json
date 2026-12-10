@@ -1,0 +1,14 @@
+{
+  "name": "Suitable for Foton SAUVANA 2.0T turbocharger SF500072 PU10000698",
+  "brand": "brands/other-turbocharger-brands.json",
+  "category": "categories/turbocharger.json",
+  "oem": "PU10000698",
+  "image": "/media/微信图片_2026-12-10_170304_690.jpg",
+  "images": [
+    "/media/微信图片_2026-12-10_170312_410.jpg",
+    "/media/微信图片_2026-12-10_170317_683.jpg",
+    "/media/微信图片_2026-12-10_170322_546.jpg",
+    "/media/微信图片_2026-12-10_170301_457.jpg"
+  ],
+  "description": "SF500072 PU10000698"
+}
