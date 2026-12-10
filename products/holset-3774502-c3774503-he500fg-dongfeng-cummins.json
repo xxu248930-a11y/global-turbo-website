@@ -1,0 +1,13 @@
+{
+  "name": "Holset 3774502/C3774503/HE500FG/Dongfeng Cummins",
+  "brand": "brands/holset.json",
+  "category": "categories/turbocharger.json",
+  "oem": "3774502",
+  "image": "/media/微信图片_2026-12-10_095724_302.jpg",
+  "images": [
+    "/media/微信图片_2026-12-10_095734_494.jpg",
+    "/media/微信图片_2026-12-10_095739_294.jpg",
+    "/media/微信图片_2026-12-10_095742_486.jpg"
+  ],
+  "description": "HE500FG  3788556 3788557 HE500FG 3774502 3774503  HE400FG 3790163 3790164"
+}
