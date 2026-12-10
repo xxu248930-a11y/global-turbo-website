@@ -1,0 +1,16 @@
+{
+  "name": "BMW Turbocharger B48 908839-0002 8489626",
+  "brand": "brands/garrett.json",
+  "category": "categories/turbocharger.json",
+  "model": "B48 ",
+  "oem": "908839-0002 ",
+  "image": "/media/微信图片_2026-12-10_111424_004.jpg",
+  "images": [
+    "/media/微信图片_2026-12-10_111434_812-1.jpg",
+    "/media/微信图片_2026-12-10_111441_734.jpg",
+    "/media/微信图片_2026-12-10_111445_100.jpg",
+    "/media/微信图片_2026-12-10_111448_109.jpg",
+    "/media/微信图片_2026-12-10_111451_429.jpg"
+  ],
+  "description": "908839-0002 8489626  \nB48TU2\n\n916013\n\n891862\n\n932528\n\n919332\n\n918696\n\n918289\n\n908839\n\n11658489622"
+}
