@@ -2111,6 +2111,21 @@
     "description": "JP45\n\nPK10006611   \n101401084350  \n241213W084  \n1146800021-1-LS"
   },
   {
+    "name": "OEM Garrett GTA4082KLNV Turbocharger Isuzu 6HK16HK1-TC Engine 829926-5001",
+    "brand": "brands/garrett.json",
+    "category": "categories/turbocharger.json",
+    "model": "GTA4082KLNV",
+    "oem": "​829926-5001 ",
+    "image": "/media/微信图片_2026-12-10_154027_597.jpg",
+    "images": [
+      "/media/微信图片_2026-12-10_154040_949.jpg",
+      "/media/微信图片_2026-12-10_154046_019.jpg",
+      "/media/微信图片_2026-12-10_154049_023.jpg",
+      "/media/微信图片_2026-12-10_154052_398.jpg"
+    ],
+    "description": "Part Number: 829926-50017 57654-5015,757654-5015S Serial Number: TD00104 JTurbo Model: GTA4082KLNV\n\nInterchangeable Number: 829926-0001, 829926-5001S, 757654-0015,\n\nOEM Number: 8976049751,8976049752,8976049753,8976049754,\n\n8976049755,8976049756,8976049758,8976049759\n\nManufacturer:Garrett\n\nYear: 2007-Displacement: 7.8LFuel: DieselPower: 345 HPSpeed: 2200 RPM\n\nEngine: 6HK1, 6HK1-TC, 6HK1TC\n\nGasket (Exhaust In): 2485012Gasket (Exhaust Out): TDM-G04Gasket (Oil Out):2475021\n\nApplication:\n\n2007-Isuzu Truck with 6HK1, 6HK1-TC, 6HK1TC Engine"
+  },
+  {
     "name": "P14T, 610 hp, China VI emission standard 13919880053, 1009290572, 1009290573",
     "brand": "brands/borgwarner.json",
     "category": "categories/turbocharger.json",
