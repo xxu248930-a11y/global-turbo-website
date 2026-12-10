@@ -450,6 +450,20 @@
     "description": "5328692 5328691 HE300WG"
   },
   {
+    "name": "53319886911 TURBOCHARGER K31 MERCEDES - BENZ ACTROS TRUCK ( EURO 4) OM501LA-E4 11.95LTR",
+    "brand": "brands/borgwarner.json",
+    "category": "categories/turbocharger.json",
+    "model": "K31 ",
+    "oem": "53319886911 ",
+    "image": "/media/微信图片_2026-12-10_154821_894.jpg",
+    "images": [
+      "/media/微信图片_2026-12-10_154832_467.jpg",
+      "/media/微信图片_2026-12-10_154838_968.jpg",
+      "/media/微信图片_2026-12-10_154842_181.jpg"
+    ],
+    "description": "Model: K31\n\nBorg Warner Part No: 53319886911\n\nAlternate Part No: 53319706911\n\nPrevious Part No: 53319706906, 53319886906\n\nA0090960199\n\nMercedes Benz Part No: 0100961799, 0090960199, A0100961799,  \n\n|  |  |\n| ---------------------------- | ----------------------------------------------------------------------------- |\n| art Number | 53319886911 |\n| Previous Version | 53319886906, 53319886911 |\n| OE number | 0090960199, 0100961799, 010096179980, 009096019980,, A0090960199, A0100961799 |\n| Year | 2001-09 |\n| Description | Truck |\n| Manufacturer Part Number | 53319706911, 53319706906 |\n| CHRA | 53317100033 |\n| Turbo Model | K31-3769OOAKB20.90RCACD, K31 |\n| Engine | OM501LA-E4 |\n| Engine Manufacturer | Mercedes Benz |\n| Displacement | 11.95L, 11950 ccm |\n| KW | 350/476 |\n| RPM Max | 1800 |\n| Fuel | Diesel |\n| Angle α (compressor housing) | 54° |\n| Angle β (turbine housing) | 0° |\n| Turbine Housing AR | 20 |\n| Manufacturer | Borg Warner - 3K - Schwitzer, BWTS DE |\n\nTechnology: Wastegated"
+  },
+  {
     "name": "5410543830018 Quanchai Turbocharger",
     "brand": "brands/other-turbocharger-brands.json",
     "category": "categories/turbocharger.json",
