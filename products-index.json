@@ -2603,6 +2603,22 @@
     "description": "Weichai WP10, China V emission standard, 350 hp, specialized for \"green-plate\" (environmentally compliant/eco-friendly) vehicles, 1000714569  \n827986-5018S \n\n1000714569\n\nWP10.350E5"
   },
   {
+    "name": "Weichai WP13 (Long Version) 0155/0183 1005001212 911444-5006S 899839-5004S Genuine Garrett Turbocharger",
+    "brand": "brands/garrett.json",
+    "category": "categories/turbocharger.json",
+    "model": "B3G",
+    "oem": "911444-5006 ",
+    "image": "/media/微信图片_2026-12-10_102548_911.jpg",
+    "images": [
+      "/media/微信图片_2026-12-10_102600_182.jpg",
+      "/media/微信图片_2026-12-10_102603_286.jpg",
+      "/media/微信图片_2026-12-10_102617_014.jpg",
+      "/media/微信图片_2026-12-10_102619_670.jpg",
+      "/media/微信图片_2026-12-10_102622_574.jpg"
+    ],
+    "description": "911444-5006 899839-0004 1005001212 899839-0004 1005001212 B3G 13879880241 899839-0004 1005001212 B3G 13879880241"
+  },
+  {
     "name": "Weichai WP13H (China VI Emission Standard) 888733-0024",
     "brand": "brands/garrett.json",
     "category": "categories/turbocharger.json",
