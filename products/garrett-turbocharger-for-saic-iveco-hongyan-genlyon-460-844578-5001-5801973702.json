@@ -1,0 +1,15 @@
+{
+  "name": "Garrett Turbocharger for SAIC-Iveco Hongyan Genlyon 460 844578-5001 5801973702 ",
+  "brand": "brands/garrett.json",
+  "category": "categories/turbocharger.json",
+  "model": "GT4594",
+  "oem": "844578-5001",
+  "image": "/media/微信图片_2026-12-10_171322_714.jpg",
+  "images": [
+    "/media/微信图片_2026-12-10_171339_314.jpg",
+    "/media/微信图片_2026-12-10_171344_047.jpg",
+    "/media/微信图片_2026-12-10_171347_515.jpg",
+    "/media/微信图片_2026-12-10_171402_562.jpg"
+  ],
+  "description": "Garrett Turbocharger for SAIC-Iveco Hongyan Genlyon 460 844578-5001 5801973702 844578-5001 BA0165S"
+}
