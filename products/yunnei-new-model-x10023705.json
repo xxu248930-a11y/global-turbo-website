@@ -1,0 +1,15 @@
+{
+  "name": "Yunnei New Model X10023705",
+  "brand": "brands/other-turbocharger-brands.json",
+  "category": "categories/turbocharger.json",
+  "model": "DEV-Z20",
+  "oem": "X10023705",
+  "image": "/media/微信图片_2026-12-10_103124_679.jpg",
+  "images": [
+    "/media/微信图片_2026-12-10_103136_319.jpg",
+    "/media/微信图片_2026-12-10_103140_007.jpg",
+    "/media/微信图片_2026-12-10_103146_976.jpg",
+    "/media/微信图片_2026-12-10_103150_014.jpg"
+  ],
+  "description": "ZJ35-X10023705  \nX10023705  \n1014010947"
+}
