@@ -1,0 +1,15 @@
+{
+  "name": "Cummins HX55W Turbo 5639135 5352019 5352018",
+  "brand": "brands/holset.json",
+  "category": "categories/turbocharger.json",
+  "model": "HX55W ",
+  "oem": "5639135 ",
+  "image": "/media/微信图片_2026-12-10_165857_881.jpg",
+  "images": [
+    "/media/微信图片_2026-12-10_165907_999.jpg",
+    "/media/微信图片_2026-12-10_165912_987.jpg",
+    "/media/微信图片_2026-12-10_165916_706.jpg",
+    "/media/微信图片_2026-12-10_165925_811.jpg"
+  ],
+  "description": "Holset OE-fitment\n\nXi'an Cummins ISM11\n\nHX55W 5352018/5352019/5639135\n\nTurbocharger\n\nMilled impeller"
+}
