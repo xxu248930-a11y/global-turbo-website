@@ -2892,6 +2892,21 @@
     "description": "Yunnei D30 (China VI Emission Standard) – Narrow-Inlet Type\n\n909113-5006S\n\n876770-5004S\n\nX10024213 / X10024210\n\nX10005229 / X10003725\n\nGenuine Weifu Tianli Turbocharger"
   },
   {
+    "name": "Yunnei Garrett GT15 Series 874400-5007 ​1002995273",
+    "brand": "brands/garrett.json",
+    "category": "categories/turbocharger.json",
+    "model": "GT15",
+    "oem": "874400-5007",
+    "image": "/media/微信图片_2026-12-10_112947_459.jpg",
+    "images": [
+      "/media/微信图片_2026-12-10_112957_075.jpg",
+      "/media/微信图片_2026-12-10_113001_732.jpg",
+      "/media/微信图片_2026-12-10_113004_644.jpg",
+      "/media/微信图片_2026-12-10_113007_641.jpg"
+    ],
+    "description": "GT15，883789-5001\n\n874400-0006\n\n860334-5006/X10008018\n\n860334-5004/X10006414\n\n860334-5001/x10003994\n\n860334-5008/X10014686\n\n860334-5002/X10004077\n\n883789-5001/x10008828\n\n883789-5004/X10012653\n\n883789-5005/x10012652\n\n883789-5002/\n\n874400-5006/1001457828\n\n856308-5006/1118010AE06\n\n856308-5001/1118010BE06\n\n856308-5012/1118010-E06-502A\n\n856308-5002/1118010BE00-0000"
+  },
+  {
     "name": "Yunnei HA08095 – Designed for construction machinery loaders",
     "brand": "brands/other-turbocharger-brands.json",
     "category": "categories/turbocharger.json",
