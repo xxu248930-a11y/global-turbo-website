@@ -2860,6 +2860,21 @@
     "description": "Yunnei D30 (China VI Emission Standard) – Narrow-Inlet Type\n\n909113-5006S\n\n876770-5004S\n\nX10024213 / X10024210\n\nX10005229 / X10003725\n\nGenuine Weifu Tianli Turbocharger"
   },
   {
+    "name": "Yunnei New Model X10023705",
+    "brand": "brands/other-turbocharger-brands.json",
+    "category": "categories/turbocharger.json",
+    "model": "DEV-Z20",
+    "oem": "X10023705",
+    "image": "/media/微信图片_2026-12-10_103124_679.jpg",
+    "images": [
+      "/media/微信图片_2026-12-10_103136_319.jpg",
+      "/media/微信图片_2026-12-10_103140_007.jpg",
+      "/media/微信图片_2026-12-10_103146_976.jpg",
+      "/media/微信图片_2026-12-10_103150_014.jpg"
+    ],
+    "description": "ZJ35-X10023705  \nX10023705  \n1014010947"
+  },
+  {
     "name": "Brand New Mitsubishi Turbochargers – Special Offer Turbocharger for Mitsubishi Generator Sets (Model: TD13-47B) 49182-010",
     "brand": "brands/mitsubishi.json",
     "category": "categories/turbocharger.json",
