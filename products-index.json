@@ -1727,6 +1727,24 @@
     "description": "V036256, 6580034  \n6580034 6M5FE-T-730150 HE250WG"
   },
   {
+    "name": "Holset HX35G TurboWestport B Plus Tata TruckCummins CNG BGI BS2 3599491",
+    "brand": "brands/holset.json",
+    "category": "categories/turbocharger.json",
+    "model": "HX35",
+    "oem": "​3599492 ",
+    "image": "/media/微信图片_2026-12-10_151752_874.jpg",
+    "images": [
+      "/media/微信图片_2026-12-10_151817_479.jpg",
+      "/media/微信图片_2026-12-10_151820_826.jpg",
+      "/media/微信图片_2026-12-10_151825_070.jpg",
+      "/media/微信图片_2026-12-10_151828_858.jpg",
+      "/media/微信图片_2026-12-10_151832_032.jpg",
+      "/media/微信图片_2026-12-10_151835_405.jpg"
+    ],
+    "origin": "​3599492 ",
+    "description": "Part Number:3599491\n\nInterchangeable Number: 2840344, 3599492, 3599493, 4035772,\n\n4039953,4039954,5329429,5329430\n\nOEM Number: 4089434,4955457,5327715,5327716\n\nReplacement Number: 5325811\n\nTurbo Model: HE300WG, HX35G, HX35G-E7755L/E12DC11\n\nManufacturer: Holset\n\nYear: 2002-\n\nEngine: BGl BS2, CNG, CNG-BGl BS2, Natural Gas Engine\n\nEngine Manufacturer: Cummins\n\nDisplacement: 5.9L, 59000 ccm\n\nFuel: CNG, Natural Gas\n\nPower: 230 HP\n\nSpeed: 2800 RPM\n\nAngle a (Compressor Housing): 10/285°\n\nAngle B (Turbine Housing): 165/179°\n\nActuator: 3539298 (353929800)\n\nBack Plate: 3530923 (1154351300)\n\nBearing Housing: 3534487/3532694 (Water Cooled)\n\nCHRA:4027624(402762400)\n\nCompressor Cover: 3598643\n\nCompressor Wheel: 3599649 (Ind. 53.91 mm, Exd. 78 mm, Trim 5.09 mm,\n\n7+7 Blades)\n\nGasket Cover Plate: 3535001 (5 Bolt Gasket)\n\nGasket Kit: 3545575 (1900100057)\n\nHeat Shield: 3519304 (3519302)(1152301340)\n\nRepair Kit: 3575169 (1153035750)\n\nTurbine Housing: 3539323/4030703\n\nTurbine Wheel: 3519336/3595832 (Ind. 70 mm, Exd. 60 mm, 11 Blades)\n\n(1152301435)\n\nApplication:\n\n2002-07 Westport B-Plus with Cummins CNG, BGI BS2 Engine\n\n2008- Tata Truck, Bus with Cummins CNG, BGl BS2 Engine"
+  },
+  {
     "name": "Holset OE-fitment  Dongfeng Cummins QSZ13 Engine, 750 hp 5609818",
     "brand": "brands/holset.json",
     "category": "categories/turbocharger.json",
