@@ -2876,6 +2876,22 @@
     "description": "Yunnei D30 (China VI Emission Standard) – Narrow-Inlet Type\n\n909113-5006S\n\n876770-5004S\n\nX10024213 / X10024210\n\nX10005229 / X10003725\n\nGenuine Weifu Tianli Turbocharger"
   },
   {
+    "name": "Yunnei HA08095 – Designed for construction machinery loaders",
+    "brand": "brands/other-turbocharger-brands.json",
+    "category": "categories/turbocharger.json",
+    "model": "HP50",
+    "oem": "HA08095 ",
+    "image": "/media/微信图片_2026-12-10_110306_728.jpg",
+    "images": [
+      "/media/微信图片_2026-12-10_110253_669.jpg",
+      "/media/微信图片_2026-12-10_110303_141.jpg",
+      "/media/微信图片_2026-12-10_110309_973.jpg",
+      "/media/微信图片_2026-12-10_110313_053.jpg",
+      "/media/微信图片_2026-12-10_110316_245.jpg"
+    ],
+    "description": "1144800022-1  \nZJ35-SHA08095  \n1144800022-1-ZP"
+  },
+  {
     "name": "Yunnei New Model X10023705",
     "brand": "brands/other-turbocharger-brands.json",
     "category": "categories/turbocharger.json",
