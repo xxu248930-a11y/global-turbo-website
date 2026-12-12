@@ -1,0 +1,13 @@
+{
+  "name": "Tank 500 Twin-Turbo XEZ01",
+  "brand": "brands/other-turbocharger-brands.json",
+  "category": "categories/turbocharger.json",
+  "oem": "XEZ01",
+  "image": "/media/微信图片_2026-12-12_144941_511.jpg",
+  "images": [
+    "/media/微信图片_2026-12-12_144950_879.jpg",
+    "/media/微信图片_2026-12-12_144953_680.jpg",
+    "/media/微信图片_2026-12-12_144956_632.jpg"
+  ],
+  "description": "Great Wall Haval H9 3.0T, Tank 500, Tank 600, and Tank 800 (China VI emission standard, twin-turbocharged). Models: ETL22-105SY / ELT22-123SY. Part Numbers: 1118100-XEZ01 / 1118800-XEZ01. Engine: E30Z."
+}
