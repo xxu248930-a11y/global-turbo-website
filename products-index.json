@@ -2160,6 +2160,19 @@
     "description": "K0JP070K338   \nMV401011\n\n​A8E200"
   },
   {
+    "name": "Kangyue Turbocharger Weichai P8 Square-Flange Base: 904777, 904360, 884750",
+    "brand": "brands/other-turbocharger-brands.json",
+    "category": "categories/turbocharger.json",
+    "oem": "904777",
+    "image": "/media/微信图片_2026-12-12_105216_089.jpg",
+    "images": [
+      "/media/微信图片_2026-12-12_105226_577.jpg",
+      "/media/微信图片_2026-12-12_105231_081.jpg",
+      "/media/微信图片_2026-12-12_105234_889.jpg",
+      "/media/微信图片_2026-12-12_105238_601.jpg"
+    ]
+  },
+  {
     "name": "KYJP-035K-328T/1010212269 Kangyue Turbocharger",
     "brand": "brands/other-turbocharger-brands.json",
     "category": "categories/turbocharger.json",
