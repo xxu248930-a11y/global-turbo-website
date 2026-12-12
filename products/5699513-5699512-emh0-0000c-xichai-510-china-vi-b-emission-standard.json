@@ -1,0 +1,15 @@
+{
+  "name": "5699513 5699512 EMH0-0000C Xichai 510 (China VI-B emission standard)",
+  "brand": "brands/holset.json",
+  "category": "categories/turbocharger.json",
+  "model": "HE3002G",
+  "oem": "5699513",
+  "image": "/media/微信图片_2026-12-12_142848_366.jpg",
+  "images": [
+    "/media/微信图片_2026-12-12_142857_935.jpg",
+    "/media/微信图片_2026-12-12_142903_623.jpg",
+    "/media/微信图片_2026-12-12_142906_582.jpg",
+    "/media/微信图片_2026-12-12_142910_022.jpg"
+  ],
+  "description": "FAW Jiefang Power (Xichai) China VI-B Natural Gas Engine\n\n510 hp Turbocharger\n\n6414068, 6414067, 5699513, 1118010CMH0-02025"
+}
