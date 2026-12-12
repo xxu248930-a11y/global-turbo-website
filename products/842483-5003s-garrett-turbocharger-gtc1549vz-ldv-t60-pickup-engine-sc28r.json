@@ -1,0 +1,15 @@
+{
+  "name": "842483-5003S GARRETT TURBOCHARGER GTC1549VZ LDV T60 PICKUP(ENGINE SC28R]",
+  "brand": "brands/garrett.json",
+  "category": "categories/turbocharger.json",
+  "model": "GTC1549VZ",
+  "oem": "842483-5003S",
+  "image": "/media/ScreenShot_2026-12-12_101235_498.jpg",
+  "images": [
+    "/media/微信图片_2026-12-12_100937_689.jpg",
+    "/media/微信图片_2026-12-12_100947_984.jpg",
+    "/media/微信图片_2026-12-12_100952_009.jpg",
+    "/media/微信图片_2026-12-12_100955_255.jpg"
+  ],
+  "description": "GARRETT PART NO: 842483-5003SOEM PART NO: S0002076402/S00020764+04\n\nPREVIOUS PART NO: 842483-0003, 842483-5002S, 842483-0002"
+}
