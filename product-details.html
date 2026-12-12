@@ -1,45 +1,504 @@
-我看完你现在的完整代码了。问题不在于产品资料少，而是目前页面采用了比较普通的商品详情布局：白色背景、简单参数列表、单个红色按钮，缺少品牌展示、视觉层次和专业供应商的感觉。
 
-我建议这次直接升级成一个完整的 **工业品牌产品详情页**，而不是只改几个颜色。
 
-我会保留这些现有功能：
 
-- 自动读取五类产品索引，不改变产品数据结构。
-- 产品主图和多图缩略图切换。
-- 品牌、型号、OEM、发动机系列、设备型号等参数自动显示。
-- OEM 编号、交叉参考编号、适用机型和技术参数。
-- WhatsApp 自动询价，继续使用现有号码。
-- 保留 `watermark.js` 水印功能。
-- 手机和电脑自适应。
 
-另外，当前代码中的产品主图被强制设置成 `object-fit: cover`，这可能会裁掉涡轮增压器、发动机配件的边缘。我会改成完整展示产品，不随意裁切。
 
-新版详情页已生成
 
-**下载完整 HTML 文件：**
 
-下载 product-details-redesign.html⁠
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#ffffff">
+<title>Product Details | Global Turbo Supplier</title>
+<style>
+:root{
+  --red:#e51f2a;--red-dark:#bd1721;--ink:#202832;--muted:#707b88;
+  --line:#e7ebef;--soft:#f5f7f9;--white:#fff;--green:#16834a;
+  --shadow:0 14px 38px rgba(25,38,52,.07);--radius:12px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:#fff}
+a{text-decoration:none}
+button{font:inherit}
+.site-header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.96);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.header-inner{max-width:1280px;margin:auto;padding:15px 24px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.logo{font-size:19px;font-weight:900;letter-spacing:.5px;color:#202832;white-space:nowrap}
+.logo span{color:var(--red)}
+nav{display:flex;align-items:center;gap:27px}
+nav a{font-size:13px;font-weight:700;color:#46515d;transition:.2s}
+nav a:hover{color:var(--red)}
+nav .contact-link{background:var(--red);color:#fff;padding:11px 18px;border-radius:6px}
+nav .contact-link:hover{background:var(--red-dark);color:#fff}
+.page-top{background:linear-gradient(110deg,#f7f8fa 0%,#fff 55%,#fff5f5 100%);border-bottom:1px solid var(--line)}
+.breadcrumb{max-width:1280px;margin:auto;padding:18px 24px;color:#8a939d;font-size:12px}
+.breadcrumb a{color:#59636f}
+.breadcrumb a:hover{color:var(--red)}
+.container{max-width:1280px;margin:auto;padding:34px 24px 76px}
+.product-layout{display:grid;grid-template-columns:minmax(0,1.02fr) minmax(0,.98fr);gap:54px;align-items:start}
+.gallery-panel{min-width:0}
+.main-image{position:relative;width:100%;aspect-ratio:1/1;background:linear-gradient(145deg,#f8f9fa,#eef1f4);border:1px solid var(--line);border-radius:var(--radius);display:flex;align-items:center;justify-content:center;overflow:hidden}
+.main-image:after{content:"";position:absolute;inset:12px;border:1px solid rgba(255,255,255,.8);border-radius:8px;pointer-events:none}
+.main-image img{width:100%;height:100%;object-fit:contain;display:block;padding:18px}
+.image-count{position:absolute;left:17px;bottom:16px;z-index:2;background:rgba(32,40,50,.78);color:#fff;font-size:11px;padding:7px 10px;border-radius:4px;letter-spacing:.4px}
+.gallery{display:flex;gap:10px;margin-top:13px;overflow-x:auto;padding:2px 1px 7px}
+.gallery img{width:76px;height:76px;object-fit:contain;padding:5px;background:#f7f8fa;border:1px solid var(--line);border-radius:7px;cursor:pointer;flex:0 0 auto;transition:.2s}
+.gallery img:hover{border-color:#e9a3a7}
+.gallery img.active{border:2px solid var(--red);padding:4px;background:#fff}
+.info-column{padding:5px 0;min-width:0}
+.eyebrow{display:flex;align-items:center;gap:9px;color:var(--red);font-size:11px;font-weight:800;letter-spacing:2px;text-transform:uppercase;margin-bottom:13px}
+.eyebrow:before{content:"";width:24px;height:2px;background:var(--red)}
+.product-title{font-size:clamp(25px,3vw,37px);line-height:1.2;letter-spacing:-.7px;margin:0 0 18px;color:#202832;overflow-wrap:anywhere}
+.product-intro{font-size:14px;line-height:1.8;color:var(--muted);margin:0 0 20px}
+.quick-facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:20px 0 22px}
+.fact{background:var(--soft);border:1px solid #edf0f3;border-radius:8px;padding:13px 14px;min-width:0}
+.fact-label{display:block;color:#87919c;font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:1px;margin-bottom:7px}
+.fact-value{display:block;color:#27313b;font-size:14px;font-weight:700;overflow-wrap:anywhere;line-height:1.45}
+.product-summary{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:12px 0;margin:0 0 20px}
+.info-row{display:flex;gap:14px;padding:8px 0;font-size:13px;line-height:1.5}
+.info-label{width:132px;flex:0 0 132px;color:#818b96}
+.info-value{color:#303a44;font-weight:600;overflow-wrap:anywhere}
+.action-row{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.quote-button{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--red);color:#fff;padding:15px 23px;border-radius:6px;font-size:14px;font-weight:800;box-shadow:0 7px 18px rgba(229,31,42,.18);transition:.2s}
+.quote-button:hover{background:var(--red-dark);transform:translateY(-1px)}
+.quote-button svg{width:18px;height:18px;fill:currentColor}
+.secondary-button{display:inline-flex;align-items:center;justify-content:center;padding:14px 18px;border:1px solid #dfe4e9;border-radius:6px;color:#45515d;font-size:13px;font-weight:700}
+.secondary-button:hover{border-color:#b9c1c9;color:var(--red)}
+.trust-strip{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:34px 0 0;padding:20px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.trust-item{display:flex;align-items:center;gap:10px;min-width:0}
+.trust-icon{width:35px;height:35px;flex:0 0 35px;display:grid;place-items:center;background:#fff1f2;color:var(--red);border-radius:8px;font-size:17px;font-weight:800}
+.trust-text strong{display:block;font-size:11px;color:#303a44;margin-bottom:4px}
+.trust-text span{display:block;font-size:10px;color:#89939e;line-height:1.35}
+.section{margin-top:54px}
+.section-heading{display:flex;align-items:center;gap:13px;margin:0 0 21px}
+.section-heading:before{content:"";width:4px;height:25px;background:var(--red);border-radius:2px}
+.section-heading h2{font-size:20px;line-height:1.3;margin:0;color:#252e38}
+.section-kicker{margin-left:auto;color:#a0a8b0;font-size:10px;font-weight:700;letter-spacing:1.2px;text-transform:uppercase}
+.description{background:#f8f9fa;border:1px solid var(--line);border-radius:9px;padding:23px 25px;color:#56616d;font-size:14px;line-height:1.9;white-space:pre-wrap;overflow-wrap:anywhere}
+.data-list{display:flex;flex-wrap:wrap;gap:9px}
+.data-tag{background:#fff;border:1px solid #f0d7d9;color:#a92029;padding:9px 13px;border-radius:5px;font-size:12px;font-weight:700;overflow-wrap:anywhere}
+.spec-wrap{border:1px solid var(--line);border-radius:9px;overflow:hidden}
+.spec-table{width:100%;border-collapse:collapse;font-size:13px}
+.spec-table tr:nth-child(even){background:#fafbfc}
+.spec-table td{padding:14px 16px;border-bottom:1px solid var(--line);line-height:1.5}
+.spec-table tr:last-child td{border-bottom:0}
+.spec-table td:first-child{width:38%;color:#7a8590;font-weight:600;background:rgba(245,247,249,.7)}
+.spec-table td:last-child{color:#303a44;font-weight:600;overflow-wrap:anywhere}
+.contact-band{margin-top:58px;padding:27px 30px;border-radius:11px;background:linear-gradient(105deg,#242c36,#343d48);color:#fff;display:flex;align-items:center;justify-content:space-between;gap:22px}
+.contact-band h2{font-size:20px;margin:0 0 7px}
+.contact-band p{font-size:12px;line-height:1.6;color:#c4cbd2;margin:0}
+.contact-band .quote-button{background:#fff;color:var(--red);box-shadow:none;white-space:nowrap}
+.contact-band .quote-button:hover{background:#fff0f1}
+.empty{padding:70px 20px;text-align:center;color:var(--muted);background:#f8f9fa;border:1px solid var(--line);border-radius:10px}
+footer{padding:30px 18px;text-align:center;background:#f7f8fa;border-top:1px solid var(--line);color:#89939e;font-size:11px;line-height:1.9}
+footer strong{color:#39434e;letter-spacing:1px}
+.mobile-quote{display:none}
+@media(max-width:850px){
+ .header-inner{padding:13px 17px}
+ nav{gap:14px}
+ nav a{font-size:12px}
+ .container{padding:25px 18px 65px}
+ .product-layout{gap:30px}
+ .trust-strip{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:17px}
+}
+@media(max-width:650px){
+ .header-inner{flex-wrap:wrap;gap:12px}
+ .logo{font-size:16px}
+ nav{width:100%;justify-content:space-between;gap:7px}
+ nav a{font-size:10px}
+ nav .contact-link{padding:9px 10px}
+ .breadcrumb{padding:14px 16px;font-size:11px}
+ .container{padding:18px 14px 95px}
+ .product-layout{grid-template-columns:1fr;gap:22px}
+ .main-image{aspect-ratio:1/1}
+ .main-image img{padding:12px}
+ .gallery img{width:66px;height:66px}
+ .product-title{font-size:25px}
+ .product-intro{font-size:13px}
+ .quick-facts{gap:8px}
+ .fact{padding:11px}
+ .fact-value{font-size:13px}
+ .info-label{width:112px;flex-basis:112px}
+ .trust-strip{margin-top:27px;padding:17px 0}
+ .section{margin-top:38px}
+ .section-heading h2{font-size:18px}
+ .section-kicker{display:none}
+ .description{padding:17px;font-size:13px}
+ .spec-table{font-size:12px}
+ .spec-table td{padding:12px 10px}
+ .contact-band{padding:22px 18px;align-items:flex-start;flex-direction:column}
+ .contact-band h2{font-size:18px}
+ .mobile-quote{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:30;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(255,255,255,.97);border-top:1px solid var(--line);box-shadow:0 -5px 20px rgba(20,30,40,.08)}
+ .mobile-quote a{width:100%;text-align:center}
+}
+</style>
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo" href="/">GLOBAL <span>TURBO</span> SUPPLIER</a>
+    <nav>
+      <a href="/index.html">Home</a>
+      <a href="/turbochargers.html">Brands</a>
+      <a href="/all-products.html">All Products</a>
+      <a class="contact-link" href="https://wa.me/8617377554610" target="_blank" rel="noopener">Contact Us</a>
+    </nav>
+  </div>
+</header>
 
-### **这次主要改进**
+<div class="page-top">
+  <div class="breadcrumb">
+    <a href="/index.html">Home</a> &nbsp;/&nbsp;
+    <a href="/all-products.html">All Products</a> &nbsp;/&nbsp;
+    <span id="crumb-name">Product Details</span>
+  </div>
+</div>
 
-[Turbo Oil Lines](https://images.openai.com/static-rsc-4/yTJ7vxJw0SW1lkhxf30vaAS_Dwh4IB3tGgkIH4g_cEB8zClTyMEFtqjIhv-Lwwb_FLY8NTKhvGG0qSDEBi1Ep2t83wnnZz6Dzh4z-beZYzGuAiBngJiCHvxR08WtVQWRPzJSwibX52LbrmrMAsP-lEtE6OznJ8QBLedvK9fXz0Q?purpose=inline)
+<main class="container" id="product-content">
+  <div class="empty">Loading product details...</div>
+</main>
 
-[module.plews-edelmann.com](https://module.plews-edelmann.com/turbo-oil-lines.html?utm_source=chatgpt.com)
+<footer>
+  <strong>GLOBAL TURBO SUPPLIER</strong><br>
+  Turbochargers &amp; Engine Parts | Worldwide Export<br>
+  © Global Turbo Supplier. All Rights Reserved.
+</footer>
 
-- 产品图片改为完整展示，避免裁切。
-- 增加品牌、型号、OEM 编号的重点展示。
-- 增加四项供应商优势展示。
-- 参数表格和产品介绍重新排版。
-- 增加底部询价区域。
-- 手机端增加固定 WhatsApp 询价按钮。
+<script>
+const params = new URLSearchParams(window.location.search);
+const productName = params.get("name") || "";
+const productType = params.get("type") || "turbo";
+const content = document.getElementById("product-content");
 
-### **下一步怎么操作**
+const indexFiles = {
+  turbo: "/products-index.json",
+  cummins: "/cummins-products-index.json",
+  "engine-part": "/engine-parts-index.json",
+  "machinery-part": "/machinery-parts-index.json",
+  "general-product": "/general-products-index.json"
+};
 
-先不要删除原来的 `product-details.html`。
+function normalizeBrand(value) {
+  if (typeof value === "object" && value !== null) {
+    value = value.name || value.value || value.path || "";
+  }
+  return String(value || "").trim().replace(/\\/g, "/").split("/").pop().replace(/\.json$/i, "");
+}
+function formatCategory(value) {
+  const name = normalizeBrand(value);
+  return name ? name.replace(/[-_]/g, " ").replace(/\b\w/g, letter => letter.toUpperCase()) : "";
+}
+function displayValue(value) {
+  if (Array.isArray(value)) return value.join(", ");
+  if (typeof value === "object" && value !== null) return JSON.stringify(value);
+  return String(value);
+}
+function addInfoRow(container, label, value) {
+  if (value === undefined || value === null || value === "" || (Array.isArray(value) && !value.length)) return;
+  const row = document.createElement("div");
+  row.className = "info-row";
+  const left = document.createElement("div");
+  left.className = "info-label";
+  left.textContent = label;
+  const right = document.createElement("div");
+  right.className = "info-value";
+  right.textContent = displayValue(value);
+  row.append(left, right);
+  container.appendChild(row);
+}
+function makeSection(title, kicker) {
+  const section = document.createElement("section");
+  section.className = "section";
+  const headingWrap = document.createElement("div");
+  headingWrap.className = "section-heading";
+  const heading = document.createElement("h2");
+  heading.textContent = title;
+  headingWrap.appendChild(heading);
+  if (kicker) {
+    const note = document.createElement("span");
+    note.className = "section-kicker";
+    note.textContent = kicker;
+    headingWrap.appendChild(note);
+  }
+  section.appendChild(headingWrap);
+  return section;
+}
+function addTagSection(parent, title, values) {
+  if (!Array.isArray(values) || values.length === 0) return;
+  const section = makeSection(title, "REFERENCE DATA");
+  const list = document.createElement("div");
+  list.className = "data-list";
+  values.forEach(value => {
+    if (value === null || value === undefined || value === "") return;
+    const tag = document.createElement("span");
+    tag.className = "data-tag";
+    tag.textContent = displayValue(value);
+    list.appendChild(tag);
+  });
+  if (list.childElementCount) {
+    section.appendChild(list);
+    parent.appendChild(section);
+  }
+}
+function addDescription(parent, description) {
+  if (!description) return;
+  const section = makeSection("Product Overview", "ABOUT THIS PRODUCT");
+  const text = document.createElement("div");
+  text.className = "description";
+  text.textContent = typeof description === "string" ? description : JSON.stringify(description, null, 2);
+  section.appendChild(text);
+  parent.appendChild(section);
+}
+function getProductImages(product) {
+  const extraImages = Array.isArray(product.images) ? product.images :
+    typeof product.images === "string" ? [product.images] : [];
+  return [product.image, ...extraImages]
+    .filter(value => typeof value === "string" && value.trim())
+    .filter((value, index, array) => array.indexOf(value) === index);
+}
+function makeWhatsAppUrl(product) {
+  const number = String(product.whatsapp || "8617377554610").replace(/\D/g, "");
+  const name = product.name || product.model || "this product";
+  return "https://wa.me/" + number + "?text=" + encodeURIComponent("Hello, I am interested in " + name + ". Please send me more details and your best quotation.");
+}
+function addQuoteLink(parent, product, className, label) {
+  const link = document.createElement("a");
+  link.className = className;
+  link.href = makeWhatsAppUrl(product);
+  link.target = "_blank";
+  link.rel = "noopener";
+  link.textContent = label;
+  parent.appendChild(link);
+  return link;
+}
+function renderProduct(product, type) {
+  const name = product.name || product.model || "Product Details";
+  document.title = name + " | Global Turbo Supplier";
+  document.getElementById("crumb-name").textContent = name;
+  content.innerHTML = "";
 
-1. 下载上面的新版文件。
-2. 在电脑上打开，检查代码文件是否完整。
-3. 将文件内容替换到 GitHub 仓库原来的 `product-details.html`。
-4. 等待 Cloudflare Pages 部署完成，再测试产品详情页。
+  const layout = document.createElement("div");
+  layout.className = "product-layout";
 
-**注意：** 这次只替换详情页，不修改产品 JSON、CMS 配置和 GitHub 工作流。原有水印脚本引用也保留了。
+  // Product image gallery
+  const imageColumn = document.createElement("div");
+  imageColumn.className = "gallery-panel";
+  const mainImage = document.createElement("div");
+  mainImage.className = "main-image";
+  const img = document.createElement("img");
+  img.alt = name;
+  img.loading = "eager";
+  img.decoding = "async";
+  const allImages = getProductImages(product);
+  if (allImages.length) {
+    img.src = allImages[0];
+  } else {
+    img.alt = "No product image available";
+  }
+  mainImage.appendChild(img);
+
+  const imageCount = document.createElement("span");
+  imageCount.className = "image-count";
+  imageCount.textContent = allImages.length ? "PRODUCT IMAGE 1 / " + allImages.length : "PRODUCT IMAGE";
+  mainImage.appendChild(imageCount);
+  imageColumn.appendChild(mainImage);
+
+  const gallery = document.createElement("div");
+  gallery.className = "gallery";
+  allImages.forEach((src, index) => {
+    const thumb = document.createElement("img");
+    thumb.src = src;
+    thumb.alt = name + " image " + (index + 1);
+    thumb.loading = "lazy";
+    if (index === 0) thumb.classList.add("active");
+    thumb.addEventListener("click", () => {
+      img.src = src;
+      imageCount.textContent = "PRODUCT IMAGE " + (index + 1) + " / " + allImages.length;
+      gallery.querySelectorAll("img").forEach(item => item.classList.remove("active"));
+      thumb.classList.add("active");
+    });
+    gallery.appendChild(thumb);
+  });
+  if (allImages.length > 1) imageColumn.appendChild(gallery);
+
+  // Product information
+  const infoColumn = document.createElement("div");
+  infoColumn.className = "info-column";
+  const brandName = type === "cummins" ? "Cummins" : normalizeBrand(product.brand);
+  const eyebrow = document.createElement("div");
+  eyebrow.className = "eyebrow";
+  eyebrow.textContent = brandName || "Global Turbo Supplier";
+
+  const title = document.createElement("h1");
+  title.className = "product-title";
+  title.textContent = name;
+
+  const intro = document.createElement("p");
+  intro.className = "product-intro";
+  intro.textContent = "Contact our team for product availability, technical details and an export quotation. Please confirm the model and OEM number before ordering.";
+
+  const facts = document.createElement("div");
+  facts.className = "quick-facts";
+  const factItems = [
+    ["BRAND", brandName],
+    ["MODEL", product.model],
+    ["OEM / PART NO.", product.oem],
+    ["CONDITION", product.condition]
+  ];
+  factItems.forEach(([label, value]) => {
+    if (value === undefined || value === null || value === "") return;
+    const card = document.createElement("div");
+    card.className = "fact";
+    const labelEl = document.createElement("span");
+    labelEl.className = "fact-label";
+    labelEl.textContent = label;
+    const valueEl = document.createElement("span");
+    valueEl.className = "fact-value";
+    valueEl.textContent = displayValue(value);
+    card.append(labelEl, valueEl);
+    facts.appendChild(card);
+  });
+
+  const summary = document.createElement("div");
+  summary.className = "product-summary";
+  addInfoRow(summary, "Brand", brandName);
+  addInfoRow(summary, "Model", product.model);
+  addInfoRow(summary, "Engine Series", product.series);
+  addInfoRow(summary, "Engine Power", product.power);
+  addInfoRow(summary, "Machinery Model", product.machine_model);
+  addInfoRow(summary, "OEM Number", product.oem);
+  addInfoRow(summary, "Origin", product.origin);
+  addInfoRow(summary, "Condition", product.condition);
+  addInfoRow(summary, "Warranty", product.warranty);
+  if (type === "general-product") {
+    addInfoRow(summary, "Main Category", formatCategory(product.main_category));
+    addInfoRow(summary, "Subcategory", formatCategory(product.subcategory));
+  }
+
+  const actions = document.createElement("div");
+  actions.className = "action-row";
+  const quote = addQuoteLink(actions, product, "quote-button", "Request a Quote");
+  quote.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 3.5A11.8 11.8 0 0 0 2 17.7L.5 23.5l6-1.6A11.8 11.8 0 0 0 23.5 11a11.7 11.7 0 0 0-3-7.5ZM12 21a9.8 9.8 0 0 1-5-1.4l-.4-.2-3.5.9.9-3.4-.2-.4A9.8 9.8 0 1 1 12 21Zm5.4-7.3c-.3-.2-1.8-.9-2.1-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7.1a8 8 0 0 1-2.4-1.5 9 9 0 0 1-1.7-2.1c-.2-.3 0-.5.1-.6l.5-.6c.2-.2.2-.4.3-.6s0-.4 0-.6-.7-1.7-1-2.3c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4s-1.2 1.2-1.2 2.8 1.2 3.2 1.4 3.4c.2.2 2.4 3.7 5.8 5.1.8.3 1.4.5 1.9.6.8.2 1.5.2 2 .1.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4s-.3-.2-.6-.4Z"/></svg>WhatsApp Inquiry';
+  const detailsLink = document.createElement("a");
+  detailsLink.className = "secondary-button";
+  detailsLink.href = "#technical-details";
+  detailsLink.textContent = "View Specifications";
+  actions.appendChild(detailsLink);
+
+  infoColumn.append(eyebrow, title, intro);
+  if (facts.childElementCount) infoColumn.appendChild(facts);
+  infoColumn.append(summary, actions);
+  layout.append(imageColumn, infoColumn);
+  content.appendChild(layout);
+
+  // Supplier service highlights
+  const trust = document.createElement("div");
+  trust.className = "trust-strip";
+  const trustItems = [
+    ["✓","OEM & Aftermarket","Parts supply"],
+    ["◆","Factory Direct","Competitive pricing"],
+    ["↗","Global Shipping","Worldwide export"],
+    ["●","Stock Available","Ask for availability"]
+  ];
+  trustItems.forEach(([symbol, heading, sub]) => {
+    const item = document.createElement("div");
+    item.className = "trust-item";
+    const icon = document.createElement("div");
+    icon.className = "trust-icon";
+    icon.textContent = symbol;
+    const textWrap = document.createElement("div");
+    textWrap.className = "trust-text";
+    const strong = document.createElement("strong");
+    strong.textContent = heading;
+    const small = document.createElement("span");
+    small.textContent = sub;
+    textWrap.append(strong, small);
+    item.append(icon, textWrap);
+    trust.appendChild(item);
+  });
+  content.appendChild(trust);
+
+  // Reference numbers and applications
+  addTagSection(content, "OEM Numbers", product.oem_numbers);
+  addTagSection(content, "Reference Numbers", product.reference_numbers);
+  addTagSection(content, "Interchange Numbers", product.interchange_numbers);
+  addTagSection(content, "Engine Models", product.engine_models);
+  addTagSection(content, "Machinery Models", product.machine_models);
+  addTagSection(content, "Applications", product.applications);
+
+  // Technical specifications
+  if (Array.isArray(product.technical_specs) && product.technical_specs.length) {
+    const section = makeSection("Technical Specifications", "PRODUCT DATA");
+    section.id = "technical-details";
+    const wrap = document.createElement("div");
+    wrap.className = "spec-wrap";
+    const table = document.createElement("table");
+    table.className = "spec-table";
+    product.technical_specs.forEach(spec => {
+      const row = document.createElement("tr");
+      const parameter = document.createElement("td");
+      parameter.textContent = spec.parameter || "";
+      const value = document.createElement("td");
+      value.textContent = spec.value || "";
+      row.append(parameter, value);
+      table.appendChild(row);
+    });
+    wrap.appendChild(table);
+    section.appendChild(wrap);
+    content.appendChild(section);
+  } else {
+    const anchor = document.createElement("div");
+    anchor.id = "technical-details";
+    content.appendChild(anchor);
+  }
+
+  addDescription(content, product.description);
+
+  // Final contact banner
+  const contact = document.createElement("section");
+  contact.className = "contact-band";
+  const copy = document.createElement("div");
+  const heading = document.createElement("h2");
+  heading.textContent = "Need this part? Talk to our sales team.";
+  const paragraph = document.createElement("p");
+  paragraph.textContent = "Send us the product name, model or OEM number. We will help you confirm the right part.";
+  copy.append(heading, paragraph);
+  contact.appendChild(copy);
+  addQuoteLink(contact, product, "quote-button", "Get a Quotation");
+  content.appendChild(contact);
+
+  // Mobile fixed quote action
+  const mobileBar = document.createElement("div");
+  mobileBar.className = "mobile-quote";
+  addQuoteLink(mobileBar, product, "quote-button", "WhatsApp Inquiry · Request a Quote");
+  document.body.appendChild(mobileBar);
+}
+
+// Load the selected product from its existing index file.
+async function loadProduct() {
+  if (!indexFiles[productType]) throw new Error("Unknown product type: " + productType);
+  const response = await fetch(indexFiles[productType], {cache:"no-cache"});
+  if (!response.ok) throw new Error("Product index not found: " + indexFiles[productType]);
+  const products = await response.json();
+  if (!Array.isArray(products)) throw new Error("Invalid product index format");
+  const product = products.find(item => String(item.name || "").trim() === productName.trim());
+  if (!product) {
+    content.innerHTML = '<div class="empty">Product not found. Please return to the product list.</div>';
+    return;
+  }
+  renderProduct(product, productType);
+}
+loadProduct().catch(error => {
+  console.error("Product detail error:", error);
+  content.innerHTML = '<div class="empty">Unable to load product details. Please try again later.</div>';
+});
+</script>
+<script src="/watermark.js"></script>
+</body>
+</html>
+你暂时已用完 数据分析。免费试用 Business 获取更多额度，或于 明天 16:31 后 重试。
+
+
+
