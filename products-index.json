@@ -2106,6 +2106,18 @@
     "description": "2352810001-01 \n\nLF483ZLQOO-1118100A\n\nLifan 2.0T \n\nJPQ40Z2801-00-01\n\nLF476ZLQ00-1118100A\n\nLifan 1.4T"
   },
   {
+    "name": "Kangyue Turbocharger K0JP070K142 A70000",
+    "brand": "brands/other-turbocharger-brands.json",
+    "category": "categories/turbocharger.json",
+    "oem": "K0JP070K142",
+    "image": "/media/微信图片_2026-12-12_102824_128.jpg",
+    "images": [
+      "/media/微信图片_2026-12-12_102836_185.jpg",
+      "/media/微信图片_2026-12-12_102840_928.jpg",
+      "/media/微信图片_2026-12-12_102844_849.jpg"
+    ]
+  },
+  {
     "name": "Kangyue Turbocharger K0JP070K338 A8E200-1118100-752",
     "brand": "brands/other-turbocharger-brands.json",
     "category": "categories/turbocharger.json",
