@@ -1,9 +1,15 @@
 {
-  "name": "1118100F1100  101403003350  Chongqing Xiaokang Turbocharger",
+  "name": "28231 03200 Turbocharger 03050 51118-01070 IX35 KIA Ceed 1.4L T-GDi 103KW",
   "brand": "brands/other-turbocharger-brands.json",
   "category": "categories/turbocharger.json",
-  "model": "F11-00",
-  "oem": "1118100F1100 ",
-  "image": "/media/微信图片_2026-12-12_094544_681.jpg",
-  "description": "1118100F1100    \n101403003350"
+  "model": "IX35",
+  "oem": "28231-03200 ",
+  "image": "/media/微信图片_2026-12-12_154200_180.jpg",
+  "images": [
+    "/media/微信图片_2026-12-12_154209_475.jpg",
+    "/media/微信图片_2026-12-12_154215_324.jpg",
+    "/media/微信图片_2026-12-12_154218_507.jpg",
+    "/media/微信图片_2026-12-12_154221_596.jpg"
+  ],
+  "description": "  \nThis turbocharger is compatible with the following vehicle model:\n\nKia Ceed III 1.4 T-GDI, 187 hp (140 kW), 2018 model\n\nTurbocharger part number:28231-03050  \n28231-03200  \n510434372340  \n28231-03200 03050"
 }
