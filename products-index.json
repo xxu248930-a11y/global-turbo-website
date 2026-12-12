@@ -2173,6 +2173,19 @@
     ]
   },
   {
+    "name": "Kangyue Weichai P13 100K064 0183 0241",
+    "brand": "brands/other-turbocharger-brands.json",
+    "category": "categories/turbocharger.json",
+    "image": "/media/微信图片_2026-12-12_105418_545.jpg",
+    "images": [
+      "/media/微信图片_2026-12-12_105433_049.jpg",
+      "/media/微信图片_2026-12-12_105437_017.jpg",
+      "/media/微信图片_2026-12-12_105440_073.jpg",
+      "/media/微信图片_2026-12-12_105442_889.jpg",
+      "/media/微信图片_2026-12-12_105446_233.jpg"
+    ]
+  },
+  {
     "name": "KYJP-035K-328T/1010212269 Kangyue Turbocharger",
     "brand": "brands/other-turbocharger-brands.json",
     "category": "categories/turbocharger.json",
