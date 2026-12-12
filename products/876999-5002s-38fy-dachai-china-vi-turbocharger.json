@@ -1,0 +1,16 @@
+{
+  "name": "876999-5002S 38FY Dachai China VI Turbocharger",
+  "brand": "brands/garrett.json",
+  "category": "categories/turbocharger.json",
+  "model": "GT152Z",
+  "oem": "876999-5002S",
+  "image": "/media/微信图片_2026-12-10_222402_939.jpg",
+  "images": [
+    "/media/微信图片_2026-12-10_222345_498.jpg",
+    "/media/微信图片_2026-12-10_222356_706.jpg",
+    "/media/微信图片_2026-12-10_222359_923.jpg",
+    "/media/微信图片_2026-12-10_222406_403.jpg",
+    "/media/微信图片_2026-12-10_222409_338.jpg"
+  ],
+  "description": "Dachai National VI\n\nCA4DD1-16E51\n\n​876999-5002S\n\n1118010-38FY/D"
+}
