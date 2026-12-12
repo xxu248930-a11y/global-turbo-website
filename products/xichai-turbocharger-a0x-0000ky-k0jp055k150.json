@@ -1,0 +1,14 @@
+{
+  "name": "Xichai Turbocharger A0X-0000KY K0JP055K150",
+  "brand": "brands/other-turbocharger-brands.json",
+  "category": "categories/turbocharger.json",
+  "oem": " K0JP055K150",
+  "image": "/media/微信图片_2026-12-12_105721_442.jpg",
+  "images": [
+    "/media/微信图片_2026-12-12_105731_345.jpg",
+    "/media/微信图片_2026-12-12_105735_561.jpg",
+    "/media/微信图片_2026-12-12_105739_449.jpg",
+    "/media/微信图片_2026-12-12_105743_394.jpg",
+    "/media/微信图片_2026-12-12_105746_801.jpg"
+  ]
+}
