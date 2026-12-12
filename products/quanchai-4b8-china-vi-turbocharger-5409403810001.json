@@ -1,0 +1,16 @@
+{
+  "name": "Quanchai 4B8 China VI Turbocharger 5409403810001",
+  "brand": "brands/other-turbocharger-brands.json",
+  "category": "categories/turbocharger.json",
+  "model": "JP45",
+  "oem": "5409403810001",
+  "image": "/media/微信图片_2026-12-12_095452_977.jpg",
+  "images": [
+    "/media/微信图片_2026-12-12_095504_377.jpg",
+    "/media/微信图片_2026-12-12_095508_177.jpg",
+    "/media/微信图片_2026-12-12_095514_744.jpg",
+    "/media/微信图片_2026-12-12_095518_904.jpg",
+    "/media/微信图片_2026-12-12_095522_544.jpg"
+  ],
+  "description": "5409403810001"
+}
