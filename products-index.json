@@ -1589,6 +1589,20 @@
     "description": "Part Number: 848212-5002SInterchangeable Number: 848212-0002, 848212-5002, 736554-0015,736554-5015,736554-5015S, 759622-0005,759622-5005,759622-5005S,790032-0004,790032-5004,790032-5004S,800799-0002,800799-5002,800799-5002S,800799-0003,800799-5003,800799-\n\n5003S\n\nOEM Number: 12642314, 12642129\n\nTurbo Model: GT3788VA\n\nManufacturer: Garrett\n\nYear: 2011-\n\nEngine: Duramax LMLDisplacement: 6.6LPower: 397 HP\n\nEngine Manufacturer: DMAX\n\nSpeed:3000 RPM\n\nApplication:\n\n2011- GM, Chevrolet with Duramax LML Engine"
   },
   {
+    "name": "Genuine Garrett .94 A/R turbine housing, 895410-5005 / 848239-5004 — Weichai 0348 0581, GTA42",
+    "brand": "brands/garrett.json",
+    "category": "categories/turbocharger.json",
+    "model": "GTA42",
+    "oem": "848239-5004",
+    "image": "/media/微信图片_2026-12-12_101623_097.jpg",
+    "images": [
+      "/media/微信图片_2026-12-12_101633_584.jpg",
+      "/media/微信图片_2026-12-12_101638_144.jpg",
+      "/media/微信图片_2026-12-12_101641_792.jpg"
+    ],
+    "description": "BF0177S  \n895410-5005   \n848239-5004"
+  },
+  {
     "name": "GENUINE HOLSET HE200WG 3776285 5350918 CUMMINS ISF2.8 105KW Turbocharger 4CM",
     "brand": "brands/holset.json",
     "category": "categories/turbocharger.json",
