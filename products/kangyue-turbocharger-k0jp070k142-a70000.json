@@ -1,0 +1,12 @@
+{
+  "name": "Kangyue Turbocharger K0JP070K142 A70000",
+  "brand": "brands/other-turbocharger-brands.json",
+  "category": "categories/turbocharger.json",
+  "oem": "K0JP070K142",
+  "image": "/media/微信图片_2026-12-12_102824_128.jpg",
+  "images": [
+    "/media/微信图片_2026-12-12_102836_185.jpg",
+    "/media/微信图片_2026-12-12_102840_928.jpg",
+    "/media/微信图片_2026-12-12_102844_849.jpg"
+  ]
+}
