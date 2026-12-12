@@ -1,0 +1,14 @@
+{
+  "name": "5502742 5502741 1002319826 Holset Turbocharger",
+  "brand": "brands/holset.json",
+  "category": "categories/turbocharger.json",
+  "model": "HX55",
+  "oem": "5502742",
+  "image": "/media/微信图片_2026-12-12_143937_496.jpg",
+  "images": [
+    "/media/微信图片_2026-12-12_143947_759.jpg",
+    "/media/微信图片_2026-12-12_143952_223.jpg",
+    "/media/微信图片_2026-12-12_143955_591.jpg"
+  ],
+  "description": "5502742 5502741 1002319826"
+}
