@@ -51,6 +51,21 @@
     "model": "F11-00",
     "oem": "1118100F1100 ",
     "image": "/media/微信图片_2026-12-12_094544_681.jpg",
+    "images": [
+      "/media/微信图片_2026-12-12_094555_823.jpg",
+      "/media/微信图片_2026-12-12_094601_536.jpg",
+      "/media/微信图片_2026-12-12_094604_784.jpg",
+      "/media/微信图片_2026-12-12_094608_696.jpg"
+    ],
+    "description": "1118100F1100    \n101403003350"
+  },
+  {
+    "name": "1118100F1100  101403003350  Chongqing Xiaokang Turbocharger",
+    "brand": "brands/other-turbocharger-brands.json",
+    "category": "categories/turbocharger.json",
+    "model": "F11-00",
+    "oem": "1118100F1100 ",
+    "image": "/media/微信图片_2026-12-12_094544_681.jpg",
     "description": "1118100F1100    \n101403003350"
   },
   {
