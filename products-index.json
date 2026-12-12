@@ -2783,6 +2783,20 @@
     "description": "Turbocharger for Xichai China VI Engines\n\nGT35\n\n885108-0010\n\n1118010BL3K-2050SH\n\n885108-0008\n\n1118010BL3H-2020SH"
   },
   {
+    "name": "Turbocharger RE548734 For John Deere 4045 5083E 5085M 5101E 6095B 6230 7130 RE548745 RE548736",
+    "brand": "brands/other-turbocharger-brands.json",
+    "category": "categories/turbocharger.json",
+    "model": "C15",
+    "oem": "RE548745 ",
+    "image": "/media/微信图片_2026-12-12_103539_440.jpg",
+    "images": [
+      "/media/微信图片_2026-12-12_103550_016.jpg",
+      "/media/微信图片_2026-12-12_103552_897.jpg",
+      "/media/微信图片_2026-12-12_103555_961.jpg"
+    ],
+    "description": "RE548734 RE548736 488318  \nRE532282  \n609636986889"
+  },
+  {
     "name": "VG1038110820 Weifu-supplied turbocharger",
     "brand": "brands/other-turbocharger-brands.json",
     "category": "categories/turbocharger.json",
