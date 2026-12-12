@@ -1,0 +1,16 @@
+{
+  "name": "54409880014 TURBOCHARGER BV40 SSANGYONG STAVIC",
+  "brand": "brands/borgwarner.json",
+  "category": "categories/turbocharger.json",
+  "model": "BV40",
+  "oem": "54409880014",
+  "image": "/media/微信图片_2026-12-12_104817_298.jpg",
+  "images": [
+    "/media/微信图片_2026-12-12_104708_065.jpg",
+    "/media/微信图片_2026-12-12_104718_866.jpg",
+    "/media/微信图片_2026-12-12_104722_474.jpg",
+    "/media/微信图片_2026-12-12_104725_713.jpg",
+    "/media/微信图片_2026-12-12_104728_786.jpg"
+  ],
+  "description": "ALTERNATE PART NO :54409700014\n\nSSANGYONG PART NO: 6710900780 /A6710900780  \nNumer:671090078080/A671090078080\n\n54409880014/54409700014/6710900780/A6710900780/  \nKKK -5440988001454409700014\n\nA671090078080\n\nOE -6710900780 A6710900780 671090078080"
+}
