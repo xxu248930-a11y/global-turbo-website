@@ -1,0 +1,15 @@
+{
+  "name": "Holset HX25W TurboKomatsu PC100 PC160PC200 Excavator 4B4039714 4038790",
+  "brand": "brands/other-turbocharger-brands.json",
+  "category": "categories/turbocharger.json",
+  "model": "HX25W",
+  "oem": "4038790",
+  "image": "/media/微信图片_2026-12-12_110206_050.jpg",
+  "images": [
+    "/media/微信图片_2026-12-12_110217_857.jpg",
+    "/media/微信图片_2026-12-12_110221_450.jpg",
+    "/media/微信图片_2026-12-12_110226_985.jpg",
+    "/media/微信图片_2026-12-12_110229_586.jpg"
+  ],
+  "description": "Part Number: 4038790\n\nInterchangeable Number: 3599355, 3599356, 4033351, 4033351H,4038791\n\nOEM Number: 4089714\n\nTurbo Model: HX25W-TD04HL-11T-6, HX25W\n\nManufacturer: Holset\n\nYear: 2004-\n\nEngine:4B\n\nEngine Manufacturer: Cummins\n\nDisplacement: 3.9L, 3900 ccm\n\nFuel:Diesel\n\nAngle a (Compressor Housing): 155/285°\n\nAngle B (Turbine Housing): 10/165°\n\nActuator:4030795/3599951\n\nBack Plate:49135-00044 (1153025300)(S/Back)\n\nBearing Housing: 49189-26400 (1153025450)(Oil Cooled)\n\nCHRA:3539071 (1153025901)\n\nCompressor Wheel: (Ind. 38.76 mm, Exd. 55.88 mm, 6+6 Blades, Super\n\nBack)(1153025400)\n\nGasket (Oil Outlet): 210243 (Gasket paper)\n\nGasket (Turbine Inlet): 210218 (Stainless Steel)\n\nGasket (Turbine Outlet): 210889 (Stainless Steel)\n\nHeat Shield: 49183-19300 (11530253408)\n\nRepair Kit: 1153025751\n\nTurbine Wheel: 49189-30100 (Ind. 51.96 mm, Exd. 45.67 mm, 12 Blades)\n\n(1153025435)\n\nWastegate Settings (Lift Shaft): 1.75 mm\n\nWastegate Settings (Pressure): 0.5-1.04/0.3-1.27 bar\n\nApplication:\n\n2004- Komatsu PC100, PC160, PC200, PC128US Excavator, Various with\n\nCummins 4B Engine"
+}
