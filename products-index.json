@@ -1150,6 +1150,18 @@
     "description": "W2508246941A5  \n6441889 6510612 HE200WG"
   },
   {
+    "name": "Anti-Xuanji 14876",
+    "brand": "brands/other-turbocharger-brands.json",
+    "category": "categories/turbocharger.json",
+    "oem": "14876",
+    "image": "/media/微信图片_2026-12-12_100552_280.jpg",
+    "images": [
+      "/media/微信图片_2026-12-12_100609_536.jpg",
+      "/media/微信图片_2026-12-12_100614_375.jpg",
+      "/media/微信图片_2026-12-12_100617_464.jpg"
+    ]
+  },
+  {
     "name": "B48F-A Turbocharger for Xichai 600hp Gas Engine 939923-5001",
     "brand": "brands/holset.json",
     "category": "categories/turbocharger.json",
