@@ -1,0 +1,14 @@
+{
+  "name": "Genuine Garrett .94 A/R turbine housing, 895410-5005 / 848239-5004 — Weichai 0348 0581, GTA42",
+  "brand": "brands/garrett.json",
+  "category": "categories/turbocharger.json",
+  "model": "GTA42",
+  "oem": "848239-5004",
+  "image": "/media/微信图片_2026-12-12_101623_097.jpg",
+  "images": [
+    "/media/微信图片_2026-12-12_101633_584.jpg",
+    "/media/微信图片_2026-12-12_101638_144.jpg",
+    "/media/微信图片_2026-12-12_101641_792.jpg"
+  ],
+  "description": "BF0177S  \n895410-5005   \n848239-5004"
+}
