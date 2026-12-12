@@ -1,0 +1,15 @@
+{
+  "name": "Turbo GT22 Turbocharger 736210-0006 736210-5006S For ISUZU Jiangling light truck",
+  "brand": "brands/garrett.json",
+  "category": "categories/turbocharger.json",
+  "model": "GT22",
+  "oem": "736210-0006 ",
+  "image": "/media/微信图片_2026-12-12_100122_584.jpg",
+  "images": [
+    "/media/微信图片_2026-12-12_100140_072.jpg",
+    "/media/微信图片_2026-12-12_100145_553.jpg",
+    "/media/微信图片_2026-12-12_100151_481.jpg",
+    "/media/微信图片_2026-12-12_100154_951.jpg"
+  ],
+  "description": "736210-0006 736210-5006S 1118300TAR"
+}
