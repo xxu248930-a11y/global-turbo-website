@@ -1,0 +1,14 @@
+{
+  "name": "JP46 1146900006-1/1118010-1 V1055R-33 Weifu turbocharger (original equipment for Sida engines), interchangeable with RAA models.",
+  "brand": "brands/other-turbocharger-brands.json",
+  "category": "categories/turbocharger.json",
+  "model": "JP46 ",
+  "oem": "1055R-33",
+  "image": "/media/微信图片_2026-12-12_095247_641.jpg",
+  "images": [
+    "/media/微信图片_2026-12-12_095257_095.jpg",
+    "/media/微信图片_2026-12-12_095302_919.jpg",
+    "/media/微信图片_2026-12-12_095305_839.jpg"
+  ],
+  "description": "ZTE Weihu, Sida National V,\n\n1118010-1-V1055R-33\n\n​Matching engine:SD4V25R-100\n\n101401032750\n\n1146900006-1-LS"
+}
