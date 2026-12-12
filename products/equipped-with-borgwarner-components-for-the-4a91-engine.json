@@ -1,0 +1,12 @@
+{
+  "name": "Equipped with BorgWarner components (for the 4A91 engine)",
+  "brand": "brands/borgwarner.json",
+  "category": "categories/turbocharger.json",
+  "image": "/media/微信图片_2026-12-12_104330_777.jpg",
+  "images": [
+    "/media/微信图片_2026-12-12_104341_272.jpg",
+    "/media/微信图片_2026-12-12_104346_712.jpg",
+    "/media/微信图片_2026-12-12_104349_992.jpg",
+    "/media/微信图片_2026-12-12_104353_401.jpg"
+  ]
+}
