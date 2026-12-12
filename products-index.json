@@ -1482,6 +1482,18 @@
     "description": "Brand new BV63 turbocharger (12639700163 / 1118010-E4600) for Cummins 600P engines  \nModel: BV63  \nPart Numbers: 12639700163, 12639880163, 12639900163, 1118010-E4600, 1118010E4600  \nEngine: Dongfeng Cummins engine  \nElectronic Actuator: 59001107728  \nApplications: Dongfeng 600P engine, Dongfeng Cummins engine, Dongfeng Longqing DDi75 engine, Dongfeng Longqing Cummins engine"
   },
   {
+    "name": "Equipped with BorgWarner components (for the 4A91 engine)",
+    "brand": "brands/borgwarner.json",
+    "category": "categories/turbocharger.json",
+    "image": "/media/微信图片_2026-12-12_104330_777.jpg",
+    "images": [
+      "/media/微信图片_2026-12-12_104341_272.jpg",
+      "/media/微信图片_2026-12-12_104346_712.jpg",
+      "/media/微信图片_2026-12-12_104349_992.jpg",
+      "/media/微信图片_2026-12-12_104353_401.jpg"
+    ]
+  },
+  {
     "name": "FAW DEUTZ (China VI) 5604000/5603999 1118010A36FY/A Genuine Holset Turbocharger",
     "brand": "brands/holset.json",
     "category": "categories/turbocharger.json",
