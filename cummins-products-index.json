@@ -1,15 +1,19 @@
 [
   {
-    "name": "350",
+    "name": "QSB5.9-G2 G-Drive Engine",
     "series": "QSB",
-    "model": "HHSS",
+    "model": "QSB5.9-G2",
     "oem": "2835039",
     "power": "HHSS",
-    "image": "/media/3-2.jpg",
+    "engine_type": "6 Cylinders",
+    "displacement": "5.9 L",
+    "rated_speed": "1500 RPM",
+    "rated_power_speed": "96 kW @ 1500 RPM",
+    "fuel_system": "High Pressure Common Rail System",
+    "image": "/media/1-9.png",
     "images": [
-      "/media/2-1.jpg"
-    ],
-    "whatsapp": "8617377554610"
+      "/media/1-10.png"
+    ]
   },
   {
     "name": "4B3.9-G1 G-Drive Engine",
