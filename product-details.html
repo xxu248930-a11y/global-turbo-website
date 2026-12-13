@@ -920,6 +920,21 @@ function renderProduct(product, type, turboProducts) {
   summary.className = "product-summary";
 
   addInfoRow(summary, "Brand", brandName);
+
+if (type === "cummins") {
+  addInfoRow(summary, "Engine Model", product.model);
+  addInfoRow(summary, "Engine Series", product.series);
+  addInfoRow(summary, "Engine Type", product.engine_type);
+  addInfoRow(summary, "Displacement", product.displacement);
+  addInfoRow(summary, "Rated Speed", product.rated_speed);
+  addInfoRow(summary, "Rated Power / Speed", product.rated_power_speed);
+  addInfoRow(summary, "Fuel System", product.fuel_system);
+  addInfoRow(summary, "Cooling System", product.cooling_system);
+  addInfoRow(summary, "Aspiration Method", product.aspiration_method);
+  addInfoRow(summary, "Bore × Stroke", product.bore_stroke);
+  addInfoRow(summary, "Package Dimensions (L × W × H)", product.package_dimensions);
+  addInfoRow(summary, "Wet Weight", product.wet_weight);
+} else {
   addInfoRow(summary, "Model", product.model);
   addInfoRow(summary, "Engine Series", product.series);
   addInfoRow(summary, "Engine Power", product.power);
@@ -928,6 +943,7 @@ function renderProduct(product, type, turboProducts) {
   addInfoRow(summary, "Origin", product.origin);
   addInfoRow(summary, "Condition", product.condition);
   addInfoRow(summary, "Warranty", product.warranty);
+}
 
   /* GENERAL PRODUCT CATEGORY INFORMATION */
 
