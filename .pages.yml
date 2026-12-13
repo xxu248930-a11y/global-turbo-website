@@ -128,10 +128,6 @@ content:
         type: string
         required: true
 
-      - name: power
-        label: Engine Power（发动机功率）
-        type: string
-
       - name: engine_type
         label: Engine Type（发动机类型）
         type: string
