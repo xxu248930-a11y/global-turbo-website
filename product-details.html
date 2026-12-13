@@ -7,507 +7,313 @@
 <title>Product Details | Global Turbo Supplier</title>
 
 <style>
-* {
-  box-sizing: border-box;
+*{box-sizing:border-box}
+:root{
+  --red:#ed1c24;
+  --dark:#292d33;
+  --muted:#858d98;
+  --border:#e8e9ec;
+  --light:#f7f8fa;
 }
-
-:root {
-  --red: #ed1c24;
-  --dark: #292d33;
-  --muted: #858d98;
-  --border: #e8e9ec;
-  --light: #f7f8fa;
+body{
+  margin:0;
+  font-family:Arial,Helvetica,sans-serif;
+  color:var(--dark);
+  background:#fff;
 }
-
-body {
-  margin: 0;
-  font-family: Arial, Helvetica, sans-serif;
-  color: var(--dark);
-  background: #fff;
+a{text-decoration:none}
+.site-header{
+  padding:15px 5%;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  flex-wrap:wrap;
+  gap:15px;
+  background:#fff;
+  border-bottom:1px solid var(--border);
+  box-shadow:0 2px 12px rgba(0,0,0,.04);
 }
-
-a {
-  text-decoration: none;
+.logo{color:#222;font-size:19px;font-weight:800}
+.logo span{color:var(--red)}
+nav{display:flex;align-items:center;gap:22px}
+nav a{color:#444;font-size:14px;font-weight:600}
+nav a:hover{color:var(--red)}
+.contact-link{
+  background:var(--red);
+  color:white;
+  padding:11px 17px;
+  border-radius:5px;
 }
-
-.site-header {
-  padding: 15px 5%;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: 15px;
-  background: #fff;
-  border-bottom: 1px solid var(--border);
-  box-shadow: 0 2px 12px rgba(0,0,0,.04);
+.breadcrumb{
+  max-width:1250px;
+  margin:25px auto;
+  padding:0 20px;
+  color:var(--muted);
+  font-size:13px;
 }
-
-.logo {
-  color: #222;
-  font-size: 19px;
-  font-weight: 800;
+.breadcrumb a{color:#666}
+.container{
+  max-width:1250px;
+  margin:auto;
+  padding:10px 20px 60px;
 }
-
-.logo span {
-  color: var(--red);
+.product-layout{
+  display:grid;
+  grid-template-columns:minmax(0,1fr) minmax(0,1fr);
+  gap:45px;
+  align-items:start;
 }
-
-nav {
-  display: flex;
-  align-items: center;
-  gap: 22px;
+.main-image{
+  position:relative;
+  width:100%;
+  aspect-ratio:auto;
+  height:auto;
+  display:block;
+  overflow:visible;
+  background:transparent;
+  border:0;
+  border-radius:0;
+  padding:0;
 }
-
-nav a {
-  color: #444;
-  font-size: 14px;
-  font-weight: 600;
+.main-image::after{display:none}
+.main-image img{
+  display:block;
+  width:100%;
+  height:auto;
+  max-height:none;
+  object-fit:contain;
+  object-position:center;
+  padding:0;
+  margin:0;
+  border:0;
+  border-radius:0;
+  background:transparent;
 }
-
-nav a:hover {
-  color: var(--red);
+.gallery{
+  display:flex;
+  gap:10px;
+  margin-top:12px;
+  overflow-x:auto;
+  padding-bottom:5px;
 }
-
-.contact-link {
-  background: var(--red);
-  color: white;
-  padding: 11px 17px;
-  border-radius: 5px;
+.gallery img{
+  width:70px;
+  height:70px;
+  object-fit:contain;
+  background:#fff;
+  border:1px solid var(--border);
+  border-radius:5px;
+  cursor:pointer;
+  flex-shrink:0;
 }
-
-.breadcrumb {
-  max-width: 1250px;
-  margin: 25px auto;
-  padding: 0 20px;
-  color: var(--muted);
-  font-size: 13px;
+.gallery img.active{border:2px solid var(--red)}
+.product-brand{
+  color:var(--red);
+  font-size:13px;
+  font-weight:bold;
+  letter-spacing:2px;
+  margin-bottom:12px;
+  text-transform:uppercase;
 }
-
-.breadcrumb a {
-  color: #666;
+.product-title{
+  font-size:30px;
+  line-height:1.35;
+  margin:0 0 22px;
+  overflow-wrap:anywhere;
 }
-
-.container {
-  max-width: 1250px;
-  margin: auto;
-  padding: 10px 20px 60px;
+.product-summary{
+  border-top:1px solid var(--border);
+  border-bottom:1px solid var(--border);
+  padding:16px 0;
+  margin-bottom:18px;
 }
-
-/* PRODUCT LAYOUT */
-
-.product-layout {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-  gap: 45px;
-  align-items: start;
+.info-row{
+  display:flex;
+  gap:12px;
+  padding:8px 0;
+  font-size:14px;
+  line-height:1.5;
 }
-
-/* MAIN IMAGE: NATURAL IMAGE RATIO */
-
-.main-image {
-  position: relative;
-  width: 100%;
-  aspect-ratio: auto;
-  height: auto;
-  display: block;
-  overflow: visible;
-  background: transparent;
-  border: 0;
-  border-radius: 0;
-  padding: 0;
+.info-label{
+  width:125px;
+  flex-shrink:0;
+  color:var(--muted);
 }
-
-.main-image::after {
-  display: none;
+.info-value{color:#333;overflow-wrap:anywhere}
+.quote-button{
+  display:inline-block;
+  background:var(--red);
+  color:white;
+  padding:14px 25px;
+  border-radius:5px;
+  font-weight:bold;
+  margin-top:8px;
 }
-
-.main-image img {
-  display: block;
-  width: 100%;
-  height: auto;
-  max-height: none;
-  object-fit: contain;
-  object-position: center;
-  padding: 0;
-  margin: 0;
-  border: 0;
-  border-radius: 0;
-  background: transparent;
+.quote-button:hover{background:#c91620}
+.overview{
+  margin-top:24px;
+  padding-top:18px;
+  border-top:1px solid var(--border);
 }
-
-/* IMAGE GALLERY */
-
-.gallery {
-  display: flex;
-  gap: 10px;
-  margin-top: 12px;
-  overflow-x: auto;
-  padding-bottom: 5px;
+.overview h2{
+  font-size:19px;
+  margin:0 0 12px;
+  padding-left:11px;
+  border-left:4px solid var(--red);
 }
-
-.gallery img {
-  width: 70px;
-  height: 70px;
-  object-fit: contain;
-  background: #fff;
-  border: 1px solid var(--border);
-  border-radius: 5px;
-  cursor: pointer;
-  flex-shrink: 0;
+.overview-text{
+  font-size:14px;
+  line-height:1.75;
+  color:#555;
+  white-space:pre-wrap;
+  overflow-wrap:anywhere;
 }
-
-.gallery img.active {
-  border: 2px solid var(--red);
+.section{margin-top:45px}
+.section h2{
+  font-size:21px;
+  border-left:5px solid var(--red);
+  padding-left:12px;
+  margin-bottom:18px;
 }
-
-/* PRODUCT INFORMATION */
-
-.product-brand {
-  color: var(--red);
-  font-size: 13px;
-  font-weight: bold;
-  letter-spacing: 2px;
-  margin-bottom: 12px;
-  text-transform: uppercase;
+.data-list{display:flex;flex-wrap:wrap;gap:9px}
+.data-tag{
+  background:#fff3f3;
+  border:1px solid #f5dada;
+  color:#a91c23;
+  padding:8px 12px;
+  border-radius:4px;
+  font-size:13px;
+  overflow-wrap:anywhere;
 }
-
-.product-title {
-  font-size: 30px;
-  line-height: 1.35;
-  margin: 0 0 22px;
-  overflow-wrap: anywhere;
+.spec-table{
+  width:100%;
+  border-collapse:collapse;
+  font-size:14px;
 }
-
-.product-summary {
-  border-top: 1px solid var(--border);
-  border-bottom: 1px solid var(--border);
-  padding: 16px 0;
-  margin-bottom: 18px;
+.spec-table td{padding:13px;border:1px solid var(--border)}
+.spec-table td:first-child{
+  width:35%;
+  background:var(--light);
+  color:#666;
 }
-
-.info-row {
-  display: flex;
-  gap: 12px;
-  padding: 8px 0;
-  font-size: 14px;
-  line-height: 1.5;
+.related-section{
+  margin-top:48px;
+  padding-top:28px;
+  border-top:1px solid var(--border);
 }
-
-.info-label {
-  width: 125px;
-  flex-shrink: 0;
-  color: var(--muted);
+.related-heading{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:15px;
+  margin-bottom:20px;
 }
-
-.info-value {
-  color: #333;
-  overflow-wrap: anywhere;
+.related-heading h2{
+  font-size:21px;
+  margin:0;
+  padding-left:12px;
+  border-left:5px solid var(--red);
 }
-
-.quote-button {
-  display: inline-block;
-  background: var(--red);
-  color: white;
-  padding: 14px 25px;
-  border-radius: 5px;
-  font-weight: bold;
-  margin-top: 8px;
+.related-grid{
+  display:grid;
+  grid-template-columns:repeat(6,minmax(0,1fr));
+  gap:15px;
 }
-
-.quote-button:hover {
-  background: #c91620;
+.related-card{
+  min-width:0;
+  display:block;
+  color:var(--dark);
+  border:1px solid var(--border);
+  border-radius:6px;
+  overflow:hidden;
+  background:#fff;
+  transition:transform .2s ease,box-shadow .2s ease;
 }
-
-/* PRODUCT OVERVIEW ON THE RIGHT */
-
-.overview {
-  margin-top: 24px;
-  padding-top: 18px;
-  border-top: 1px solid var(--border);
+.related-card:hover{
+  transform:translateY(-3px);
+  box-shadow:0 5px 18px rgba(0,0,0,.09);
 }
-
-.overview h2 {
-  font-size: 19px;
-  margin: 0 0 12px;
-  padding-left: 11px;
-  border-left: 4px solid var(--red);
+.related-image{
+  width:100%;
+  aspect-ratio:1/1;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  overflow:hidden;
+  background:#fff;
 }
-
-.overview-text {
-  font-size: 14px;
-  line-height: 1.75;
-  color: #555;
-  white-space: pre-wrap;
-  overflow-wrap: anywhere;
+.related-image img{
+  display:block;
+  width:100%;
+  height:100%;
+  object-fit:contain;
 }
-
-/* OTHER DETAIL SECTIONS */
-
-.section {
-  margin-top: 45px;
+.related-card-info{padding:10px}
+.related-card-title{
+  font-size:13px;
+  line-height:1.45;
+  font-weight:600;
+  overflow-wrap:anywhere;
+  display:-webkit-box;
+  -webkit-line-clamp:2;
+  -webkit-box-orient:vertical;
+  overflow:hidden;
+  min-height:38px;
 }
-
-.section h2 {
-  font-size: 21px;
-  border-left: 5px solid var(--red);
-  padding-left: 12px;
-  margin-bottom: 18px;
+.related-card-model{
+  margin-top:6px;
+  font-size:11px;
+  color:var(--muted);
+  overflow-wrap:anywhere;
 }
-
-.data-list {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 9px;
+.empty{
+  padding:60px 20px;
+  text-align:center;
+  color:var(--muted);
 }
-
-.data-tag {
-  background: #fff3f3;
-  border: 1px solid #f5dada;
-  color: #a91c23;
-  padding: 8px 12px;
-  border-radius: 4px;
-  font-size: 13px;
-  overflow-wrap: anywhere;
+footer{
+  padding:28px 15px;
+  text-align:center;
+  background:#f7f7f7;
+  border-top:1px solid var(--border);
+  color:var(--muted);
+  font-size:12px;
+  line-height:1.9;
 }
-
-.spec-table {
-  width: 100%;
-  border-collapse: collapse;
-  font-size: 14px;
+@media(max-width:1000px){
+  .product-layout{gap:25px}
+  .product-title{font-size:26px}
+  .related-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
 }
-
-.spec-table td {
-  padding: 13px;
-  border: 1px solid var(--border);
-}
-
-.spec-table td:first-child {
-  width: 35%;
-  background: var(--light);
-  color: #666;
-}
-
-/* SAME-BRAND TURBOCHARGER RECOMMENDATIONS */
-
-.related-section {
-  margin-top: 48px;
-  padding-top: 28px;
-  border-top: 1px solid var(--border);
-}
-
-.related-heading {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 15px;
-  margin-bottom: 20px;
-}
-
-.related-heading h2 {
-  font-size: 21px;
-  margin: 0;
-  padding-left: 12px;
-  border-left: 5px solid var(--red);
-}
-
-.related-grid {
-  display: grid;
-  grid-template-columns: repeat(6, minmax(0, 1fr));
-  gap: 15px;
-}
-
-.related-card {
-  min-width: 0;
-  display: block;
-  color: var(--dark);
-  border: 1px solid var(--border);
-  border-radius: 6px;
-  overflow: hidden;
-  background: #fff;
-  transition: transform .2s ease, box-shadow .2s ease;
-}
-
-.related-card:hover {
-  transform: translateY(-3px);
-  box-shadow: 0 5px 18px rgba(0,0,0,.09);
-}
-
-.related-image {
-  width: 100%;
-  aspect-ratio: 1 / 1;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  overflow: hidden;
-  background: #fff;
-}
-
-.related-image img {
-  display: block;
-  width: 100%;
-  height: 100%;
-  object-fit: contain;
-}
-
-.related-card-info {
-  padding: 10px;
-}
-
-.related-card-title {
-  font-size: 13px;
-  line-height: 1.45;
-  font-weight: 600;
-  overflow-wrap: anywhere;
-  display: -webkit-box;
-  -webkit-line-clamp: 2;
-  -webkit-box-orient: vertical;
-  overflow: hidden;
-  min-height: 38px;
-}
-
-.related-card-model {
-  margin-top: 6px;
-  font-size: 11px;
-  color: var(--muted);
-  overflow-wrap: anywhere;
-}
-
-.empty {
-  padding: 60px 20px;
-  text-align: center;
-  color: var(--muted);
-}
-
-footer {
-  padding: 28px 15px;
-  text-align: center;
-  background: #f7f7f7;
-  border-top: 1px solid var(--border);
-  color: var(--muted);
-  font-size: 12px;
-  line-height: 1.9;
-}
-
-/* TABLET */
-
-@media (max-width: 1000px) {
-  .product-layout {
-    gap: 25px;
+@media(max-width:750px){
+  .site-header{padding:14px}
+  .logo{font-size:16px}
+  nav{width:100%;justify-content:space-between;gap:7px}
+  nav a{font-size:11px}
+  .contact-link{padding:9px 10px}
+  .container{padding:5px 13px 40px}
+  .product-layout{grid-template-columns:1fr;gap:22px}
+  .product-title{font-size:24px}
+  .info-label{width:105px}
+  .overview{margin-top:20px}
+  .overview h2{font-size:18px}
+  .section{margin-top:32px}
+  .related-section{margin-top:35px;padding-top:22px}
+  .related-heading h2{font-size:18px}
+  .related-grid{
+    grid-template-columns:repeat(4,minmax(0,1fr));
+    gap:8px;
   }
-
-  .product-title {
-    font-size: 26px;
-  }
-
-  .related-grid {
-    grid-template-columns: repeat(4, minmax(0, 1fr));
-  }
+  .related-card-info{padding:7px}
+  .related-card-title{font-size:11px;min-height:32px}
+  .related-card-model{font-size:10px}
+  .spec-table{font-size:12px}
+  .spec-table td{padding:9px}
 }
-
-/* MOBILE */
-
-@media (max-width: 750px) {
-  .site-header {
-    padding: 14px;
-  }
-
-  .logo {
-    font-size: 16px;
-  }
-
-  nav {
-    width: 100%;
-    justify-content: space-between;
-    gap: 7px;
-  }
-
-  nav a {
-    font-size: 11px;
-  }
-
-  .contact-link {
-    padding: 9px 10px;
-  }
-
-  .container {
-    padding: 5px 13px 40px;
-  }
-
-  .product-layout {
-    grid-template-columns: 1fr;
-    gap: 22px;
-  }
-
-  .product-title {
-    font-size: 24px;
-  }
-
-  .info-label {
-    width: 105px;
-  }
-
-  .overview {
-    margin-top: 20px;
-  }
-
-  .overview h2 {
-    font-size: 18px;
-  }
-
-  .section {
-    margin-top: 32px;
-  }
-
-  .related-section {
-    margin-top: 35px;
-    padding-top: 22px;
-  }
-
-  .related-heading h2 {
-    font-size: 18px;
-  }
-
-  .related-grid {
-    grid-template-columns: repeat(4, minmax(0, 1fr));
-    gap: 8px;
-  }
-
-  .related-card-info {
-    padding: 7px;
-  }
-
-  .related-card-title {
-    font-size: 11px;
-    min-height: 32px;
-  }
-
-  .related-card-model {
-    font-size: 10px;
-  }
-
-  .spec-table {
-    font-size: 12px;
-  }
-
-  .spec-table td {
-    padding: 9px;
-  }
-}
-
-/* SMALL MOBILE */
-
-@media (max-width: 380px) {
-  .related-grid {
-    gap: 6px;
-  }
-
-  .related-card-info {
-    padding: 5px;
-  }
-
-  .related-card-title {
-    font-size: 10px;
-  }
+@media(max-width:380px){
+  .related-grid{gap:6px}
+  .related-card-info{padding:5px}
+  .related-card-title{font-size:10px}
 }
 </style>
 </head>
@@ -515,18 +321,12 @@ footer {
 <body>
 
 <header class="site-header">
-  <a class="logo" href="index.html">
-    GLOBAL <span>TURBO</span> SUPPLIER
-  </a>
-
+  <a class="logo" href="index.html">GLOBAL <span>TURBO</span> SUPPLIER</a>
   <nav>
     <a href="index.html">Home</a>
     <a href="turbochargers.html">Brands</a>
     <a href="all-products.html">All Products</a>
-    <a class="contact-link"
-       href="https://wa.me/8617377554610"
-       target="_blank"
-       rel="noopener">Contact Us</a>
+    <a class="contact-link" href="https://wa.me/8617377554610" target="_blank" rel="noopener">Contact Us</a>
   </nav>
 </header>
 
@@ -542,15 +342,16 @@ footer {
 
 <footer>
   <strong>GLOBAL TURBO SUPPLIER</strong><br>
-  Turbochargers & Engine Parts | Worldwide Export<br>
+  Turbochargers &amp; Engine Parts | Worldwide Export<br>
   © Global Turbo Supplier. All Rights Reserved.
 </footer>
 
 <script>
+"use strict";
+
 const params = new URLSearchParams(window.location.search);
 const productName = params.get("name") || "";
 const productType = params.get("type") || "turbo";
-
 const content = document.getElementById("product-content");
 
 const indexFiles = {
@@ -560,8 +361,6 @@ const indexFiles = {
   "machinery-part": "/machinery-parts-index.json",
   "general-product": "/general-products-index.json"
 };
-
-/* BRAND NORMALIZATION */
 
 function normalizeBrand(value) {
   if (typeof value === "object" && value !== null) {
@@ -579,7 +378,6 @@ function normalizeBrand(value) {
 
 function formatCategory(value) {
   const name = normalizeBrand(value);
-
   if (!name) return "";
 
   return name
@@ -587,16 +385,8 @@ function formatCategory(value) {
     .replace(/\b\w/g, letter => letter.toUpperCase());
 }
 
-/* INFORMATION ROW */
-
 function addInfoRow(container, label, value) {
-  if (
-    value === undefined ||
-    value === null ||
-    value === ""
-  ) {
-    return;
-  }
+  if (value === undefined || value === null || value === "") return;
 
   const row = document.createElement("div");
   row.className = "info-row";
@@ -618,12 +408,8 @@ function addInfoRow(container, label, value) {
   container.appendChild(row);
 }
 
-/* TAG SECTIONS */
-
 function addTagSection(parent, title, values) {
-  if (!Array.isArray(values) || values.length === 0) {
-    return;
-  }
+  if (!Array.isArray(values) || values.length === 0) return;
 
   const section = document.createElement("section");
   section.className = "section";
@@ -645,29 +431,17 @@ function addTagSection(parent, title, values) {
   parent.appendChild(section);
 }
 
-/* DESCRIPTION FONT AUTO ADJUSTMENT */
-
 function getDescriptionFontSize(text) {
   const length = text.length;
-
   if (length > 2500) return "12px";
   if (length > 1500) return "12.5px";
   if (length > 900) return "13px";
   if (length > 450) return "13.5px";
-
   return "14px";
 }
 
-/* PRODUCT OVERVIEW: DISPLAY ON RIGHT SIDE */
-
 function addOverview(parent, description) {
-  if (
-    description === undefined ||
-    description === null ||
-    description === ""
-  ) {
-    return;
-  }
+  if (description === undefined || description === null || description === "") return;
 
   const section = document.createElement("section");
   section.className = "overview";
@@ -678,13 +452,9 @@ function addOverview(parent, description) {
   const text = document.createElement("div");
   text.className = "overview-text";
 
-  let descriptionText;
-
-  if (typeof description === "string") {
-    descriptionText = description;
-  } else {
-    descriptionText = JSON.stringify(description, null, 2);
-  }
+  const descriptionText = typeof description === "string"
+    ? description
+    : JSON.stringify(description, null, 2);
 
   text.textContent = descriptionText;
   text.style.fontSize = getDescriptionFontSize(descriptionText);
@@ -693,18 +463,12 @@ function addOverview(parent, description) {
   parent.appendChild(section);
 }
 
-/* PRODUCT IMAGES */
+/* PRODUCT IMAGES: MAIN IMAGE + EXTRA IMAGES */
 
 function getProductImages(product) {
   if (!product) return [];
 
-  // 读取主图
-  const mainImage =
-    product.image ||
-    product.main_image ||
-    "";
-
-  // 读取附图：兼容英文 images 和旧中文 图片
+  const mainImage = product.image || product.main_image || "";
   let extraImages = [];
 
   if (Array.isArray(product.images)) {
@@ -714,25 +478,26 @@ function getProductImages(product) {
   }
 
   if (Array.isArray(product["图片"])) {
-    extraImages = [...extraImages, ...product["图片"]];
+    extraImages = extraImages.concat(product["图片"]);
   } else if (typeof product["图片"] === "string") {
     extraImages.push(product["图片"]);
   }
 
-  // 合并主图和附图，清理空值并去重
-  return [
-    mainImage,
-    ...extraImages
-  ]
-    .filter(value =>
-      typeof value === "string" && value.trim() !== ""
-    )
+  return [mainImage, ...extraImages]
+    .filter(value => typeof value === "string" && value.trim() !== "")
     .map(value => value.trim())
-    .filter((value, index, array) =>
-      array.indexOf(value) === index
-    );
+    .filter((value, index, array) => array.indexOf(value) === index);
 }
 
+/* RANDOM SHUFFLE */
+
+function shuffleArray(array) {
+  const result = [...array];
+
+  for (let i = result.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [result[i], result[j]] = [result[j], result[i]];
+  }
 
   return result;
 }
@@ -740,40 +505,24 @@ function getProductImages(product) {
 /* SAME-BRAND TURBOCHARGER RECOMMENDATIONS */
 
 function addRelatedTurboProducts(parent, currentProduct, turboProducts) {
-  if (productType !== "turbo") {
-    return;
-  }
+  if (productType !== "turbo") return;
 
-  const currentBrand = normalizeBrand(currentProduct.brand)
-    .toLowerCase();
+  const currentBrand = normalizeBrand(currentProduct.brand).toLowerCase();
+  if (!currentBrand) return;
 
-  if (!currentBrand) {
-    return;
-  }
-
-  const currentName = String(currentProduct.name || "")
-    .trim()
-    .toLowerCase();
+  const currentName = String(currentProduct.name || "").trim().toLowerCase();
 
   const sameBrandProducts = turboProducts.filter(item => {
-    if (!item || !item.name) {
-      return false;
-    }
+    if (!item || !item.name) return false;
 
     const itemBrand = normalizeBrand(item.brand).toLowerCase();
     const itemName = String(item.name || "").trim().toLowerCase();
 
-    return (
-      itemBrand === currentBrand &&
-      itemName !== currentName
-    );
+    return itemBrand === currentBrand && itemName !== currentName;
   });
 
-  if (sameBrandProducts.length === 0) {
-    return;
-  }
+  if (sameBrandProducts.length === 0) return;
 
-  /* Random products on every page load */
   const selectedProducts = shuffleArray(sameBrandProducts).slice(0, 6);
 
   const section = document.createElement("section");
@@ -783,9 +532,7 @@ function addRelatedTurboProducts(parent, currentProduct, turboProducts) {
   headingRow.className = "related-heading";
 
   const heading = document.createElement("h2");
-  heading.textContent =
-    "More " + normalizeBrand(currentProduct.brand) + " Turbochargers";
-
+  heading.textContent = "More " + normalizeBrand(currentProduct.brand) + " Turbochargers";
   headingRow.appendChild(heading);
 
   const grid = document.createElement("div");
@@ -794,10 +541,7 @@ function addRelatedTurboProducts(parent, currentProduct, turboProducts) {
   selectedProducts.forEach(item => {
     const card = document.createElement("a");
     card.className = "related-card";
-
-    card.href =
-      "/product-details.html?type=turbo&name=" +
-      encodeURIComponent(item.name);
+    card.href = "/product-details.html?type=turbo&name=" + encodeURIComponent(item.name);
 
     const imageBox = document.createElement("div");
     imageBox.className = "related-image";
@@ -816,7 +560,6 @@ function addRelatedTurboProducts(parent, currentProduct, turboProducts) {
     const title = document.createElement("div");
     title.className = "related-card-title";
     title.textContent = item.name || item.model || "Turbocharger";
-
     info.appendChild(title);
 
     if (item.model || item.oem) {
@@ -845,8 +588,7 @@ function addRelatedTurboProducts(parent, currentProduct, turboProducts) {
 /* RENDER PRODUCT */
 
 function renderProduct(product, type, turboProducts) {
-  document.title =
-    (product.name || "Product") + " | Global Turbo Supplier";
+  document.title = (product.name || "Product") + " | Global Turbo Supplier";
 
   document.getElementById("crumb-name").textContent =
     product.name || "Product Details";
@@ -856,10 +598,7 @@ function renderProduct(product, type, turboProducts) {
   const layout = document.createElement("div");
   layout.className = "product-layout";
 
-  /* PRODUCT IMAGES: LEFT SIDE */
-
   const imageColumn = document.createElement("div");
-
   const mainImage = document.createElement("div");
   mainImage.className = "main-image";
 
@@ -882,14 +621,11 @@ function renderProduct(product, type, turboProducts) {
 
   allImages.forEach((src, index) => {
     const thumb = document.createElement("img");
-
     thumb.src = src;
     thumb.alt = product.name || "Product";
     thumb.loading = "lazy";
 
-    if (index === 0) {
-      thumb.classList.add("active");
-    }
+    if (index === 0) thumb.classList.add("active");
 
     thumb.addEventListener("click", () => {
       img.src = src;
@@ -908,8 +644,6 @@ function renderProduct(product, type, turboProducts) {
     imageColumn.appendChild(gallery);
   }
 
-  /* PRODUCT INFORMATION: RIGHT SIDE */
-
   const infoColumn = document.createElement("div");
 
   const brandName = type === "cummins"
@@ -922,68 +656,52 @@ function renderProduct(product, type, turboProducts) {
 
   const title = document.createElement("h1");
   title.className = "product-title";
-  title.textContent =
-    product.name || product.model || "Product Details";
+  title.textContent = product.name || product.model || "Product Details";
 
   const summary = document.createElement("div");
   summary.className = "product-summary";
 
   addInfoRow(summary, "Brand", brandName);
 
-if (type === "cummins") {
-  addInfoRow(summary, "Engine Model", product.model);
-  addInfoRow(summary, "Engine Series", product.series);
-  addInfoRow(summary, "Engine Type", product.engine_type);
-  addInfoRow(summary, "Displacement", product.displacement);
-  addInfoRow(summary, "Rated Speed", product.rated_speed);
-  addInfoRow(summary, "Rated Power / Speed", product.rated_power_speed);
-  addInfoRow(summary, "Fuel System", product.fuel_system);
-  addInfoRow(summary, "Cooling System", product.cooling_system);
-  addInfoRow(summary, "Aspiration Method", product.aspiration_method);
-  addInfoRow(summary, "Bore × Stroke", product.bore_stroke);
-  addInfoRow(summary, "Package Dimensions (L × W × H)", product.package_dimensions);
-  addInfoRow(summary, "Wet Weight", product.wet_weight);
-} else {
-  addInfoRow(summary, "Model", product.model);
-  addInfoRow(summary, "Engine Series", product.series);
-  addInfoRow(summary, "Engine Power", product.power);
-  addInfoRow(summary, "Machinery Model", product.machine_model);
-  addInfoRow(summary, "OEM Number", product.oem);
-  addInfoRow(summary, "Origin", product.origin);
-  addInfoRow(summary, "Condition", product.condition);
-  addInfoRow(summary, "Warranty", product.warranty);
-}
-
-  /* GENERAL PRODUCT CATEGORY INFORMATION */
-
-  if (type === "general-product") {
-    addInfoRow(
-      summary,
-      "Main Category",
-      formatCategory(product.main_category)
-    );
-
-    addInfoRow(
-      summary,
-      "Subcategory",
-      formatCategory(product.subcategory)
-    );
+  if (type === "cummins") {
+    addInfoRow(summary, "Engine Model", product.model);
+    addInfoRow(summary, "Engine Series", product.series);
+    addInfoRow(summary, "Engine Type", product.engine_type);
+    addInfoRow(summary, "Displacement", product.displacement);
+    addInfoRow(summary, "Rated Speed", product.rated_speed);
+    addInfoRow(summary, "Rated Power / Speed", product.rated_power_speed);
+    addInfoRow(summary, "Fuel System", product.fuel_system);
+    addInfoRow(summary, "Cooling System", product.cooling_system);
+    addInfoRow(summary, "Aspiration Method", product.aspiration_method);
+    addInfoRow(summary, "Bore × Stroke", product.bore_stroke);
+    addInfoRow(summary, "Package Dimensions (L × W × H)", product.package_dimensions);
+    addInfoRow(summary, "Wet Weight", product.wet_weight);
+    addInfoRow(summary, "OEM Number", product.oem);
+    addInfoRow(summary, "Engine Power", product.power);
+  } else {
+    addInfoRow(summary, "Model", product.model);
+    addInfoRow(summary, "Engine Series", product.series);
+    addInfoRow(summary, "Engine Power", product.power);
+    addInfoRow(summary, "Machinery Model", product.machine_model);
+    addInfoRow(summary, "OEM Number", product.oem);
+    addInfoRow(summary, "Origin", product.origin);
+    addInfoRow(summary, "Condition", product.condition);
+    addInfoRow(summary, "Warranty", product.warranty);
   }
 
-  /* WHATSAPP QUOTE BUTTON */
+  if (type === "general-product") {
+    addInfoRow(summary, "Main Category", formatCategory(product.main_category));
+    addInfoRow(summary, "Subcategory", formatCategory(product.subcategory));
+  }
 
   const quote = document.createElement("a");
   quote.className = "quote-button";
 
-  const whatsapp = String(
-    product.whatsapp || "8617377554610"
-  ).replace(/\D/g, "");
+  const whatsapp = String(product.whatsapp || "8617377554610").replace(/\D/g, "");
 
-  quote.href =
-    "https://wa.me/" + whatsapp +
+  quote.href = "https://wa.me/" + whatsapp +
     "?text=" + encodeURIComponent(
-      "I am interested in " +
-      (product.name || "this product")
+      "I am interested in " + (product.name || "this product")
     );
 
   quote.target = "_blank";
@@ -991,15 +709,10 @@ if (type === "cummins") {
   quote.textContent = "Request a Quote";
 
   infoColumn.append(brand, title, summary, quote);
-
-  /* PRODUCT OVERVIEW IS NOW ON THE RIGHT */
-
   addOverview(infoColumn, product.description);
 
   layout.append(imageColumn, infoColumn);
   content.appendChild(layout);
-
-  /* PRODUCT DETAILS */
 
   addTagSection(content, "OEM Numbers", product.oem_numbers);
   addTagSection(content, "Reference Numbers", product.reference_numbers);
@@ -1008,12 +721,7 @@ if (type === "cummins") {
   addTagSection(content, "Machinery Models", product.machine_models);
   addTagSection(content, "Applications", product.applications);
 
-  /* TECHNICAL SPECIFICATIONS */
-
-  if (
-    Array.isArray(product.technical_specs) &&
-    product.technical_specs.length > 0
-  ) {
+  if (Array.isArray(product.technical_specs) && product.technical_specs.length > 0) {
     const section = document.createElement("section");
     section.className = "section";
 
@@ -1040,36 +748,26 @@ if (type === "cummins") {
     content.appendChild(section);
   }
 
-  /*
-    RELATED PRODUCTS:
-    Only turbocharger products.
-    Only products with the same brand.
-    Six products per row on desktop.
-    Four products per row on mobile.
-  */
-
   if (type === "turbo") {
-    addRelatedTurboProducts(
-      content,
-      product,
-      turboProducts || []
-    );
+    addRelatedTurboProducts(content, product, turboProducts || []);
   }
 }
 
-/* LOAD THE CORRECT PRODUCT INDEX */
+/* LOAD PRODUCT INDEX */
 
 async function loadProduct() {
   if (!indexFiles[productType]) {
     throw new Error("Unknown product type: " + productType);
   }
 
-  const response = await fetch(indexFiles[productType]);
+  if (!productName.trim()) {
+    throw new Error("Missing product name in URL");
+  }
+
+  const response = await fetch(indexFiles[productType], {cache:"no-cache"});
 
   if (!response.ok) {
-    throw new Error(
-      "Product index not found: " + indexFiles[productType]
-    );
+    throw new Error("Product index not found: " + indexFiles[productType]);
   }
 
   const products = await response.json();
@@ -1088,15 +786,7 @@ async function loadProduct() {
     return;
   }
 
-  /*
-    The turbo product index is already loaded when the current
-    page is a turbo product detail page. It is used directly
-    for same-brand recommendations.
-  */
-
-  const turboProducts = productType === "turbo"
-    ? products
-    : [];
+  const turboProducts = productType === "turbo" ? products : [];
 
   renderProduct(product, productType, turboProducts);
 }
