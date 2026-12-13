@@ -88,7 +88,8 @@ content:
         label: Full Product Description
         type: rich-text
 
-  # 4. Cummins Engines
+  
+# 4. Cummins Engines
   - name: cummins_products
     label: Cummins Products（康明斯发动机）
     type: collection
@@ -96,39 +97,61 @@ content:
     filename: "{primary}.json"
     format: json
     fields:
-      - name: name
-        label: Engine Product Name
-        type: string
-        required: true
-      - name: series
-        label: Engine Series
-        type: string
-        required: true
-      - name: model
-        label: Engine Model
-        type: string
-        required: true
-      - name: oem
-        label: OEM Part Number
-        type: string
-      - name: power
-        label: Engine Power
-        type: string
-      - name: image
-        label: Main Product Image
-        type: image
-      - name: images
-        label: Product Images
-        type: image
-        options:
-          multiple:
-            max: 10
-      - name: description
-        label: Engine Description
-        type: rich-text
-      - name: whatsapp
-        label: WhatsApp Inquiry
-        type: string
+    - name: name
+      label: Engine Product Name（发动机产品名称）
+      type: string
+      required: true
+    - name: series
+      label: Engine Series（发动机系列）
+      type: string
+      required: true
+    - name: model
+      label: Engine Model（发动机型号）
+      type: string
+      required: true
+    - name: engine_type
+      label: Engine Type（引擎类型）
+      type: string
+    - name: displacement
+      label: Displacement（位移）
+      type: string
+    - name: rated_speed
+      label: Rated Speed（额定速度）
+      type: string
+    - name: rated_power_speed
+      label: Rated Power / Speed（额定功率/速度）
+      type: string
+    - name: fuel_system
+      label: Fuel System（燃油系统）
+      type: string
+    - name: cooling_system
+      label: Cooling System（冷却系统）
+      type: string
+    - name: aspiration_method
+      label: Aspiration Method（仰望法）
+      type: string
+    - name: bore_stroke
+      label: Bore × Stroke（孔径 × 行程）
+      type: string
+    - name: package_dimensions
+      label: Package Dimensions L × W × H（包装尺寸 长 × 宽 × 高）
+      type: string
+    - name: wet_weight
+      label: Wet Weight（湿重）
+      type: string
+    - name: images
+      label: Product Images（产品图片）
+      type: image
+      options:
+        multiple:
+          max: 10
+    - name: description
+      label: Engine Description（发动机描述）
+      type: rich-text
+    - name: whatsapp
+      label: WhatsApp Inquiry（WhatsApp 询价）
+      type: string
+
 
   # 5. Engine Parts Categories
   - name: engine_categories
