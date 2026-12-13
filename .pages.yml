@@ -88,9 +88,6 @@ content:
         label: Full Product Description
         type: rich-text
 
-  
-
-  
   # 4. Cummins Engines
   - name: cummins_products
     label: Cummins Products（康明斯发动机）
@@ -100,99 +97,38 @@ content:
     format: json
     fields:
       - name: name
-        label: Engine Product Name（发动机产品名称）
+        label: Engine Product Name
         type: string
         required: true
-
-            - name: series
-        label: Engine Series（发动机系列）
-        type: select
+      - name: series
+        label: Engine Series
+        type: string
         required: true
-        options:
-          values:
-            - B
-            - C
-            - L
-            - G
-            - M
-            - X
-            - Z
-            - K
-            - N
-            - Q
-            - ISF
-            - ISD
-            - ISB
-            - QSB
-
       - name: model
-        label: Engine Model（发动机型号）
+        label: Engine Model
         type: string
         required: true
-
-  
-
-      - name: engine_type
-        label: Engine Type（引擎类型）
+      - name: oem
+        label: OEM Part Number
         type: string
-
-      - name: displacement
-        label: Displacement（位移）
+      - name: power
+        label: Engine Power
         type: string
-
-      - name: rated_speed
-        label: Rated Speed（额定速度）
-        type: string
-
-      - name: rated_power_speed
-        label: Rated Power / Speed（额定功率/速度）
-        type: string
-
-      - name: fuel_system
-        label: Fuel System（燃油系统）
-        type: string
-
-      - name: cooling_system
-        label: Cooling System（冷却系统）
-        type: string
-
-      - name: aspiration_method
-        label: Aspiration Method（仰望法）
-        type: string
-
-      - name: bore_stroke
-        label: Bore × Stroke（孔径 × 行程）
-        type: string
-
-      - name: package_dimensions
-        label: Package Dimensions L × W × H（包装尺寸 长 × 宽 × 高）
-        type: string
-
-      - name: wet_weight
-        label: Wet Weight（湿重）
-        type: string
-
       - name: image
-        label: Main Product Image（主产品图片）
+        label: Main Product Image
         type: image
-
       - name: images
-        label: Product Images（产品图片集）
+        label: Product Images
         type: image
         options:
           multiple:
             max: 10
-
       - name: description
-        label: Engine Description（发动机描述）
+        label: Engine Description
         type: rich-text
-
       - name: whatsapp
-        label: WhatsApp Inquiry（WhatsApp 询价）
+        label: WhatsApp Inquiry
         type: string
-
-
-
 
   # 5. Engine Parts Categories
   - name: engine_categories
