@@ -696,34 +696,43 @@ function addOverview(parent, description) {
 /* PRODUCT IMAGES */
 
 function getProductImages(product) {
-  const extraImages = Array.isArray(product.images)
-    ? product.images
-    : typeof product.images === "string"
-      ? [product.images]
-      : [];
+  if (!product) return [];
 
+  // 读取主图
+  const mainImage =
+    product.image ||
+    product.main_image ||
+    "";
+
+  // 读取附图：兼容英文 images 和旧中文 图片
+  let extraImages = [];
+
+  if (Array.isArray(product.images)) {
+    extraImages = product.images;
+  } else if (typeof product.images === "string") {
+    extraImages = [product.images];
+  }
+
+  if (Array.isArray(product["图片"])) {
+    extraImages = [...extraImages, ...product["图片"]];
+  } else if (typeof product["图片"] === "string") {
+    extraImages.push(product["图片"]);
+  }
+
+  // 合并主图和附图，清理空值并去重
   return [
-    product.image,
+    mainImage,
     ...extraImages
   ]
     .filter(value =>
-      typeof value === "string" && value.trim()
+      typeof value === "string" && value.trim() !== ""
     )
+    .map(value => value.trim())
     .filter((value, index, array) =>
       array.indexOf(value) === index
     );
 }
 
-/* RANDOM SHUFFLE */
-
-function shuffleArray(array) {
-  const result = [...array];
-
-  for (let i = result.length - 1; i > 0; i--) {
-    const j = Math.floor(Math.random() * (i + 1));
-
-    [result[i], result[j]] = [result[j], result[i]];
-  }
 
   return result;
 }
