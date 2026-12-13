@@ -104,10 +104,26 @@ content:
         type: string
         required: true
 
-      - name: series
+            - name: series
         label: Engine Series（发动机系列）
-        type: string
+        type: select
         required: true
+        options:
+          values:
+            - B
+            - C
+            - L
+            - G
+            - M
+            - X
+            - Z
+            - K
+            - N
+            - Q
+            - ISF
+            - ISD
+            - ISB
+            - QSB
 
       - name: model
         label: Engine Model（发动机型号）
