@@ -130,13 +130,7 @@ content:
         type: string
         required: true
 
-      - name: oem
-        label: OEM Part Number
-        type: string
-
-      - name: power
-        label: Engine Power
-        type: string
+  
 
       - name: engine_type
         label: Engine Type（引擎类型）
