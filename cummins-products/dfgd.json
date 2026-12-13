@@ -1,9 +1,9 @@
 {
-  "name": "dfgd",
-  "series": "isd",
-  "model": "17201-E0756、17201-E0755",
-  "oem": "fffssg",
-  "power": "ff",
-  "image": "/media/A_preview.png",
+  "name": "4B3.9-G1 G-Drive Engine",
+  "series": "B",
+  "model": "4BT3.9",
+  "power": "24 kW @ 1500 RPM",
+  "image": "/media/ScreenShot_2026-12-13_105759_586.png",
+  "description": "\n|  |  |\n| -------------------------- | ------------------------------------ |\n| **Engine Model:** | 4B3.9-G1 |\n| **Engine Type:** | 4 Cylinders |\n| **Displacement:** | 3.9 L |\n| **Rated Speed:** | 1500 RPM |\n| **Rated Power / Speed:** | 24 kW @ 1500 RPM |\n| **Fuel System:** | BYC A Pump / RSV Mechanical Governor |\n| **Cooling System:** | 25.9 kW (Dry manifolds) |\n| **Aspiration Method:** | Naturally Aspirated |\n| **Bore \\* stroke:** | 102 mm \\* 120 mm |\n| **Packing Size(L *W* H):** | 1080 mm *625 mm* 1085 mm |\n| **Wet Weight:** | 308 kg |",
   "whatsapp": "8617377554610"
 }
