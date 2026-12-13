@@ -24,9 +24,9 @@
     "category_file": "homepage-categories/machinery-parts.json"
   },
   {
-    "name": " Test New Category",
-    "slug": " test-new-category",
-    "description": "Test new category",
+    "name": "Automotive engine parts",
+    "slug": "Automotive engine parts",
+    "description": "Auto parts for Japanese and Korean vehicles",
     "sort_order": "5",
     "category_file": "homepage-categories/test-new-category.json"
   },
