@@ -1,0 +1,15 @@
+{
+  "name": "QSB5.9-G3 G-Drive Engine",
+  "series": "QSB",
+  "model": "QSB5.9-G3",
+  "power": "120 kW @ 1500 RPM",
+  "engine_type": "6 Cylinders",
+  "displacement": "5.9L",
+  "rated_speed": "1500 RPM",
+  "rated_power_speed": "120 kW @ 1500 RPM",
+  "image": "/media/G3.png",
+  "images": [
+    "/media/G3-1.png"
+  ],
+  "description": "#### DCEC QSB5.9-G3 generator drive engine is a 6-cylinders in line,5.9 liter four-strokes engine with 102 mm bore and 120 mm stroke.\n\n#### Equipped with Electrically Control High-pressure Common Rail, comes with turbocharger and Air-Air intercooler.\n\n#### The prime power for 50 Hz generator set (1500 RPM) of DCEC QSB5.9-G3 generator drive engine is 120 kW.\n\n#### As part of EMAC, SinoGen also provide complete power supply solutions that powered by DCEC, our ranges of products including open type generator set, silence type generator set, super silence type generator set, mobile trailer, complete power truck and complete power car for railways applications.\n\n#### We provide full life cycle services for all customers, from design to power system supply, from installation to commissioning, from after-sales service training to spare parts supply, from trouble shooting to overhaul technical support."
+}
