@@ -165,6 +165,7 @@ content:
       - name: image
         label: Main Product Image（主产品图片）
         type: image
+
       - name: images
         label: Product Images（产品图片集）
         type: image
