@@ -90,6 +90,7 @@ content:
 
   
 
+  
   # 4. Cummins Engines
   - name: cummins_products
     label: Cummins Products（康明斯发动机）
@@ -112,6 +113,14 @@ content:
         label: Engine Model（发动机型号）
         type: string
         required: true
+
+      - name: oem
+        label: OEM Part Number
+        type: string
+
+      - name: power
+        label: Engine Power
+        type: string
 
       - name: engine_type
         label: Engine Type（引擎类型）
@@ -171,6 +180,7 @@ content:
       - name: whatsapp
         label: WhatsApp Inquiry（WhatsApp 询价）
         type: string
+
 
 
 
