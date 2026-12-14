@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -28,7 +29,6 @@ nav a:hover{color:var(--red)}
 .btn:hover{background:#c91d27;transform:translateY(-2px)}
 .btn.outline{background:transparent;border:1px solid rgba(255,255,255,.5)}
 .btn.outline:hover{background:rgba(255,255,255,.1)}
-.hero-copy{position:relative;z-index:1;max-width:720px}
 .hero-art{position:relative;z-index:1;display:flex;justify-content:center;align-items:center;min-height:290px}
 .orbit{width:min(300px,70vw);aspect-ratio:1;border:1px solid rgba(255,255,255,.28);border-radius:50%;display:grid;place-items:center;position:relative;animation:spin 28s linear infinite}
 .orbit:before,.orbit:after{content:"";position:absolute;border:1px solid rgba(255,255,255,.16);border-radius:50%}
@@ -193,17 +193,28 @@ function safeText(value, fallback = "") {
   return value === undefined || value === null ? fallback : String(value);
 }
 
+/* 首页分类跳转：优先读取后台 page_url */
 function categoryUrl(category) {
-  const slug = safeText(category.slug || category.name || category.title).toLowerCase().trim();
-  const file = safeText(category.file || category.category_file || category.url);
-  if (file && /^(https?:|\/|[a-z0-9_-]+\.html)/i.test(file)) return file;
-  if (slug.includes("turbo")) return "/turbochargers.html";
-  if (slug.includes("cummins") || slug.includes("engine")) {
-    if (slug.includes("part")) return "/engine-parts.html";
-    if (slug.includes("cummins")) return "/cummins/cummins.html";
+  if (!category || typeof category !== "object") {
+    return "/all-products.html";
   }
-  if (slug.includes("machinery") || slug.includes("construction")) return "/machinery-parts/machinery-parts.html";
-  return "/category.html?slug=" + encodeURIComponent(category.slug || category.name || "");
+
+  const pageUrl = safeText(category.page_url).trim();
+
+  if (pageUrl) {
+    if (/^https?:\/\//i.test(pageUrl)) return pageUrl;
+    return "/" + pageUrl.replace(/^\/+/, "");
+  }
+
+  const slug = safeText(
+    category.slug || category.name || category.title
+  ).trim();
+
+  if (slug) {
+    return "/category.html?slug=" + encodeURIComponent(slug);
+  }
+
+  return "/all-products.html";
 }
 
 function categoryImage(category) {
@@ -222,13 +233,17 @@ async function loadCategories() {
       container.innerHTML = '<div class="empty">Product categories will be displayed here soon.</div>';
       return;
     }
+
     categories.forEach(category => {
       const name = safeText(category.name || category.title, "Product Category");
       const link = document.createElement("a");
       link.className = "category reveal";
       const categoryKey = safeText(category.slug || category.name || category.title).toLowerCase();
-      if (categoryKey.includes("turbo") || categoryKey.includes("涡轮")) link.classList.add("category--turbochargers");
+      if (categoryKey.includes("turbo") || categoryKey.includes("涡轮")) {
+        link.classList.add("category--turbochargers");
+      }
       link.href = categoryUrl(category);
+
       const image = categoryImage(category);
       if (image) {
         const img = document.createElement("img");
@@ -237,6 +252,7 @@ async function loadCategories() {
         img.loading = "lazy";
         link.appendChild(img);
       }
+
       const body = document.createElement("div");
       body.className = "category-body";
       const title = document.createElement("h3");
@@ -247,14 +263,68 @@ async function loadCategories() {
       link.appendChild(body);
       container.appendChild(link);
     });
+
     observeReveals();
   } catch (error) {
     container.innerHTML = '<div class="empty">Product categories are being updated. Please check back soon.</div>';
   }
 }
 
+/* 精选产品跳转：根据产品分类判断，不再根据排列顺序判断 */
 function productDetailUrl(product) {
-  return "/cummins/cummins.html";
+  if (!product || typeof product !== "object") {
+    return "/all-products.html";
+  }
+
+  const directUrl = safeText(
+    product.detail_url || product.product_url || product.page_url
+  ).trim();
+
+  if (directUrl) {
+    if (/^https?:\/\//i.test(directUrl)) return directUrl;
+    return "/" + directUrl.replace(/^\/+/, "");
+  }
+
+  const categoryValue = product.main_category || product.category || "";
+  const categoryText = typeof categoryValue === "object"
+    ? safeText(categoryValue.slug || categoryValue.name || categoryValue.title)
+    : safeText(categoryValue);
+
+  const typeText = safeText(product.type || product.product_type);
+
+  const key = (
+    typeText + " " +
+    categoryText + " " +
+    safeText(product.category_slug) + " " +
+    safeText(product.series)
+  ).toLowerCase();
+
+  if (
+    key.includes("turbo") ||
+    key.includes("holset") ||
+    key.includes("garrett") ||
+    key.includes("borgwarner")
+  ) {
+    return "/turbochargers.html";
+  }
+
+  if (key.includes("cummins")) {
+    return "/cummins/cummins.html";
+  }
+
+  if (key.includes("machinery") || key.includes("construction")) {
+    return "/machinery-parts/machinery-parts.html";
+  }
+
+  if (key.includes("engine-part") || key.includes("engine parts")) {
+    return "/engine-parts.html";
+  }
+
+  if (key.includes("automotive")) {
+    return "/category.html?slug=automotive-engine-parts";
+  }
+
+  return "/all-products.html";
 }
 
 async function loadFeaturedProducts() {
@@ -265,39 +335,50 @@ async function loadFeaturedProducts() {
     let products = await response.json();
     if (!Array.isArray(products)) products = products ? [products] : [];
     container.innerHTML = "";
+
     if (!products.length) {
       container.innerHTML = '<div class="empty">New featured products coming soon.</div>';
       return;
     }
-    products.forEach((product, index) => {
+
+    products.forEach(product => {
       const name = safeText(product.name || product.title || product.model, "Product");
       const card = document.createElement("article");
       card.className = "product reveal";
+
       const image = document.createElement("img");
       image.src = product.image || (Array.isArray(product.images) ? product.images[0] : "") || "";
       image.alt = name;
       image.loading = "lazy";
+
       const info = document.createElement("div");
       info.className = "product-info";
+
       const title = document.createElement("h3");
       title.textContent = name;
+
       const number = document.createElement("p");
       number.textContent = "Part Number: " + safeText(product.oem || product.part_number, "Contact us");
+
       const actions = document.createElement("div");
       actions.className = "product-actions";
+
       const details = document.createElement("a");
-      details.href = index < 6 ? "/turbochargers.html" : "/cummins/cummins.html";
+      details.href = productDetailUrl(product);
       details.textContent = "Details →";
+
       const quote = document.createElement("a");
       quote.href = whatsappLink(name);
       quote.target = "_blank";
       quote.rel = "noopener";
       quote.textContent = "Get a Quote";
+
       actions.append(details, quote);
       info.append(title, number, actions);
       card.append(image, info);
       container.appendChild(card);
     });
+
     observeReveals();
   } catch (error) {
     container.innerHTML = '<div class="empty">Featured products will be displayed here soon.</div>';
@@ -305,12 +386,15 @@ async function loadFeaturedProducts() {
 }
 
 let revealObserver;
+
 function observeReveals() {
   const items = document.querySelectorAll(".reveal:not(.visible)");
+
   if (!("IntersectionObserver" in window)) {
     items.forEach(item => item.classList.add("visible"));
     return;
   }
+
   if (!revealObserver) {
     revealObserver = new IntersectionObserver(entries => {
       entries.forEach(entry => {
@@ -321,6 +405,7 @@ function observeReveals() {
       });
     }, {threshold:0.12});
   }
+
   items.forEach(item => revealObserver.observe(item));
 }
 
@@ -329,19 +414,8 @@ loadCategories();
 loadFeaturedProducts();
 observeReveals();
 </script>
+
 <script src="/watermark.js" defer></script>
 <script src="/image-adjust.js" defer></script>
 </body>
 </html>
-
-
-
-
-
-
-
-
-
-
-
-
