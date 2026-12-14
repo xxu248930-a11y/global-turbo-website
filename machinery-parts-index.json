@@ -37,7 +37,13 @@
     "brand": "日标",
     "category": "machinery-categories/3.json",
     "machine_model": "PC56-7",
-    "image": "/media/ScreenShot_2026-12-14_113815_774.png",
+    "applications": [
+      "Suitable for KOMATSU"
+    ],
+    "image": "/media/ScreenShot_2026-12-14_114514_069.jpg",
+    "images": [
+      "/media/ScreenShot_2026-12-14_113815_774-1.png"
+    ],
     "description": "Product Name: Swing Gearbox\n\nCountry of Origin: Mainland China\n\nModel: PC56-7\n\nMotor Part Number: PCR-3B-12A-FP-9093C\n\nMinimum Order Quantity: 1 unit\n\nShaft Configuration: 10/17 teeth\n\nDelivery Time: Within 1–3 days after receipt of payment\n\nShipping Method: Sea freight, air freight, or express courier",
     "whatsapp": "8617377554610"
   }
