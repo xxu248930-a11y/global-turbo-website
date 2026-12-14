@@ -1,15 +1,16 @@
 {
-  "name": "555",
+  "name": "201-26-00130 201-26-00060 201-26-00040 Swing Gearbox for Komatsu PC60-7 Excavator",
   "brand": "日标",
   "category": "machinery-categories/3.json",
-  "machine_model": "；p'p",
-  "oem": "5555555",
-  "reference_numbers": [
-    "555555"
-  ],
+  "machine_model": " PC60-7 ",
+  "oem": "201-26-00130 ",
   "applications": [
-    "666"
+    "Suitable for KOMATSU"
   ],
-  "image": "/media/微信图片_20261125124300_4444_4.jpg",
+  "image": "/media/ScreenShot_2026-12-14_115418_018.png",
+  "images": [
+    "/media/ScreenShot_2026-12-14_115449_214.png"
+  ],
+  "description": "Part Number:\t201-26-00130, 201-26-00060, 201-26-00040\tCategory:\tExcavator Swing Drive\n\nExcavator Brand:\tKomatsu\tPackaging:\tWooden Case\n\nWarranty:\t3/6 Months\tWeight:\t70 kg\n\nHighlights:\tSwing Gearbox, Swing Bearing",
   "whatsapp": "8617377554610"
 }
