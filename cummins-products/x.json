@@ -1,11 +1,11 @@
 {
-  "name": "康明斯x系列",
-  "series": "x",
-  "model": "x11",
-  "oem": "89554588",
-  "power": "康明斯",
-  "image": "/media/6bc99793e094951ff788a476f316d9b-1.jpg",
-  "images": [
-    "/media/微信截图_20250829092409.jpg"
-  ]
+  "name": "X12-C350-I Industrial Engine",
+  "series": "X",
+  "model": "X12-C350-I",
+  "engine_type": "6 Cylinders",
+  "displacement": "11.8 L",
+  "rated_speed": "1200 RPM",
+  "rated_power_speed": "261 kW @ 2100 RPM",
+  "image": "/media/鲜红X12柴油发动机产品照.png",
+  "description": "The DCEC X12-C350-I industrial engine is an 11.8-liter, inline six-cylinder, four-stroke engine. It is equipped with an electronically controlled high-pressure common-rail system and a turbocharger.\n\nThe DCEC X12-C350-I industrial engine delivers a prime power output of 350 horsepower at 2100 RPM.\n\nAs part of EMAC, ConeMac provides industrial power pack solutions that integrate air intake, exhaust, cooling, and control systems, along with transmission and hydraulic accessories. We also supply specialized products—such as explosion-proof engines, generator sets, and water pump sets—as well as engine power packs designed for ultra-low-temperature environments.\n\nWe offer full-lifecycle support to all our customers, encompassing everything from design and power system supply to installation, commissioning, after-sales training, spare parts provision, troubleshooting, and technical support for major overhauls."
 }
