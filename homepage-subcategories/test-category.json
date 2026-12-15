@@ -1,7 +1,7 @@
 {
-  "name": "test category",
-  "slug": "Test Category",
+  "name": "Caterpillar",
+  "slug": "Caterpillar",
   "main_category": "homepage-categories/test-new-category.json",
-  "description": "Test subcategory",
-  "image": "/media/微信截图_20250906100056-4.jpg"
+  "description": "Caterpillar engines, engine parts",
+  "image": "/media/CAT品牌黑黄标志.png"
 }
