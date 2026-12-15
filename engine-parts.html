@@ -214,6 +214,7 @@ header a{
   overflow:hidden;
   background:white;
   transition:.2s;
+  min-width:0;
 }
 
 .product:hover{
@@ -221,20 +222,25 @@ header a{
   transform:translateY(-3px);
 }
 
+/* Product image: uniform display area for all uploaded products */
 .product-image{
-  height:215px;
+  width:100%;
+  height:250px;
   background:#f5f6f8;
   display:flex;
   align-items:center;
   justify-content:center;
   overflow:hidden;
+  position:relative;
 }
 
 .product-image img{
+  display:block;
   width:100%;
   height:100%;
-  object-fit:contain;
-  padding:12px;
+  object-fit:cover;
+  object-position:center;
+  padding:0;
 }
 
 .no-image{
@@ -301,6 +307,7 @@ footer{
   .hero h1{font-size:29px}
   .search-area{grid-template-columns:1fr}
   .search-area button{padding:13px}
+  .product-image{height:260px}
 }
 </style>
 </head>
@@ -308,7 +315,7 @@ footer{
 <body>
 
 <header>
-  <a href=" ">GLOBAL ENGINE PARTS SUPPLIER</a >
+  <a href="/">GLOBAL ENGINE PARTS SUPPLIER</a>
 </header>
 
 <section class="hero">
@@ -317,7 +324,7 @@ footer{
   <p>
     Find genuine and aftermarket diesel engine spare parts.
     Browse categories or search by part name, OEM number or engine model.
-  </p >
+  </p>
 </section>
 
 <main class="container">
@@ -326,7 +333,7 @@ footer{
 
   <p class="section-description">
     Categories are automatically loaded from our product management system.
-  </p >
+  </p>
 
   <div class="categories" id="categories">
     <div class="empty">Loading engine parts categories...</div>
@@ -336,7 +343,7 @@ footer{
 
   <p class="section-description">
     Search available products by part name, OEM number or compatible engine model.
-  </p >
+  </p>
 
   <div class="search-area">
     <input
@@ -377,7 +384,6 @@ function normalizePath(value){
     .toLowerCase();
 }
 
-/* Get category values from product data */
 function getCategoryValues(value){
   if(!value) return [];
 
@@ -403,7 +409,6 @@ function getCategoryValues(value){
   return [];
 }
 
-/* Exact matching using the actual category file path */
 function productMatchesCategory(item,category){
   if(category === "all") return true;
 
@@ -437,6 +442,58 @@ function getProductText(item){
     item.reference_numbers,
     ...getCategoryValues(item.category)
   ].flat().filter(Boolean).join(" ").toLowerCase();
+}
+
+/* Get all available product image paths */
+function getProductImages(item){
+  const images = [];
+
+  if(item.image){
+    images.push(item.image);
+  }
+
+  if(Array.isArray(item.images)){
+    item.images.forEach(image => {
+      if(typeof image === "string" && image){
+        images.push(image);
+      }else if(image && typeof image === "object"){
+        const path = image.url || image.src || image.image;
+        if(path) images.push(path);
+      }
+    });
+  }
+
+  return [...new Set(images)];
+}
+
+/* Try the next image automatically if one image fails */
+function createProductImage(item,name,imageBox){
+  const imageList = getProductImages(item);
+  let currentIndex = 0;
+
+  if(imageList.length === 0){
+    imageBox.innerHTML =
+      '<span class="no-image">Product Image</span>';
+    return;
+  }
+
+  const img = document.createElement("img");
+  img.alt = name;
+  img.loading = "lazy";
+
+  img.onerror = function(){
+    currentIndex++;
+
+    if(currentIndex < imageList.length){
+      img.src = imageList[currentIndex];
+    }else{
+      imageBox.innerHTML =
+        '<span class="no-image">Image unavailable</span>';
+    }
+  };
+
+  img.src = imageList[currentIndex];
+  imageBox.appendChild(img);
 }
 
 async function loadCategories(){
@@ -656,30 +713,12 @@ function renderProducts(){
     const card = document.createElement("article");
     card.className = "product";
 
-    const image = item.image || (
-      Array.isArray(item.images) ? item.images[0] : ""
-    );
-
     const name = item.name || item.model || "Engine Part";
 
     const imageBox = document.createElement("div");
     imageBox.className = "product-image";
 
-    if(image){
-      const img = document.createElement("img");
-      img.src = image;
-      img.alt = name;
-
-      img.onerror = function(){
-        imageBox.innerHTML =
-          '<span class="no-image">Image unavailable</span>';
-      };
-
-      imageBox.appendChild(img);
-    }else{
-      imageBox.innerHTML =
-        '<span class="no-image">Product Image</span>';
-    }
+    createProductImage(item,name,imageBox);
 
     const info = document.createElement("div");
     info.className = "product-info";
@@ -737,7 +776,7 @@ async function init(){
 
 init();
 </script>
-  
+
 <script src="/watermark.js"></script>
 
 </body>
