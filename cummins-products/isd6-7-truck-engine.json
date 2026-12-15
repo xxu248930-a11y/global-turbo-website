@@ -1,0 +1,8 @@
+{
+  "name": "ISD6.7 Truck Engine",
+  "series": "ISB",
+  "model": "ISD6.7 ",
+  "rated_speed": "Power output up to 320 PS",
+  "rated_power_speed": "Torque up to 1200 N·m",
+  "image": "/media/ISD6.7.png"
+}
