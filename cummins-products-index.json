@@ -52,14 +52,15 @@
     "description": "#### DCEC QSB5.9-G3 generator drive engine is a 6-cylinders in line,5.9 liter four-strokes engine with 102 mm bore and 120 mm stroke.\n\n#### Equipped with Electrically Control High-pressure Common Rail, comes with turbocharger and Air-Air intercooler.\n\n#### The prime power for 50 Hz generator set (1500 RPM) of DCEC QSB5.9-G3 generator drive engine is 120 kW.\n\n#### As part of EMAC, SinoGen also provide complete power supply solutions that powered by DCEC, our ranges of products including open type generator set, silence type generator set, super silence type generator set, mobile trailer, complete power truck and complete power car for railways applications.\n\n#### We provide full life cycle services for all customers, from design to power system supply, from installation to commissioning, from after-sales service training to spare parts supply, from trouble shooting to overhaul technical support."
   },
   {
-    "name": "RGERGERG",
+    "name": "ISF3.8s3154 Automotive Engine",
     "series": "ISF",
-    "model": "ISF",
-    "oem": "45557487",
-    "power": "78",
-    "image": "/media/cd494341161b555df7bddee09f0ad6ad.jpg",
-    "description": "FFDF",
-    "whatsapp": "8617377554610"
+    "model": "ISF3.8",
+    "engine_type": "4",
+    "displacement": "3.76 L",
+    "rated_speed": "2600 RPM",
+    "rated_power_speed": "154 HP @ 2600 RPM",
+    "image": "/media/红色柴油发动机展厅展示.png",
+    "description": "#### DCEC ISF3.8s3154 automotive engine is a 4-cylinders in line, 3.76 liter four-strokes engine with 102 mm bore and 115 mm stroke. Equipped with Electrically Control High-pressure Common Rail, engine comes with Turbocharged and Air- Air intercooler.\n\n#### The prime power at 2600 RPM of DCEC ISF3.8s3154 automotive engine is 154 HP.\n\n#### As part of EMAC, DuraMac provides complete powertrain that integrated with DCEC engine, Fast-Eaton clutch, FAST-CAT transmission, Dongfeng-DANA axle and Komman air suspension, while the electrification of automobile is the certain future, Duramac also get involved with EV powertrain system.\n\n#### We provide full life cycle services for all customers, from design to power system supply, from installation to commissioning, from after-sales service training to spare parts supply, from trouble shooting to overhaul technical support."
   },
   {
     "name": "ISB5.9 Truck Engine",
