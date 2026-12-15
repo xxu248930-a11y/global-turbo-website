@@ -8,9 +8,9 @@
     "category_file": "homepage-categories/cummins-engines.json"
   },
   {
-    "name": "Engine Parts",
-    "slug": "engine-parts",
-    "description": "OEM and aftermarket diesel engine components.",
+    "name": "Automotive engine parts",
+    "slug": "Automotive engine parts",
+    "description": "Japanese and Korean automotive engines and engine parts",
     "page_url": "engine-parts.html",
     "sort_order": "3",
     "category_file": "homepage-categories/engine-parts.json"
