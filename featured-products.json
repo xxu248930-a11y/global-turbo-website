@@ -46,5 +46,29 @@
   {
     "model": "F/B/C/L/G/M/X/K/N..",
     "image": "/media/12323.png"
+  },
+  {
+    "model": "PC56 Swing Reducer Assembly",
+    "image": "/media/小松.png"
+  },
+  {
+    "model": "CAT 306D Swing Reducer Assembly",
+    "image": "/media/ScreenShot_2026-12-15_144208_419.png"
+  },
+  {
+    "model": "EX120-5, EX100-5 Swing Reducer Assembly",
+    "image": "/media/EX120-5.EX100-5回转减速器总成.png"
+  },
+  {
+    "model": "SK60-5, SK60SR, and SK70SR Swing Reduction Gear Assembly",
+    "image": "/media/SK60-5.SK60SR.SK70SR 回转减速器总成.png"
+  },
+  {
+    "model": "JCB220 Swing Reducer",
+    "image": "/media/JCB220 回转减速器.png"
+  },
+  {
+    "model": "Yuchai 85 Travel Reducer Assembly",
+    "image": "/media/玉柴85 行走减速器总成.png"
   }
 ]
