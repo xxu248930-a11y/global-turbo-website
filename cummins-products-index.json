@@ -56,6 +56,14 @@
     "whatsapp": "8617377554610"
   },
   {
+    "name": "ISD6.7 Truck Engine",
+    "series": "ISB",
+    "model": "ISD6.7 ",
+    "rated_speed": "Power output up to 320 PS",
+    "rated_power_speed": "Torque up to 1200 N·m",
+    "image": "/media/ISD6.7.png"
+  },
+  {
     "name": "QSB5.9-G3 G-Drive Engine",
     "series": "QSB",
     "model": "QSB5.9-G3",
