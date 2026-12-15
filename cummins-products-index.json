@@ -62,11 +62,14 @@
     "whatsapp": "8617377554610"
   },
   {
-    "name": "vsdv",
-    "series": "isb",
+    "name": "ISB5.9 Truck Engine",
+    "series": "ISB",
     "model": "isb",
-    "oem": "dasgdsg",
-    "image": "/media/小松 拷贝.jpg"
+    "engine_type": "ISB5.9",
+    "rated_speed": "Power up to 220 PS",
+    "rated_power_speed": "Torque up to 800 N·m",
+    "image": "/media/ScreenShot_2026-12-15_094752_967.png",
+    "description": "Model\tRated Power/Speed ​​(kW/rpm)\tPeak Torque/Speed ​​(N·m/rpm)\n\nISB170 50\t125/2500\t560/900-1700\n\nISB180 50\t132/2500\t700/1135-1700\n\nISB190 50\t140/2500\t720/1167-1700\n\nISB210 50\t155/2500\t750/1300-1700\n\nISB220 50\t162/2500\t800/1300-1600"
   },
   {
     "name": "康明斯x系列",
