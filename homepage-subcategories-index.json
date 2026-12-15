@@ -8,10 +8,11 @@
     "category_file": "homepage-subcategories/test-category.json"
   },
   {
-    "name": "Test Subcategory 2",
-    "slug": "test-subcategory-2",
+    "name": "Komatsu",
+    "slug": "Komatsu",
     "main_category": "homepage-categories/test-new-category.json",
-    "description": "Test subcategory 2",
+    "description": "Komatsu engines, engine parts",
+    "image": "/media/小松发动机蓝色标志.png",
     "category_file": "homepage-subcategories/test-subcategory-2.json"
   }
 ]
