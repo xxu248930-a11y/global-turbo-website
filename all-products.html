@@ -41,9 +41,27 @@ nav a {
   font-size: 15px;
 }
 
-nav a:hover {
-  color: #e34b4b;
+nav a:hover, .products-menu-button:hover { color: #e34b4b; }
+
+.products-menu { position: relative; }
+.products-menu-button {
+  color: white; font: bold 15px Arial, sans-serif;
+  border: 0; background: transparent; cursor: pointer;
 }
+.series-dropdown {
+  display: none; position: absolute; top: 32px; right: 0;
+  min-width: 240px; max-width: 85vw; padding: 8px;
+  background: white; border-radius: 8px;
+  box-shadow: 0 8px 24px rgba(0,0,0,.2); z-index: 100;
+}
+.series-dropdown.show { display: block; }
+.series-dropdown button {
+  display: block; width: 100%; padding: 11px;
+  border: 0; background: white; color: #263746;
+  text-align: left; cursor: pointer; border-radius: 5px;
+}
+.series-dropdown button:hover { background: #f1f2f4; color: #bd252e; }
+
 
 .hero {
   background: #263746;
@@ -108,8 +126,8 @@ nav a:hover {
 
 .product-grid {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 22px;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 16px;
 }
 
 .product-card {
@@ -149,7 +167,7 @@ nav a:hover {
 }
 
 .product-info {
-  padding: 16px;
+  padding: 12px;
 }
 
 .product-category {
@@ -163,8 +181,8 @@ nav a:hover {
 }
 
 .product-info h3 {
-  font-size: 17px;
-  margin-bottom: 10px;
+  font-size: 14px;
+  margin-bottom: 8px;
   color: #202b35;
   overflow-wrap: anywhere;
 }
@@ -233,6 +251,8 @@ footer {
   font-size: 13px;
 }
 
+@media (max-width: 1200px) { .product-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+@media (max-width: 900px) { .product-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 @media (max-width: 768px) {
   nav {
     justify-content: center;
@@ -281,10 +301,16 @@ footer {
 
 <header>
   <nav>
-    <a href=" ">Home</a >
-    <a href="all-products.html">Products</a >
-    <a href="about.html">About Us</a >
-    <a href="https://wa.me/8617377554610" target="_blank" rel="noopener">Contact</a >
+    <a href="/">Home</a>
+    <div class="products-menu">
+      <button type="button" class="products-menu-button" id="products-menu-button" aria-expanded="false">Products ▾</button>
+      <div class="series-dropdown" id="series-dropdown">
+        <button type="button" id="show-all-products">All Products</button>
+        <div id="series-menu-items">Loading product series...</div>
+      </div>
+    </div>
+    <a href="/about.html">About Us</a>
+    <a href="https://wa.me/8617377554610" target="_blank" rel="noopener">Contact</a>
   </nav>
 </header>
 
@@ -340,6 +366,8 @@ const brandFilter = document.getElementById("brand-filter");
 const resultInfo = document.getElementById("result-info");
 
 let allProducts = [];
+let homepageCategories = [];
+let selectedHomepageCategory = null;
 
 const productSources = [
   {
@@ -419,6 +447,51 @@ function getImage(product) {
 
 function getSearchText(product) {
   return normalize(JSON.stringify(product));
+}
+
+
+function matchesHomepageSeries(product, category) {
+  const categoryValues = [category.name, category.slug, category.category_file]
+    .filter(Boolean).map(value => normalize(String(value)));
+  const productValues = [
+    product.main_category, product.category_file, product.homepage_category,
+    product.homepage_category_slug, product.mainCategory, product.category_slug,
+    product.category, product.product_category, product.productTypeLabel
+  ].filter(value => typeof value === "string").map(value => normalize(value));
+
+  if (productValues.some(value => categoryValues.includes(value))) return true;
+  if (productValues.some(value => value && categoryValues.some(item =>
+    item && (value.endsWith(item) || item.endsWith(value))
+  ))) return true;
+
+  const label = normalize([category.name, category.slug, category.category_file].join(" "));
+  if (product.productType === "turbo" && /(turbo|turbocharger|涡轮|增压器)/.test(label)) return true;
+  if (product.productType === "cummins" && /(cummins|康明斯)/.test(label)) return true;
+  if (product.productType === "engine-part" && /(engineparts|enginepart|发动机配件)/.test(label)) return true;
+  if (product.productType === "machinery-part" && /(machinery|construction|机械配件|工程机械)/.test(label)) return true;
+  return false;
+}
+
+function buildSeriesMenu() {
+  const holder = document.getElementById("series-menu-items");
+  holder.innerHTML = "";
+  homepageCategories.sort((a, b) => Number(a.sort_order || 9999) - Number(b.sort_order || 9999));
+  homepageCategories.forEach(category => {
+    const button = document.createElement("button");
+    button.type = "button";
+    button.textContent = category.name || category.slug || "Product Series";
+    button.addEventListener("click", () => {
+      selectedHomepageCategory = category;
+      searchInput.value = "";
+      categoryFilter.value = "";
+      brandFilter.value = "";
+      document.getElementById("series-dropdown").classList.remove("show");
+      document.getElementById("products-menu-button").setAttribute("aria-expanded", "false");
+      renderProducts();
+    });
+    holder.appendChild(button);
+  });
+  if (!homepageCategories.length) holder.textContent = "Homepage categories unavailable";
 }
 
 function createCard(product) {
@@ -565,14 +638,18 @@ function renderProducts() {
       !selectedBrand ||
       getBrand(product) === selectedBrand;
 
-    return matchesSearch && matchesCategory && matchesBrand;
+    const matchesSeries =
+      !selectedHomepageCategory ||
+      matchesHomepageSeries(product, selectedHomepageCategory);
+
+    return matchesSearch && matchesCategory && matchesBrand && matchesSeries;
   });
 
   list.innerHTML = "";
 
   resultInfo.textContent =
-    "Showing " + filtered.length + " of " +
-    allProducts.length + " products";
+    (selectedHomepageCategory ? selectedHomepageCategory.name + " — " : "") +
+    "Showing " + filtered.length + " of " + allProducts.length + " products";
 
   if (filtered.length === 0) {
     list.innerHTML =
@@ -641,6 +718,43 @@ async function loadAllProducts() {
   populateFilters();
   renderProducts();
 }
+
+
+const productsMenuButton = document.getElementById("products-menu-button");
+const seriesDropdown = document.getElementById("series-dropdown");
+
+productsMenuButton.addEventListener("click", () => {
+  const opened = seriesDropdown.classList.toggle("show");
+  productsMenuButton.setAttribute("aria-expanded", String(opened));
+});
+
+document.getElementById("show-all-products").addEventListener("click", () => {
+  selectedHomepageCategory = null;
+  searchInput.value = "";
+  categoryFilter.value = "";
+  brandFilter.value = "";
+  seriesDropdown.classList.remove("show");
+  productsMenuButton.setAttribute("aria-expanded", "false");
+  renderProducts();
+});
+
+document.addEventListener("click", event => {
+  if (!event.target.closest(".products-menu")) {
+    seriesDropdown.classList.remove("show");
+    productsMenuButton.setAttribute("aria-expanded", "false");
+  }
+});
+
+fetch("/homepage-categories-index.json")
+  .then(response => response.ok ? response.json() : [])
+  .then(categories => {
+    homepageCategories = Array.isArray(categories) ? categories : [];
+    buildSeriesMenu();
+  })
+  .catch(error => {
+    console.warn("Could not load homepage categories:", error);
+    buildSeriesMenu();
+  });
 
 searchInput.addEventListener("input", renderProducts);
 categoryFilter.addEventListener("change", renderProducts);
