@@ -1,0 +1,15 @@
+{
+  "name": "1380000011 Original Turbocharger for Haima S5/M6/Freema 1.5T N01G1031100A",
+  "brand": "brands/other-turbocharger-brands.json",
+  "category": "categories/turbocharger.json",
+  "model": "VT01",
+  "oem": "1380000011",
+  "image": "/media/微信图片_2026-12-23_153406_633.jpg",
+  "images": [
+    "/media/微信图片_2026-12-23_153411_194.jpg",
+    "/media/微信图片_2026-12-23_153414_786.jpg",
+    "/media/微信图片_2026-12-23_153418_202.jpg",
+    "/media/微信图片_2026-12-23_153421_843.jpg"
+  ],
+  "description": "# VT01 1380000011 N01G1031100A 7121610624 VT01 Turbo  \nSaywon No.: SW-1688\nN01G1031100A  8092410158\n**Turbo Model:VT01**\n\nOEM/Part No.:1380000011,N01G1031100A,7121610624,VT01\n\nEngine:M6\n\n**Displacement:1.5L**\n\n**Power:120KW**"
+}
