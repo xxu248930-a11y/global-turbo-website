@@ -1771,6 +1771,23 @@
     "description": "3778529,3778528,3778429"
   },
   {
+    "name": "Genuine HOLSET Turbocharger 3785403 612600118895 for Cummins H40W Engines",
+    "brand": "brands/holset.json",
+    "category": "categories/turbocharger.json",
+    "model": "HX40W ",
+    "oem": "3785406",
+    "image": "/media/微信图片_2026-12-23_104012_069.jpg",
+    "images": [
+      "/media/微信图片_2026-12-23_104023_285.jpg",
+      "/media/微信图片_2026-12-23_104027_045.jpg",
+      "/media/微信图片_2026-12-23_104030_301.jpg",
+      "/media/微信图片_2026-12-23_104035_630.jpg",
+      "/media/微信图片_2026-12-23_104040_606.jpg",
+      "/media/微信图片_2026-12-23_104044_349.jpg"
+    ],
+    "description": "3785406 3785407 612600118932、3785403、2839652、612600118895  \nPart Number: 4044588OEM Number: 4046500, 4048543, 4051145, 4051156, 4051224, 4051433,612600118892,612600118895,612600118912,612600118936,612601110956,C612600110008\n\nTurbo Model: HX40W\n\nEngine: WD615.50\n\nPower: 300-500 HP (Gasoline Engine), 250-350 HP (Diesel Engine)Displacement: 2.5-4L (Gasoline Engine), 4-6L (Diesel Engine)Engine Manufacturer: Weichai, Weifang DieselFuel: Diesel\n\nBearing:JournalCooling: OilFlange: T6\n\nApplication:\n\nHowo with Weichai, Weifang WD615.50 EngineSteyr with Weichai, Weifang WD615.50 EngineTruck with Weichai, Weifang WD615.50 EngineUniversal for 2.5-4L Gasoline Engine, 4-6L Diesel Engine"
+  },
+  {
     "name": "Genuine Holset Turbocharger for Foton Cummins ISF3.8 (China V Emission Standard) – Model HE200WG (Part Nos. 3795264, 3795265)",
     "brand": "brands/holset.json",
     "category": "categories/turbocharger.json",
