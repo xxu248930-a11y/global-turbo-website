@@ -1,0 +1,16 @@
+{
+  "name": "57399880005 BORG WARNER TURBOCHARGER GWM 2.0L",
+  "brand": "brands/borgwarner.json",
+  "category": "categories/turbocharger.json",
+  "model": "KP39",
+  "oem": "57399880005",
+  "image": "/media/微信图片_2026-12-23_143621_447.jpg",
+  "images": [
+    "/media/微信图片_2026-12-23_143632_343.jpg",
+    "/media/微信图片_2026-12-23_143635_535.jpg",
+    "/media/微信图片_2026-12-23_143640_887.jpg",
+    "/media/微信图片_2026-12-23_143644_111.jpg",
+    "/media/微信图片_2026-12-23_143647_327.jpg"
+  ],
+  "description": "Part No:57399880005\n\nAlternate part no: 57399700005\n\nOEM Part no: 1118100XED95  \nAC90082118200099"
+}
