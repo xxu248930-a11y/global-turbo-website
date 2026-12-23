@@ -106,6 +106,25 @@
     "description": "Jiangxi Isuzu (China VI Emission Standard)\n\n1148800094-1-LS\n\n1118300KFA\n\n1152800077-1-LS\n\nMN16K682-MA"
   },
   {
+    "name": "12639880163 Dongfeng Longqing E4600 Turbocharger",
+    "brand": "brands/borgwarner.json",
+    "category": "categories/turbocharger.json",
+    "model": "BV63",
+    "oem": "12639880163",
+    "image": "/media/微信图片_2026-12-23_110430_408.jpg",
+    "images": [
+      "/media/微信图片_2026-12-23_110440_657.jpg",
+      "/media/微信图片_2026-12-23_110444_824.jpg",
+      "/media/微信图片_2026-12-23_110448_680.jpg",
+      "/media/微信图片_2026-12-23_110452_384.jpg",
+      "/media/微信图片_2026-12-23_110455_944.jpg",
+      "/media/微信图片_2026-12-23_110500_872.jpg",
+      "/media/微信图片_2026-12-23_110509_360.jpg",
+      "/media/微信图片_2026-12-23_110512_535.jpg"
+    ],
+    "description": "New BV63 Turbo For Cummins 600P Engine 12639700163 1118010-E4600 Turbocharger\n\nModel :BV63\n\nPart Number:12639700163, 12639880163, 12639900163, 1118010-E4600, 1118010E4600\n\nEngine : Dongfeng Cummins Engine\n\nElectronic Actuator : 59001107728\n\nApplication:\n\nDongfeng 600P EngineDongfeng Cummins EngineDongfeng Longqing DDi75 EngineDongfeng Longqing Cummins Engine"
+  },
+  {
     "name": "13879880233 1000993537 For use with crypto-mining graphics cards",
     "brand": "brands/borgwarner.json",
     "category": "categories/turbocharger.json",
