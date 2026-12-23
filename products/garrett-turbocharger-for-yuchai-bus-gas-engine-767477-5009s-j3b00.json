@@ -1,0 +1,16 @@
+{
+  "name": "Garrett turbocharger for Yuchai bus gas engine 767477-5009S J3B00",
+  "brand": "brands/garrett.json",
+  "category": "categories/turbocharger.json",
+  "model": "J3B00",
+  "oem": "767477-5009S",
+  "image": "/media/微信图片_2026-12-23_105848_638.jpg",
+  "images": [
+    "/media/微信图片_2026-12-23_105858_790.jpg",
+    "/media/微信图片_2026-12-23_105902_246.jpg",
+    "/media/微信图片_2026-12-23_105909_646.jpg",
+    "/media/微信图片_2026-12-23_105913_119.jpg",
+    "/media/微信图片_2026-12-23_105916_462.jpg"
+  ],
+  "description": "767477-5009S  \nJ3B00  \nAJ0046S  \nTBPS"
+}
