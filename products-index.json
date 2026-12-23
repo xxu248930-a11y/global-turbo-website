@@ -1019,6 +1019,21 @@
     "description": "852193-5002S\n\nH0001S\n\nNGT1444"
   },
   {
+    "name": "853472-0008 E4T15C Chery 1.5 Turbocharger",
+    "brand": "brands/garrett.json",
+    "category": "categories/turbocharger.json",
+    "model": "E4T15C",
+    "oem": "853472-0008",
+    "image": "/media/微信图片_2026-12-23_102405_989.jpg",
+    "images": [
+      "/media/微信图片_2026-12-23_102416_861.jpg",
+      "/media/微信图片_2026-12-23_102420_830.jpg",
+      "/media/微信图片_2026-12-23_102430_454.jpg",
+      "/media/微信图片_2026-12-23_102434_142.jpg"
+    ],
+    "description": "Turbocharger for Chery 1.5T (China VI Emission Standard) Engine\n\nModel: NGT13Z\n\nPart Numbers: 853472-0006\n\n                      853472-0008\n\nCompatible Engine: E4T15C-1118010\n\nApplicable Vehicle Models: Chery Tiggo, Arrizo, and Qoros (equipped with 1.5T engines)"
+  },
+  {
     "name": "854800-5001W TURBOCHARGER GTB1749V FORD RANGER 2.2L, MAZDA BT50 2.2L, FORD TRANSIT VAN2.2L",
     "brand": "brands/garrett.json",
     "category": "categories/turbocharger.json",
