@@ -1,0 +1,15 @@
+{
+  "name": "Iveco 3.0 840513-5002S Turbocharger",
+  "brand": "brands/garrett.json",
+  "category": "categories/turbocharger.json",
+  "model": "GTB2056VL",
+  "oem": "840513-5002S",
+  "image": "/media/微信图片_2026-12-23_144229_409.jpg",
+  "images": [
+    "/media/微信图片_2026-12-23_144241_473.jpg",
+    "/media/微信图片_2026-12-23_144244_594.jpg",
+    "/media/微信图片_2026-12-23_144250_417.jpg",
+    "/media/微信图片_2026-12-23_144254_041.jpg"
+  ],
+  "description": "## 840513-0001 (5801921269) - Turbocharger GTB2056VL\n\nBrand: Garrett\n\nModel: GT20 - GTB2056VL\n\nGarrett Reference: 840513-0001\n\nOEM Numbers: 5801921269\n\n### 840513-0001 - Alternative numbers\n\nGHT (Garrett turbo number): 840513-0001\n\nGHT (Garrett turbo number): 840513-5001S\n\nGHT (Garrett turbo number): 840513-5002S\n\n### 840513-0001 - Technologies and actuation\n\nActuation type: Pneumatic (Pneumatic actuator), Vacuum (Vacuum actuator), APS (Pneumatic actuator with position sensor)\n\nTurbocharger technology: VGT (Variable Geometry (VFT, VG, VGS, VGT, VNT, VTG) Turbocharger)"
+}
