@@ -1385,6 +1385,22 @@
     "description": "908839-0002 8489626  \nB48TU2\n\n916013\n\n891862\n\n932528\n\n919332\n\n918696\n\n918289\n\n908839\n\n11658489622"
   },
   {
+    "name": "BorgWarner K27.2Turbo Liebherr EarthMover D934 7.01L Diesel53279880024",
+    "brand": "brands/borgwarner.json",
+    "category": "categories/turbocharger.json",
+    "model": "K27",
+    "oem": "53279880024",
+    "image": "/media/微信图片_2026-12-23_150355_231.jpg",
+    "images": [
+      "/media/微信图片_2026-12-23_150404_793.jpg",
+      "/media/微信图片_2026-12-23_150408_073.jpg",
+      "/media/微信图片_2026-12-23_150417_488.jpg",
+      "/media/微信图片_2026-12-23_150421_127.jpg",
+      "/media/微信图片_2026-12-23_150425_359.jpg"
+    ],
+    "description": "Part Number: 53279880024\n\nInterchangeable Number: 5327 988 0024, 5327-988-0024, 53279700024,\n\n5327 970 0024,5327-970-0024\n\nOEM Number: 11393211\n\nTurbo Model: K27.2, K27.2-2871OXCKB12.20RNHTD\n\nManufacturer: BorgWarner - 3K - Schwitzer, BWTS DE\n\nYear: 2016-04\n\nEngine: D934\n\nDisplacement: 7.01L\n\nFuel: Diesel\n\nPower: 150 kW/204 HP\n\nSpeed:2200 RPM\n\nAngle a (Compressor Housing):280°\n\nAngle B (Turbine Housing): 180°\n\nCHRA: 53277100186\n\nApplication:\n\n2016-04 Liebherr Earth Mover with D934 Engine"
+  },
+  {
     "name": "BorgWarner Model：B3G 13839880150 1000578628 for Weichai WP13 500PS",
     "brand": "brands/borgwarner.json",
     "category": "categories/turbocharger.json",
