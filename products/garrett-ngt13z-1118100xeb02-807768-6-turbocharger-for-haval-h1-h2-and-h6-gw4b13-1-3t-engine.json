@@ -1,0 +1,15 @@
+{
+  "name": "GARRETT NGT13Z 1118100XEB02 807768-6 Turbocharger for Haval H1, H2, and H6 (GW4B13 1.3T engine)",
+  "brand": "brands/garrett.json",
+  "category": "categories/turbocharger.json",
+  "model": "NCT13Z",
+  "oem": "807768-0006",
+  "image": "/media/微信图片_2026-12-23_143938_498.jpg",
+  "images": [
+    "/media/微信图片_2026-12-23_143948_962.jpg",
+    "/media/微信图片_2026-12-23_143952_296.jpg",
+    "/media/微信图片_2026-12-23_144002_433.jpg",
+    "/media/微信图片_2026-12-23_144005_416.jpg"
+  ],
+  "description": "1118100XEB02  \n807768-0006  \n1118100XEB02"
+}
