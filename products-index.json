@@ -2945,6 +2945,23 @@
     "description": "Sinotruk MAN MC07 (China VI Emission Standard)\n\n11589880057\n\n082V09100-7725  \n260601015700\n\n1014011268\n\n1531001212\n\nGenuine Weifu-Intermech Turbocharger"
   },
   {
+    "name": "Sinotruk-MAN (National VI Emission Standard) 082V09100-7601 5605530 5605529 Genuine Holset Turbocharger",
+    "brand": "brands/garrett.json",
+    "category": "categories/turbocharger.json",
+    "model": "HE300WG",
+    "oem": "5605530",
+    "image": "/media/微信图片_2026-12-23_144902_533.jpg",
+    "images": [
+      "/media/微信图片_2026-12-23_144917_502.jpg",
+      "/media/微信图片_2026-12-23_144921_160.jpg",
+      "/media/微信图片_2026-12-23_144926_354.jpg",
+      "/media/微信图片_2026-12-23_144929_784.jpg",
+      "/media/微信图片_2026-12-23_144933_257.jpg",
+      "/media/微信图片_2026-12-23_144936_968.jpg"
+    ],
+    "description": "# HE300WG turbo 5605529 5605530 082V09100-7601 5605529 5605530 HE300WG turbocompressore per camion pesanti uomo parti di macchine  \n5605530  \n5605529   \n7601"
+  },
+  {
     "name": "Sinotruk-MAN (one unit) 5548426 5548427 202V08200-7272",
     "brand": "brands/holset.json",
     "category": "categories/turbocharger.json",
