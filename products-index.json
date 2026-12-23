@@ -2094,6 +2094,21 @@
     "description": "3797517  \n5356830"
   },
   {
+    "name": "Holset / Cummins Turbocharger 5453909 5549184    HE300VG",
+    "brand": "brands/holset.json",
+    "category": "categories/turbocharger.json",
+    "model": "HE300VG",
+    "oem": "5453909",
+    "image": "/media/微信图片_2026-12-23_152950_298.jpg",
+    "images": [
+      "/media/微信图片_2026-12-23_153008_257.jpg",
+      "/media/微信图片_2026-12-23_153011_610.jpg",
+      "/media/微信图片_2026-12-23_153015_162.jpg",
+      "/media/微信图片_2026-12-23_153018_369.jpg"
+    ],
+    "description": "The Cummins Turbocharger Kit 4352378 5453909 is used\n\nprimarily on Tier 4 Interim Construction 6.7 liter ISB/QSB  \n​HE300VG   5328073/5452856  \nHE300VG   5328073/5453909\n\nengines.\n\nOriginal Equipment Manufacturer: Cummins Holset\n\nInterchange Part Numbers: 3793764 2840857 3793761\n\n3768682 3768637 2842929 3794574 2881933 2881933NX\n\n4352378 4352378RX"
+  },
+  {
     "name": "Holset-equipped Cummins QSM15, 620 hp, for mining applications HE600WG 6436126 6436128",
     "brand": "brands/holset.json",
     "category": "categories/turbocharger.json",
