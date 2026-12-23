@@ -2687,6 +2687,22 @@
     "description": "5409403810001"
   },
   {
+    "name": "Quanchai Q23 (China VI emission standard) 5408703810011",
+    "brand": "brands/other-turbocharger-brands.json",
+    "category": "categories/turbocharger.json",
+    "model": "JP48",
+    "oem": "5408703810011",
+    "image": "/media/微信图片_2026-12-23_111352_625.jpg",
+    "images": [
+      "/media/微信图片_2026-12-23_111405_679.jpg",
+      "/media/微信图片_2026-12-23_111409_443.jpg",
+      "/media/微信图片_2026-12-23_111416_415.jpg",
+      "/media/微信图片_2026-12-23_111419_564.jpg",
+      "/media/微信图片_2026-12-23_111424_079.jpg"
+    ],
+    "description": "5408703810011 Quanchai Q23 (China VI emission standard)\n\n5408703810016"
+  },
+  {
     "name": "RPMLT Turbocharger A4710904580 A4710907280 A4710907180 for Detroit Diesel DD13 DD15 Engines",
     "brand": "brands/other-turbocharger-brands.json",
     "category": "categories/turbocharger.json",
