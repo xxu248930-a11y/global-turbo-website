@@ -1704,6 +1704,21 @@
     ]
   },
   {
+    "name": "F2GE-9G438-BC Turbo 53039700416 For Ford Escape Fusion Edge, Lincoln MKC MKZ 2.0 EcoBoost",
+    "brand": "brands/borgwarner.json",
+    "category": "categories/turbocharger.json",
+    "model": "GT2RA",
+    "oem": "F2GE-9G438-BC",
+    "image": "/media/微信图片_2026-12-23_154136_522.jpg",
+    "images": [
+      "/media/微信图片_2026-12-23_154147_090.jpg",
+      "/media/微信图片_2026-12-23_154151_794.jpg",
+      "/media/微信图片_2026-12-23_154155_082.jpg",
+      "/media/微信图片_2026-12-23_154158_266.jpg"
+    ],
+    "description": "**Ford OE / Cross-Reference Numbers:**\n\n- **F2GE-9G438-BC** / F2GE9G438BC\n- F2GE-9G438-BB / F2GE9G438BB\n- F2GE-9G438-BA / F2GE9G438BA\n- F2GE-9G438-BD / F2GE9G438BD\n- F2GZ-6K682-A / F2GZ6K682A\n- **F2GZ-6K682-C / F2GZ6K682C**\n\n**K03 Turbocharger Part Numbers:**\n\n- **53039700416** / 5303-970-0416\n- **53039880416** / 5303-988-0416\n- 53039700392 / 5303-970-0392\n- 53039880392 / 5303-988-0392\n- 53039700570 / 5303-970-0570\n- 53039880570 / 5303-988-0570\n\n**Engine &amp; Vehicle Fitment**\n\nThis **aftermarket turbocharger** is designed for applicable Ford and Lincoln vehicles equipped with the **2.0L EcoBoost engine**, providing an OE-style replacement solution for turbochargers referenced by **F2GZ-6K682-C, F2GE-9G438-BC**, and related part numbers.\n\n- **Engine:** Ford 2.0L EcoBoost\n- **Displacement:** 2.0L / 1999cc\n- **Turbo Model:** K03\n\n**Compatible Ford Vehicles:**\n\n- **2015–2018 Ford Edge** 2.0L EcoBoost\n- **2017–2019 Ford Escape** 2.0L EcoBoost\n- **2017–2020 Ford Fusion** 2.0L EcoBoost\n\n**Compatible Lincoln Vehicles:**\n\n- **2016–2019 Lincoln MKC** 2.0L EcoBoost\n- **2016–2020 Lincoln MKZ** 2.0L EcoBoost"
+  },
+  {
     "name": "FAW DEUTZ (China VI) 5604000/5603999 1118010A36FY/A Genuine Holset Turbocharger",
     "brand": "brands/holset.json",
     "category": "categories/turbocharger.json",
