@@ -1747,6 +1747,21 @@
     "description": "**P/N**  \n003-0342\n\n**Item Name**  \nGenuine New Turbocharger Garrett MGT1344VZ VW EA211 1.4 TSI 931622-1\n\n**Product Situation**  \nBrand new\n\n**Turbo Part Number**  \n925997-0001, 908961-0002\n\n**OE Number**  \n05E145703A, 05E145702F\n\n**Application**  \nAll New Volkswagen Models with EA211 1.5T Engine / Golf 1.5T"
   },
   {
+    "name": "GARRETT NGT13Z 1118100XEB02 807768-6 Turbocharger for Haval H1, H2, and H6 (GW4B13 1.3T engine)",
+    "brand": "brands/garrett.json",
+    "category": "categories/turbocharger.json",
+    "model": "NCT13Z",
+    "oem": "807768-0006",
+    "image": "/media/微信图片_2026-12-23_143938_498.jpg",
+    "images": [
+      "/media/微信图片_2026-12-23_143948_962.jpg",
+      "/media/微信图片_2026-12-23_143952_296.jpg",
+      "/media/微信图片_2026-12-23_144002_433.jpg",
+      "/media/微信图片_2026-12-23_144005_416.jpg"
+    ],
+    "description": "1118100XEB02  \n807768-0006  \n1118100XEB02"
+  },
+  {
     "name": "Garrett Turbocharger for SAIC-Iveco Hongyan Genlyon 460 844578-5001 5801973702 ",
     "brand": "brands/garrett.json",
     "category": "categories/turbocharger.json",
