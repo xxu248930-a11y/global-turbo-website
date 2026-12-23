@@ -1,0 +1,15 @@
+{
+  "name": "Sinotruk MAN 540 (China VI Emission Standard) 202V09100-7841 6412845 6412840 Genuine Holset Turbocharger",
+  "brand": "brands/holset.json",
+  "category": "categories/turbocharger.json",
+  "model": "HE500WG",
+  "oem": "6412845",
+  "image": "/media/微信图片_2026-12-23_111058_287.jpg",
+  "images": [
+    "/media/微信图片_2026-12-23_111108_359.jpg",
+    "/media/微信图片_2026-12-23_111113_968.jpg",
+    "/media/微信图片_2026-12-23_111118_039.jpg",
+    "/media/微信图片_2026-12-23_111122_040.jpg"
+  ],
+  "description": "6412845\n\n6412840 \n\n202V09100-7841"
+}
