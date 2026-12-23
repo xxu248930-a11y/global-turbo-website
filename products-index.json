@@ -1652,6 +1652,21 @@
     "description": "\n|  |  |\n| ------------------- | -------------------------------------------------------------------- |\n| Part Number | 798389-5005S |\n| Previous Version | 798389-0002, 798389-0003, 798389-0004, 798389-0005 |\n| OE number Isuzu | 8982609300, 8982609301, 8980964170, 8980964171, 8980964172, OK00148J |\n| Year | 2011- |\n| Description | Isuzu, JCB, Hitachi Truck |\n| CHRA | N/A |\n| Turbo Model | GTA4082KLV, GTA4082AKLNV |\n| Engine | 6HK1 |\n| Engine Manufacturer | Isuzu |\n| Displacement | 7.8L, 7800 ccm |\n| Fuel | Diesel |\n| Model | ZX350LC-5B, ZX350LCN-5B |\n| Bearing Housing | (Water Cooled) NEW IN STOCK |\n| Turbine Wheel | (Ind. 62.9 mm, Exd. 71.95 mm, 10 Blades) NEW IN STOCK |\n| Comp. Wheel | (3248-1)(Ind. 55.41 mm, Exd. 81.9 mm, 7+7 Blades, Superback) |\n| Back plate | (SB00240J) NEW IN STOCK |\n| Heat shield Number | NEW IN STOCK |\n| Repair Kit | NEW IN STOCK |\n| Actuator | 812905-0026 (A4942-057)(24 V) |\n| Condition | Rebuilt |\n| Manufacturer | Honeywell-Garrett |\n\n## **Applications**\n\n**2011- Isuzu, JCB, Hitachi Truck with 6HK1 Engine**"
   },
   {
+    "name": "Garrett MGT1344VZ VW EA211 1.4 TSI 908961-0002 Turbocharger",
+    "brand": "brands/garrett.json",
+    "category": "categories/turbocharger.json",
+    "model": "MGT1344VZ",
+    "oem": "908961-0002",
+    "image": "/media/微信图片_2026-12-23_101136_965.jpg",
+    "images": [
+      "/media/微信图片_2026-12-23_101153_293.jpg",
+      "/media/微信图片_2026-12-23_101156_462.jpg",
+      "/media/微信图片_2026-12-23_101159_501.jpg",
+      "/media/微信图片_2026-12-23_101202_813.jpg"
+    ],
+    "description": "**P/N**  \n003-0342\n\n**Item Name**  \nGenuine New Turbocharger Garrett MGT1344VZ VW EA211 1.4 TSI 931622-1\n\n**Product Situation**  \nBrand new\n\n**Turbo Part Number**  \n925997-0001, 908961-0002\n\n**OE Number**  \n05E145703A, 05E145702F\n\n**Application**  \nAll New Volkswagen Models with EA211 1.5T Engine / Golf 1.5T"
+  },
+  {
     "name": "Garrett Turbocharger for SAIC-Iveco Hongyan Genlyon 460 844578-5001 5801973702 ",
     "brand": "brands/garrett.json",
     "category": "categories/turbocharger.json",
