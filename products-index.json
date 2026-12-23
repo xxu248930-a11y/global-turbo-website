@@ -75,6 +75,20 @@
     "description": "  \nThis turbocharger is compatible with the following vehicle model:\n\nKia Ceed III 1.4 T-GDI, 187 hp (140 kW), 2018 model\n\nTurbocharger part number:28231-03050  \n28231-03200  \n510434372340  \n28231-03200 03050"
   },
   {
+    "name": "1118100XEC36 Turbocharger for Great Wall VV7, VV5, and H6 (2nd Generation) 2.0T models,",
+    "brand": "brands/other-turbocharger-brands.json",
+    "category": "categories/turbocharger.json",
+    "model": "XEC36",
+    "oem": "1118100XEC36 ",
+    "image": "/media/微信图片_2026-12-23_103234_356.jpg",
+    "images": [
+      "/media/微信图片_2026-12-23_103244_734.jpg",
+      "/media/微信图片_2026-12-23_103249_325.jpg",
+      "/media/微信图片_2026-12-23_103252_669.jpg"
+    ],
+    "description": "Great Wall New Model XEG09\n\n1118100XED15 Haval H6 2.0\n\n1118100XED12 Great Wall H5 2.0\n\n1118100AED12 Haval H5 2.0\n\n1118100E03-c1 Great Wall Pickup 2.8\n\n1118100AEN01 Big Dog (Dargo) / Tank 300\n\n1118100BEN01 VV7\n\n1118100XEB05 Haval H6S 1.5 (High-Output)\n\n1118100XEB63 Haval H6 1.5T\n\n1118100XEG09\n\n1118100XEZ01 Tank 500 3.0\n\n1118111XEB06 Haval 1.5 Hybrid\n\n1118300SZ Great Wall 2.5 Pickup\n\n1118300ED01 Haval H6 2.0 Diesel\n\n1118300ED01A Haval H5 2.0 Diesel\n\n1118100XEG08B Great Wall VV5 1.5T\n\n1118100XEC05 Tank 300 2.0\n\n1118300E09 Fengjun 2.5\n\n1118100E06 Fengjun 2.8\n\n1118100XEB02 Great Wall H4 1.3\n\n1118100XEb04 Great Wall Haval 1.5T\n\n1118100XEB03 Great Wall Haval 1.5T\n\n1118100XEc06 Great Wall Coupe 2.0\n\n1118100XEC36 Great Wall VV5 2.0T\n\n1118100AEC01 Haval H9 2.0 4WD\n\n1118100XEC01 Haval H8 2.0T\n\n1118100XEC42 Haval H8 2.0\n\n1118100AED09 Fengjun 2.0 European Edition\n\n1118100ED01B Haval H5 European Edition\n\n1118100XED30 Haval H6 2.0\n\n1118100XED95 Great Wall Poer (Cannon) 2.0 Diesel\n\n1118100XED61 Great Wall H8 2.0T\n\n1118100XED10 Great Wall Shanhai Poer (Cannon) 2.4T\n\n1118100XEG06B Great Wall H6 Sports Edition\n\n1118100EG01B Great Wall V80 1.5T"
+  },
+  {
     "name": "1118300KFA 1148800094-1 101401094150 Weifu Tianli OE-supplied turbocharger",
     "brand": "brands/other-turbocharger-brands.json",
     "category": "categories/turbocharger.json",
