@@ -2976,6 +2976,20 @@
     "description": "821142-0001,821142-5001  \n7004300X2  \n​7005070C2"
   },
   {
+    "name": "Turbocharger for Great Wall VV7 (New Model) 1118100BEN01",
+    "brand": "brands/other-turbocharger-brands.json",
+    "category": "categories/turbocharger.json",
+    "model": "BEN01",
+    "oem": "1118100BEN01",
+    "image": "/media/微信图片_2026-12-23_103638_317.jpg",
+    "images": [
+      "/media/微信图片_2026-12-23_103648_277.jpg",
+      "/media/微信图片_2026-12-23_103652_894.jpg",
+      "/media/微信图片_2026-12-23_103655_869.jpg"
+    ],
+    "description": "New turbocharger for Great Wall Haval VV7, compatible with 1118100BEN01 turbocharged engine controller"
+  },
+  {
     "name": "Turbocharger for Tata Daewoo trucks, compatible with Doosan DV15 engines; part numbers: 65.09100-7042 and 65.09100-7041",
     "brand": "brands/garrett.json",
     "category": "categories/turbocharger.json",
