@@ -1,0 +1,16 @@
+{
+  "name": "53279886534 TURBOCHARGER K27 MERCEDES BENZ ACTROS(ENGINE OM502LA-E3)",
+  "brand": "brands/borgwarner.json",
+  "category": "categories/turbocharger.json",
+  "model": "K27",
+  "oem": "53279886354",
+  "image": "/media/ScreenShot_2026-12-24_175414_187.png",
+  "images": [
+    "/media/微信图片_2026-12-24_175025_888.jpg",
+    "/media/微信图片_2026-12-24_175035_505.jpg",
+    "/media/微信图片_2026-12-24_175038_409.jpg",
+    "/media/微信图片_2026-12-24_175041_497.jpg",
+    "/media/微信图片_2026-12-24_175044_448.jpg"
+  ],
+  "description": "BORGWARNER Part No.: 53279886534ALTERNATE BORGWARNER PART NUMBER: 53279706534MERCEDES (OEM) PART NUMBERS : 0090968899 / 0090968999"
+}
