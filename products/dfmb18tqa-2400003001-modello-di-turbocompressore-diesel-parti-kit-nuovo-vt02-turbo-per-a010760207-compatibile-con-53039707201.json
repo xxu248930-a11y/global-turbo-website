@@ -1,0 +1,15 @@
+{
+  "name": "DFMB18TQA 2400003001 modello di turbocompressore Diesel parti Kit nuovo VT02 Turbo per A010760207 compatibile con 53039707201",
+  "brand": "brands/borgwarner.json",
+  "category": "categories/turbocharger.json",
+  "model": "K03",
+  "oem": "53039707201",
+  "image": "/media/微信图片_2026-12-24_161129_774.jpg",
+  "images": [
+    "/media/微信图片_2026-12-24_161142_415.jpg",
+    "/media/微信图片_2026-12-24_161147_008.jpg",
+    "/media/微信图片_2026-12-24_161150_071.jpg",
+    "/media/微信图片_2026-12-24_161152_950.jpg"
+  ],
+  "description": "Dongfeng Fengxing 1.8 (China VI Emission Standard)\n\nWofeng Part Number: X03004-1017071A2\n\nEngine: DFMB18TQA\n\nTurbocharger Part Number: 2400003001\n\nTurbocharger Model: VT02"
+}
