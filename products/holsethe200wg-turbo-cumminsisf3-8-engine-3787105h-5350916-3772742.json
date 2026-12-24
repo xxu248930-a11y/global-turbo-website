@@ -1,0 +1,14 @@
+{
+  "name": " HolsetHE200WG Turbo CumminsISF3.8 Engine 3787105H 5350916 3772742",
+  "brand": "brands/holset.json",
+  "category": "categories/turbocharger.json",
+  "model": "HE200WG",
+  "oem": "3787853",
+  "image": "/media/微信图片_2026-12-24_144028_894.jpg",
+  "images": [
+    "/media/微信图片_2026-12-24_144048_933.jpg",
+    "/media/微信图片_2026-12-24_144053_221.jpg",
+    "/media/微信图片_2026-12-24_144056_798.jpg"
+  ],
+  "description": "Part Number: 3772742\n\nInterchangeable Number: 3772741, 3787105H, 3796165\n\nOEM Number:4309280\n\nReplacement Number: 5350916\n\nTurbo Model: HE200WG\n\nManufacturer: Holset\n\nEngine: ISF, ISF3.8\n\nEngine Manufacturer: Cummins\n\nApplication:\n\nFoton Truck, Light Commercial Vehicle, Various with Cummins ISF, ISF3.8\n\nEngine"
+}
