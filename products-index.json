@@ -1933,6 +1933,21 @@
     "description": "Part Number: 848212-5002SInterchangeable Number: 848212-0002, 848212-5002, 736554-0015,736554-5015,736554-5015S, 759622-0005,759622-5005,759622-5005S,790032-0004,790032-5004,790032-5004S,800799-0002,800799-5002,800799-5002S,800799-0003,800799-5003,800799-\n\n5003S\n\nOEM Number: 12642314, 12642129\n\nTurbo Model: GT3788VA\n\nManufacturer: Garrett\n\nYear: 2011-\n\nEngine: Duramax LMLDisplacement: 6.6LPower: 397 HP\n\nEngine Manufacturer: DMAX\n\nSpeed:3000 RPM\n\nApplication:\n\n2011- GM, Chevrolet with Duramax LML Engine"
   },
   {
+    "name": "Gellert GT42 825875-0013 Heavy-Duty Truck Turbocharger",
+    "brand": "brands/garrett.json",
+    "category": "categories/turbocharger.json",
+    "model": "GT42",
+    "oem": " 825875-0013",
+    "image": "/media/微信图片_2026-12-24_123212_315.jpg",
+    "images": [
+      "/media/微信图片_2026-12-24_123225_203.jpg",
+      "/media/微信图片_2026-12-24_123231_691.jpg",
+      "/media/微信图片_2026-12-24_123235_091.jpg",
+      "/media/微信图片_2026-12-24_123238_827.jpg"
+    ],
+    "description": "Yuchai Natural Gas Turbocharger – Advantageous Supply  \nK4B00-1118100KS3-135  \n825875-0013  \n825875-0013"
+  },
+  {
     "name": "Genuine Garrett .94 A/R turbine housing, 895410-5005 / 848239-5004 — Weichai 0348 0581, GTA42",
     "brand": "brands/garrett.json",
     "category": "categories/turbocharger.json",
