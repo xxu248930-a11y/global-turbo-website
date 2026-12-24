@@ -1,0 +1,14 @@
+{
+  "name": "Jeep Commander 2.0T 872114-0013 4502581736",
+  "brand": "brands/garrett.json",
+  "category": "categories/turbocharger.json",
+  "model": "GT20Z",
+  "oem": "4502581736",
+  "image": "/media/微信图片_2026-12-24_145001_719.jpg",
+  "images": [
+    "/media/微信图片_2026-12-24_145015_374.jpg",
+    "/media/微信图片_2026-12-24_145021_278.jpg",
+    "/media/微信图片_2026-12-24_145035_149.jpg"
+  ],
+  "description": "Jeep Commander 2.0T\n\n872114-0013\n\n4502581736"
+}
