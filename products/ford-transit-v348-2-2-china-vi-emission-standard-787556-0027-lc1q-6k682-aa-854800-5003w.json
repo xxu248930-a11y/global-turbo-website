@@ -1,0 +1,15 @@
+{
+  "name": "Ford Transit V348 2.2 (China VI emission standard) 787556-0027 LC1Q-6K682-AA 854800-5003W",
+  "brand": "brands/garrett.json",
+  "category": "categories/turbocharger.json",
+  "model": "GT17",
+  "oem": "787556-0027",
+  "image": "/media/微信图片_2026-12-24_143349_285.jpg",
+  "images": [
+    "/media/微信图片_2026-12-24_143411_222.jpg",
+    "/media/微信图片_2026-12-24_143414_581.jpg",
+    "/media/微信图片_2026-12-24_143420_669.jpg",
+    "/media/微信图片_2026-12-24_143424_102.jpg"
+  ],
+  "description": "Ford OEM Part Numbers: FB3Q6K682MA, FB3Q6K682MB, FB3Q6K682MC, FB3Q-6K682-MA, FB3Q-6K682-MB, FB3Q-6K682-MC, 2420481\n\nTurbocharger Part Numbers / Replacement Numbers: 831157-5003S, 831157-5005S, 831157-0003, 831157-0005, 831157-0007, 889938-5003W, 889938-0003S, 889938-0003"
+}
