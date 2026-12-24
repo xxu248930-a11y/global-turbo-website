@@ -1,0 +1,15 @@
+{
+  "name": "NEW OEM Mitsubishi TD025L 4b Turbo HondaCivic CR-V AP2T L15B71.5L49373-07012",
+  "brand": "brands/mitsubishi.json",
+  "category": "categories/turbocharger.json",
+  "model": " TD025",
+  "oem": "49373-07012",
+  "image": "/media/微信图片_2026-12-24_100802_372.jpg",
+  "images": [
+    "/media/微信图片_2026-12-24_100812_426.jpg",
+    "/media/微信图片_2026-12-24_100815_800.jpg",
+    "/media/微信图片_2026-12-24_100821_464.jpg",
+    "/media/微信图片_2026-12-24_100824_579.jpg"
+  ],
+  "description": "Part Number: 49373-07012Interchangeable Number: 4937307012, 49373-07011, 4937307011,49373-07013,4937307013,49373-07015,4937307015,49373-07100,4937307100,49373-07101,4937307101,49373-07102,493730710249373-07103,4937307103OEM Number: 18900-5AA-A010-M3, 189005AAA010M3, 18900-5AA-A011-M3, 189005AAA011M3, 18900-5AA-A012-M3, 189005AAA012M3,18900-5AF-H010-M3, 189005AFH010M3, 18900-5AM-A010-M3,189005AMA010M3, 18900-5MY-H010-M3, 189005MYH010M3, 18900-5PA-A01, 189005PAA01, 18900-5PA-A010-M3, 189005PAA010M3Turbo Model: TD025L4b, TD025L4b-03\\*11HF1T-5.1Manufacturer: Mitsubishi Heavy Industries - MHI\n\nYear: 2016-21\n\nEngine: AP2T, L15B7, VTECDisplacement: 1.5L\n\nFuel:Gas\n\nActuator:49373-19100/49373-19101\n\nCHRA:49373-09511\n\nBearing Housing: 49373-20500\n\nCompressor Housing: 49331-55500/49331-55501\n\nCooling: Water\n\nTurbine Housing: 49373-16690/49373-16610\n\nNOTE: Wastegated.\n\nApplication:\n\n2016-21 Honda Civic, CR-V with L15B7 EngineHonda Civic, CR-V with VTEC Engine\n\nHonda 2HX, 2LX, 2SV, 2TW, XSVA with AP2T Engine"
+}
