@@ -1,0 +1,14 @@
+{
+  "name": "Garrett GT2556STurbo Perkins T4.40 1104DCAT C4.4 Acert 4.4L 711736-502S",
+  "brand": "brands/garrett.json",
+  "category": "categories/turbocharger.json",
+  "model": "GT2556S",
+  "oem": "711736-5002S ",
+  "image": "/media/微信图片_2026-12-24_153918_032.jpg",
+  "images": [
+    "/media/微信图片_2026-12-24_153929_438.jpg",
+    "/media/微信图片_2026-12-24_153934_710.jpg",
+    "/media/微信图片_2026-12-24_153938_049.jpg"
+  ],
+  "description": "Part Number: 711736-5003\n\nInterchangeable Number: 711736-0003, 711736-5003S, 711736-5003W\n\nOEM Number: 2674A202, 317-2508, 3172508\n\nTurbo Model: GT2556S\n\nManufacturer: Honeywell-Garrett\n\nYear:2003-\n\nEngine: 1104D, C4.4 Acert, T4.40, Vista 4 EPA Tier 2\n\nDisplacement: 4.4L, 4400 ccm, 4 Cylinders\n\nEmission Standard: EPA Tier 2\n\nFuel: Diesel\n\nPower:99 kW/133 HP\n\nSpeed: 2200 RPM  \nApplication:\n\n2003- Perkins Various with T4.40, Vista 4 EPA Tier 2 Engine2006- Caterpillar Construction, Various with C4.4 Acert Engine\n\n2006- Perkins Various with 1104D Engine"
+}
