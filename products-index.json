@@ -2681,6 +2681,21 @@
     "description": "49185-04020\n\n​TE06H-16M"
   },
   {
+    "name": "NEW B01 Turbo forHyundai Eleantra VelosterTucson 1.6L 28231-2B760 16399980016",
+    "brand": "brands/borgwarner.json",
+    "category": "categories/turbocharger.json",
+    "model": "B01",
+    "oem": "28231-2B760",
+    "image": "/media/微信图片_2026-12-24_103353_411.jpg",
+    "images": [
+      "/media/微信图片_2026-12-24_103407_267.jpg",
+      "/media/微信图片_2026-12-24_103412_692.jpg",
+      "/media/微信图片_2026-12-24_103415_962.jpg",
+      "/media/微信图片_2026-12-24_103419_156.jpg"
+    ],
+    "description": "Part Number: 16399980016\n\nInterchangeable Number: 1639 998 0016, 1639-998-0016, 16399700016,\n\n1639 970 0016,1639-970-0016,16399880016, 1639 988 0016, 1639-988-\n\n0016\n\nOEM Number: 28231-2B760, 282312B760\n\nSerial Number: 19 214 0002 KD\n\nTurbo Model: B01\n\nYear: 2012-\n\nEngine: DOHC VVT G4FJ, Gamma\n\nDisplacement: 1.6L\n\nFuel:Gas\n\nActuator:39400-2B260(59001107318,191300036B)\n\nNOTE: Wastegated. Water cooled bearing housing, electric actuator.\n\nApplication:\n\n2012- Hyundai Veloster SR\n\n2015- Hyundai Highlander, Elite\n\n2015- Hyundai Tucson, Tucson Active, ix35 with 1.6L DOHC VVT G4FJ\n\nEngine\n\n2016- Hyundai Elantra SR, Sport\n\n2017- Hyundai Kona Elite, Active, Go, Highlander\n\n2017- Hyundai i30 SR, N Line\n\nTurboTurbos Part Number: TP07-0190-32"
+  },
+  {
     "name": "NEW OEM Mitsubishi TD025L 4b Turbo HondaCivic CR-V AP2T L15B71.5L49373-07012",
     "brand": "brands/mitsubishi.json",
     "category": "categories/turbocharger.json",
