@@ -1777,6 +1777,21 @@
     "description": "856061-5001S  \nGT25 G1C00-1118100-135 856061-5001S\n\nG1C00"
   },
   {
+    "name": "Garrett GTB2060VKLR TurboMercedes-Benz BlueTecOM642 3.0L802774-5005",
+    "brand": "brands/garrett.json",
+    "category": "categories/turbocharger.json",
+    "model": "GTB2060VKLR",
+    "oem": " 802774-5008 ",
+    "image": "/media/微信图片_2026-12-24_102012_514.jpg",
+    "images": [
+      "/media/微信图片_2026-12-24_102025_801.jpg",
+      "/media/微信图片_2026-12-24_102028_785.jpg",
+      "/media/微信图片_2026-12-24_102032_082.jpg",
+      "/media/微信图片_2026-12-24_102034_949.jpg"
+    ],
+    "description": "Part Number: 802774-5005\n\nInterchangeable Number: 802774-0005, 802774-5005S, 802774-0004,\n\n802774-5004,802774-5004S,802774-0006,802774-5006,802774-\n\n5006S,802774-0007,802774-5007,802774-5007S,802774-0008,\n\n802774-5008,802774-5008S\n\nOEM Number: 6420901086, 642090108680, 6420901186, 642090118680,\n\n6420901386,642090138660,642090138680,642090138688,\n\n6420901686,642090168680,6420909380,642090938080,\n\n6420909380806 A6420901186,A6420901686\n\nTurbo Model: GTB2060VKLR\n\nManufacturer: Honeywell-Garrett\n\nYear: 2011-16\n\nEngine: 642826, 642838,642838 Euro V, 642850, 642852, 642853,\n\n642854,642858,642861,642862,642867,642868,OM642 LS Euro 5,\n\nOM642LS Euro 3, OM642LS\n\nEngine Manufacturer: Mercedes-Benz\n\nDisplacement: 3.0L, 3000 ccm, 6 Cylinders, 24 Valves\n\nFuel: Diesel\n\nPower: 231/249/252/255/258/261/265 HP\n\nSpeed:3400/3600/3800 RPM\n\nActuator: REA (Rotary Electronic Actuator)\n\nBack Plate: 730078-0002 (730082-0002)\n\nBearing Housing: (Water Cooled)\n\nCHRA:776102-0082 (776102-5082S)\n\nCompressor Wheel: 737689-0001 (784366-0001)(Ind. 44.5 mm, Exd. 56\n\nmm, Trim 3.75, 6+6 Blades, Super Back)\n\nTurbine Housing A/R: VNT3\n\nTurbine Wheel: (Ind. 43.1 mm, Exd. 47 mm, Trim 9.2, 9 Blades)\n\nNOTE: Right side. Dual ball bearing turbo.  \nApplication:\n\n2010- Mercedes-Benz E300 BlueTec, CDi BlueEFFICIENCY with 642850\n\nEngine642854 Engine642858 Engine\n\n2010-13 Mercedes-Benz S350 CDi BlueTec with 642862, 642868 Engine\n\n2010-16 Mercedes-Benz GL350 CDi (X164) with OM642LS Euro 5 Engine\n\n2011- Mercedes-Benz CLS350 CDi, CDi BlueEFFICIENCY with 642853,\n\n2011- Mercedes-Benz E350 CDi BlueEFFICIENCY with 642838, 642852,\n\nEngineOM642LS Euro 5 EngineEuro 5 Engine\n\n2011- Mercedes-Benz GL350 CDi BlueEFFICIENCY with OM642LS\n\n2011- Mercedes-Benz ML350 BlueTEC Sport with OM642LS Engine\n\n2011- Mercedes-Benz S350 BlueTEC with OM642LS Engine\n\n2011-15 Mercedes-Benz ML350 BlueTec with 642826 Engine\n\n2011-16 Mercedes-Benz ML350 BlueTEC Sport (166) 4matic with\n\n2011-16 Mercedes-Benz S350 BlueTEC (W221) 4matic with OM642LS\n\n2012- Mercedes-Benz CLS350 CDi, CDi BlueEFFICIENCY with 642853,\n\n642854 Engine\n\n2012-15 Mercedes-Benz GL350 BlueTec with 642826 Engine\n\n5 Engine\n\n2012-16 Mercedes-Benz GLK350 CDi (X204) 4matic with OM642LS Euro\n\n2013- Mercedes-Benz CLS350 BlueTec with 642853, 642854 Engine\n\n2013- Mercedes-Benz E350 BlueTec with 642838, 642852, 642858\n\nEngine\n\n2013-Mercedes-Benz E350 CDi BlueTec with 642838 Engine\n\n2013-Mercedes-Benz S350 BlueTec with 642861 Engine\n\n2014- Mercedes-Benz CLS350 BlueTec with 642852, 642853, 642854\n\nEngine642867 Engine\n\n2014- Mercedes-Benz E350 BlueTec with 642838, 642852, 642858,\n\n2015- Mercedes-Benz CLS350 BlueTec with 642854 Engine\n\n2015- Mercedes-Benz GLE350 with 642826 Engine"
+  },
+  {
     "name": "Garrett (Japanese import) for Hitachi 350 excavator, Isuzu 6HK1 engine 798389-5005S 8982609301",
     "brand": "brands/garrett.json",
     "category": "categories/turbocharger.json",
