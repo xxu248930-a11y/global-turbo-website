@@ -573,6 +573,21 @@
     "description": "Model: K31\n\nBorg Warner Part No: 53319886911\n\nAlternate Part No: 53319706911\n\nPrevious Part No: 53319706906, 53319886906\n\nA0090960199\n\nMercedes Benz Part No: 0100961799, 0090960199, A0100961799,  \n\n|  |  |\n| ---------------------------- | ----------------------------------------------------------------------------- |\n| art Number | 53319886911 |\n| Previous Version | 53319886906, 53319886911 |\n| OE number | 0090960199, 0100961799, 010096179980, 009096019980,, A0090960199, A0100961799 |\n| Year | 2001-09 |\n| Description | Truck |\n| Manufacturer Part Number | 53319706911, 53319706906 |\n| CHRA | 53317100033 |\n| Turbo Model | K31-3769OOAKB20.90RCACD, K31 |\n| Engine | OM501LA-E4 |\n| Engine Manufacturer | Mercedes Benz |\n| Displacement | 11.95L, 11950 ccm |\n| KW | 350/476 |\n| RPM Max | 1800 |\n| Fuel | Diesel |\n| Angle α (compressor housing) | 54° |\n| Angle β (turbine housing) | 0° |\n| Turbine Housing AR | 20 |\n| Manufacturer | Borg Warner - 3K - Schwitzer, BWTS DE |\n\nTechnology: Wastegated"
   },
   {
+    "name": "53319887206 BORG WARNER TURBOCHARGER K31 MAN TRUCK (D2866LF25 ENGINE)",
+    "brand": "brands/borgwarner.json",
+    "category": "categories/turbocharger.json",
+    "model": "K31",
+    "oem": "53319887206 ",
+    "image": "/media/微信图片_2026-12-24_124720_892.jpg",
+    "images": [
+      "/media/微信图片_2026-12-24_124740_827.jpg",
+      "/media/微信图片_2026-12-24_124744_772.jpg",
+      "/media/微信图片_2026-12-24_124751_132.jpg",
+      "/media/微信图片_2026-12-24_124754_861.jpg"
+    ],
+    "description": "HOLSET DROP IN TURBO: 4033220H 72836327 3597285、4033283、4033283H、3597358、4033220H、2836327、4033220、53319887201、53319707201、53319887206、53319707206、53319887207、53319707207、53319707209、533319887201、40006275、609TN200111、51091007487、51091007516、51.09100-7487 51.09100-7516、10297593、51091007495、510910077516、510910077541、51091007766、51091007768、51091007820、3597285、 4033283、4033283H、(10297593)、(51091007768)、(51091007487)、(51091007541)、(51091009768)、(51091009487)、(51091009541)、 (51091007511), （51091009511），（51091007766），（51091007820），（51091007495），（51091009766），（51091007516），（51091009820），（51091009495），（51091009516）\n\nVEHICLE INFORMATION\n\nENGINE MANUFACTURER: MAN / LIEBHERR\n\n(INTERCOOLED) 53319707206 53319707201\n\nENGINE MODEL: D936 / D2866LF25/ D2876LF02/03 / D2876LF03/04"
+  },
+  {
     "name": "5410543830018 Quanchai Turbocharger",
     "brand": "brands/other-turbocharger-brands.json",
     "category": "categories/turbocharger.json",
