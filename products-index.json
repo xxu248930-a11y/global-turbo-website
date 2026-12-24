@@ -1995,6 +1995,21 @@
     "description": "Part Number: 848212-5002SInterchangeable Number: 848212-0002, 848212-5002, 736554-0015,736554-5015,736554-5015S, 759622-0005,759622-5005,759622-5005S,790032-0004,790032-5004,790032-5004S,800799-0002,800799-5002,800799-5002S,800799-0003,800799-5003,800799-\n\n5003S\n\nOEM Number: 12642314, 12642129\n\nTurbo Model: GT3788VA\n\nManufacturer: Garrett\n\nYear: 2011-\n\nEngine: Duramax LMLDisplacement: 6.6LPower: 397 HP\n\nEngine Manufacturer: DMAX\n\nSpeed:3000 RPM\n\nApplication:\n\n2011- GM, Chevrolet with Duramax LML Engine"
   },
   {
+    "name": "GarrettGTC4088V Turbo Case IHCCH Tractor Cursor 9 8.7L841805-5020",
+    "brand": "brands/garrett.json",
+    "category": "categories/turbocharger.json",
+    "model": "GTC4088V",
+    "oem": "841805-0006",
+    "image": "/media/微信图片_2026-12-24_151938_005.jpg",
+    "images": [
+      "/media/微信图片_2026-12-24_151952_639.jpg",
+      "/media/微信图片_2026-12-24_151956_149.jpg",
+      "/media/微信图片_2026-12-24_152000_940.jpg",
+      "/media/微信图片_2026-12-24_152004_995.jpg"
+    ],
+    "description": "Part Number: 841805-5020\n\nInterchangeable Number: 841805-0020, 841805-5020S, 789500-0017,\n\n789500-5017,789500-5017S,841805-0006,841805-5006,841805-\n\n5006S\n\nOEM Number: 5801621755,5802463495,5802703202\n\nTurbo Model: GTC40888BKNV, GTC4088BKNV, GTC4088V, GTC40V\n\nManufacturer:Garrett\n\nYear:2020-\n\nEngine: Cursor 9, F2CF, F2CG\n\nEngine Manufacturer: IvecoDisplacement: 8.7L, 6 Cylinders\n\nEmission Standard: Tier 3/Tier 4B/Tier 4F\n\nFuel:Diesel\n\nPower: 394/405 HP\n\nSpeed:1800/2200 RPM\n\nActuation: Electric\n\nGasket Kit:215914\n\nCHRA:838471-0011(838471-5011S)\n\nTechnology: VNT Duty Drive/Variable Nozzle Turbine (VNT)\n\nApplication:\n\n2020- Case IH Cash Crop High (CCH) Tractor with Cursor 9 Tier 4B\n\nEngine\n\nCNH Industrial Agricultural\n\nCase IH Agricultural\n\nCase IH Cash Crop High (CCH) Magnum 280, 310, 340, 380 RowTrac\n\nTractor\n\nCase IH Cash Crop High (CCH) Magnum 280, 310, 340, 380 Tractor\n\nCase IH, Ford, New Holland Agricultural with F2CF, F2CG Series Engine"
+  },
+  {
     "name": "Gellert GT42 825875-0013 Heavy-Duty Truck Turbocharger",
     "brand": "brands/garrett.json",
     "category": "categories/turbocharger.json",
