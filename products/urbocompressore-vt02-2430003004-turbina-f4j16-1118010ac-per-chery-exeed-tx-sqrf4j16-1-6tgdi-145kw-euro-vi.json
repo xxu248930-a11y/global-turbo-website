@@ -1,0 +1,15 @@
+{
+  "name": "urbocompressore VT02 2430003004 turbina F4J16-1118010AC per CHERY EXEED TX SQRF4J16 1.6TGDI 145KW Euro VI",
+  "brand": "brands/other-turbocharger-brands.json",
+  "category": "categories/turbocharger.json",
+  "model": "VT02",
+  "oem": "2430003004",
+  "image": "/media/微信图片_2026-12-24_172856_320.jpg",
+  "images": [
+    "/media/微信图片_2026-12-24_172907_592.jpg",
+    "/media/微信图片_2026-12-24_172910_960.jpg",
+    "/media/微信图片_2026-12-24_172914_311.jpg",
+    "/media/微信图片_2026-12-24_172925_207.jpg"
+  ],
+  "description": "F4J16-1118010 2430003004\n\nGenuine Original Part for Chery 1.6\n\n53039700666 5303970"
+}
