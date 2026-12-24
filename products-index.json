@@ -2288,6 +2288,22 @@
     "description": "Holset Foton China VI Turbocharger HE300WG 6512993 6513000"
   },
   {
+    "name": "Holset HE221WTurbo Truck CumminsISBe5 ISDe 4.5L DieselEngine 2839314 2839315 HE221W ",
+    "brand": "brands/holset.json",
+    "category": "categories/turbocharger.json",
+    "model": "HE221W ",
+    "oem": "2839314 ",
+    "image": "/media/微信图片_2026-12-24_144536_174.jpg",
+    "images": [
+      "/media/微信图片_2026-12-24_144549_366.jpg",
+      "/media/微信图片_2026-12-24_144554_623.jpg",
+      "/media/微信图片_2026-12-24_144557_878.jpg",
+      "/media/微信图片_2026-12-24_144600_741.jpg",
+      "/media/微信图片_2026-12-24_144603_893.jpg"
+    ],
+    "description": "Part Number: 4047745\n\nInterchangeable Number: 2839314, 2839315, 4047746H\n\nOEM Number: 4047746, 4956071\n\nTurbo Model: HE221W\n\nManufacturer: Holset\n\nEngine: ISBe5, ISDe\n\nEngine Manufacturer: Cummins\n\nDisplacement:4.5L\n\nFuel: Diesel\n\nCHRA:4043584H\n\nApplication:\n\nTruck with Cummins ISBe5, ISDe Engine"
+  },
+  {
     "name": "HOLSET HE250WG 6580034 V036256 6M5FE-T-730150 Turbocharger 5CM T3",
     "brand": "brands/holset.json",
     "category": "categories/turbocharger.json",
