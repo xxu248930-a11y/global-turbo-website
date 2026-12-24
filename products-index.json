@@ -3739,6 +3739,22 @@
     "description": "AE50-2001WY\n\n2148800113\n\n101411083050"
   },
   {
+    "name": "Xichai Power (FAW Jiefang Engine) – China VI Emission Standard 885108-5011S 1118010BL3K-2045SH Genuine Garrett Turbocharger",
+    "brand": "brands/garrett.json",
+    "category": "categories/turbocharger.json",
+    "model": "GT32",
+    "oem": "885108-5011S ",
+    "image": "/media/微信图片_2026-12-24_123725_514.jpg",
+    "images": [
+      "/media/微信图片_2026-12-24_123736_411.jpg",
+      "/media/微信图片_2026-12-24_123739_939.jpg",
+      "/media/微信图片_2026-12-24_123743_027.jpg",
+      "/media/微信图片_2026-12-24_123746_619.jpg",
+      "/media/微信图片_2026-12-24_123750_083.jpg"
+    ],
+    "description": "Xichai China VI 885108-5011 1118010BL3K-2045S"
+  },
+  {
     "name": "Xichai Turbocharger A0X-0000KY K0JP055K150",
     "brand": "brands/other-turbocharger-brands.json",
     "category": "categories/turbocharger.json",
