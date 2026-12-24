@@ -1570,6 +1570,23 @@
     "description": "Brand New GARRETT GT25 828213 G2R00-1118100-135 Turbocharger for Yuchai YC4E140N-50 4.7L Engine  \nG2R00-1118100-135,G2R00-1118100A-135 828213-5002S   \n\n828213-0002\n\n828213\n\nG2R00-1118100A-135"
   },
   {
+    "name": "Brand new, original Garrett 857679-5011S M60-083",
+    "brand": "brands/garrett.json",
+    "category": "categories/turbocharger.json",
+    "model": "GT45088S",
+    "oem": "857679-5011",
+    "image": "/media/微信图片_2026-12-24_150004_853.jpg",
+    "images": [
+      "/media/微信图片_2026-12-24_150015_535.jpg",
+      "/media/微信图片_2026-12-24_150019_506.jpg",
+      "/media/微信图片_2026-12-24_150024_480.jpg",
+      "/media/微信图片_2026-12-24_150027_605.jpg",
+      "/media/微信图片_2026-12-24_150031_283.jpg",
+      "/media/微信图片_2026-12-24_150036_430.jpg"
+    ],
+    "description": "857679-0005/1118010-M61-0B1602SH  857679-0010/1118010AM60-21608A SH 857679-0011/1118010-M60-083N SH 857714-0008MP04/1118010-M65-0000SH 1118010AM60-21608ASH   857679-0010 GT4 AT30036S"
+  },
+  {
     "name": "Brand new, original Garrett 886688-0003 turbocharger for Weichai WP3N 3L 150hp engine  1004429660",
     "brand": "brands/garrett.json",
     "category": "categories/turbocharger.json",
