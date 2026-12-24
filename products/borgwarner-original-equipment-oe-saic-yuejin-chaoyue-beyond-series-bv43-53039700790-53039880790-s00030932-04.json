@@ -1,0 +1,14 @@
+{
+  "name": "BorgWarner Original Equipment (OE) – SAIC Yuejin \"Chaoyue\" (Beyond) Series BV43 53039700790   53039880790 S00030932+04",
+  "brand": "brands/borgwarner.json",
+  "category": "categories/turbocharger.json",
+  "model": "BC43",
+  "oem": "53039880790",
+  "image": "/media/微信图片_2026-12-24_201211_882.jpg",
+  "images": [
+    "/media/微信图片_2026-12-24_201224_194.jpg",
+    "/media/微信图片_2026-12-24_201227_114.jpg",
+    "/media/微信图片_2026-12-24_201229_978.jpg"
+  ],
+  "description": "53039880790 S00030932+04"
+}
