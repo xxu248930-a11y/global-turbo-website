@@ -617,6 +617,22 @@
     "description": "Foton Cummins ISX11 (China VI)\n\n5495914\n\n5605760\n\nGenuine Holset Turbocharger"
   },
   {
+    "name": "5501053 5501054 HE200WG E4300 Holset Turbocharger",
+    "brand": "brands/holset.json",
+    "category": "categories/turbocharger.json",
+    "model": " HE200WG ",
+    "oem": "5501053",
+    "image": "/media/微信图片_2026-12-24_103939_690.jpg",
+    "images": [
+      "/media/微信图片_2026-12-24_103950_082.jpg",
+      "/media/微信图片_2026-12-24_103953_615.jpg",
+      "/media/微信图片_2026-12-24_103957_356.jpg",
+      "/media/微信图片_2026-12-24_104003_338.jpg",
+      "/media/微信图片_2026-12-24_104006_340.jpg"
+    ],
+    "description": "5501053 5501054 HE200WG 1118010-E4300"
+  },
+  {
     "name": "5501931 5501930 HX40W 1118010-696-2A1710KH Cummins Holset Turbocharger",
     "brand": "brands/holset.json",
     "category": "categories/turbocharger.json",
