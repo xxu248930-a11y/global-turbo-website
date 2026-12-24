@@ -3649,6 +3649,21 @@
     "description": "Jiangling Shunda (China V Emission Standard)\n\n822158-5016S\n\nGN1-6K682-AB\n\nGenuine Garrett Turbocharger"
   },
   {
+    "name": "Turbolader Deutz/Fendt 4.0L SCHWITZER 11539880050",
+    "brand": "brands/borgwarner.json",
+    "category": "categories/turbocharger.json",
+    "model": "S100",
+    "oem": "11539880050",
+    "image": "/media/微信图片_2026-12-24_160429_614.jpg",
+    "images": [
+      "/media/微信图片_2026-12-24_160447_863.jpg",
+      "/media/微信图片_2026-12-24_160452_318.jpg",
+      "/media/微信图片_2026-12-24_160513_079.jpg",
+      "/media/微信图片_2026-12-24_160516_550.jpg"
+    ],
+    "description": "11539880050<br>F412200090030 \n 412200090030 \n Z412200090031 \n 412200090031 \n 04259901KZ \n 03051122 \n 04259901KZ \n T914879\n 319083\n 319073 \n 1104098\n 615082 \n"
+  },
+  {
     "name": "VG1038110820 Weifu-supplied turbocharger",
     "brand": "brands/other-turbocharger-brands.json",
     "category": "categories/turbocharger.json",
