@@ -1947,6 +1947,20 @@
     "description": "3795265 3795264 HE200WG"
   },
   {
+    "name": "Genuine Turbocharger Fits Alfa Romeo 1.4T Garrett MGT1446 55269916 814999-3",
+    "brand": "brands/garrett.json",
+    "category": "categories/turbocharger.json",
+    "model": " MGT1446",
+    "oem": "55269916",
+    "image": "/media/微信图片_2026-12-24_100244_393.jpg",
+    "images": [
+      "/media/微信图片_2026-12-24_100258_305.jpg",
+      "/media/微信图片_2026-12-24_100304_097.jpg",
+      "/media/微信图片_2026-12-24_100307_737.jpg"
+    ],
+    "description": "**Item Name**  \nGenuine Jeep Compass Petrol 1.4T Garrett MGT1446 55269916 814999-0003 Turbocharger\n\n**Product Situation**  \nBrand new\n\n**Application**  \nPart number: 55269916, 799502-0001, 799502-0002, 810944-0004, 810944-0005, 810944-0006, 810944-0009, 810944-0011, 811311-0001, 811311-0002, 812812-0006, 814999-0001, 814999-0003, 814999-0004  \nOE number: 04892938AC, 04892938AD, 04892938AE, 04892938AF, 04892938AH, 55219660, 55220546, 55222266, 55228035, 55231115, 55238189, 55248413, 55250934, 55269969, 55278506, 71724486, 71724488, 71724561, 71724850, 71724851, 71795196, 71796302, 71796702, 71798105, 71798106, 71798107  \nModel: MGT14  \n2008-15 Fiat Grande Punto, Abarth 595 Esseesse 1.4T  \n2010- Alfa Romeo Giulietta / MiTo MultiAir 1.4T  \n2014- Jeep (Chrysler) Renegade 1.4T  \n2017- Jeep Compass Petrol 1.4T\n\n**Kit Includes**  \n1 x OEM Garrett turbocharger.  \nHX7G-6K682-BB, HX7G-6K682-AC, HX7G-6K682-CB, HX7G-6K682-OB, HX7G-"
+  },
+  {
     "name": "GT17 822158-5017 Turbocharger for Diesel Engines",
     "brand": "brands/garrett.json",
     "category": "categories/turbocharger.json",
