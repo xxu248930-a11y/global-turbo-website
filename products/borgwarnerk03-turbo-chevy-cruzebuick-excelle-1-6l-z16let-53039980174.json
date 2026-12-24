@@ -1,0 +1,13 @@
+{
+  "name": " BorgWarnerK03 Turbo Chevy CruzeBuick Excelle 1.6L Z16LET 53039980174",
+  "brand": "brands/borgwarner.json",
+  "category": "categories/turbocharger.json",
+  "model": "K03",
+  "oem": "53039900174",
+  "image": "/media/微信图片_2026-12-24_173925_936.jpg",
+  "images": [
+    "/media/微信图片_2026-12-24_173936_744.jpg",
+    "/media/微信图片_2026-12-24_173939_576.jpg"
+  ],
+  "description": "Part Number: 53039980174\n\nInterchangeable Number: 5303 998 0174, 5303-998-0174, 53039700174,\n\n5303 970 0174,5303-970-0174,53039880174,5303 988 0174,5303-988-\n\n0174,53039700110, 5303 970 0110,5303-970-0110,53039880110,5303\n\n9880110,5303-988-0110\n\nOEM Number: 55355617, 55574478, 5860016\n\nTurbo Model: K03,K03-2074DCB5.82KCAXK\n\nManufacturer: BorgWarner - 3K - Schwitzer\n\nYear:2005-11\n\nEngine: 1.6 Turbo, Z16LETDisplacement: 1.6L\n\nFuel: Gasoline\n\nPower:110/132/141 kW,150/180/192 HP\n\nApplication:2005-11 Chevrolet Cruze, Malibu with with 1.6L Z16LET Engine2005-11 Opel Astra, Corsa, Insignia, Meriva, Zafira with Z16LET EngineBuick Excelle, Excelle GT, Regal, Verano with 1.6 Turbo Engine"
+}
