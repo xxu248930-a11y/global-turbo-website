@@ -2504,6 +2504,19 @@
     "description": "X10003881  \nD25TCIE-120015   \nZJ35-X10003881"
   },
   {
+    "name": "Hualing Hummer 628DF1118001 5453717/HE500WG Original Holset equipment",
+    "brand": "brands/holset.json",
+    "category": "categories/turbocharger.json",
+    "model": "HE500WG",
+    "oem": "5453718",
+    "image": "/media/微信图片_2026-12-24_145625_158.jpg",
+    "images": [
+      "/media/微信图片_2026-12-24_145639_405.jpg",
+      "/media/微信图片_2026-12-24_145643_318.jpg"
+    ],
+    "description": "628DF1118001 5453717 /HE500WG \n\n5453718"
+  },
+  {
     "name": "IHI (Ishikawajima-Harima) J65 Turbocharger",
     "brand": "brands/other-turbocharger-brands.json",
     "category": "categories/turbocharger.json",
