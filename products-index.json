@@ -3020,6 +3020,21 @@
     "description": "Shangchai Natural Gas Turbocharger\n\nS00013411+01  \n240826032\n\n49134-04200\n\nTurbocharger for SAIC Hongyan Genlion (Natural Gas Models)\n\nImproved, upgraded version—guaranteed to perform well!\n\nLarge stock available for immediate delivery at competitive prices."
   },
   {
+    "name": "Shangfei Hong Paver 3769229 5801657445",
+    "brand": "brands/holset.json",
+    "category": "categories/turbocharger.json",
+    "model": "HE400FG",
+    "oem": " 3769229",
+    "image": "/media/微信图片_2026-12-24_102342_908.jpg",
+    "images": [
+      "/media/微信图片_2026-12-24_102356_248.jpg",
+      "/media/微信图片_2026-12-24_102401_458.jpg",
+      "/media/微信图片_2026-12-24_102404_490.jpg",
+      "/media/微信图片_2026-12-24_102407_321.jpg"
+    ],
+    "description": "HE400FG 5801344137  3769229  5801657445"
+  },
+  {
     "name": "Sida Diesel Engine DW59UT-152N  APJD110320 ",
     "brand": "brands/other-turbocharger-brands.json",
     "category": "categories/turbocharger.json",
