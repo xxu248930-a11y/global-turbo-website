@@ -3809,6 +3809,14 @@
     "description": "70001305  \n180700079400"
   },
   {
+    "name": "VIGJ - IHI TURBOCHARGER RHF5V ISUZU NLR/ NNR TRUCK,(ENGINE 4JJ1-TCS)EURO5 8982497442",
+    "brand": "brands/mitsubishi.json",
+    "category": "categories/turbocharger.json",
+    "oem": "8982497442",
+    "image": "/media/微信图片_2026-12-24_200426_299.jpg",
+    "description": "Numer:VIFB/VEA30023/VDA30023/VCA30023/VBA30023/VAA30023/F54VAD-S0023B / F54VADS0023B / RHF5V/8973815070/8973815072/8973815073/8973815074/8973815075/1144002597/8973815077/1K0113700 Part No:VIGJ\n\nAlternate Part No: VAA30038\n\n8980830411,8980830410\n\nOEM (Isuzu) Part No: 8980830414, 8980830413, 8980830412"
+  },
+  {
     "name": "Volvo TAD1350VE Turbocharger HE500WG 4044319",
     "brand": "brands/holset.json",
     "category": "categories/turbocharger.json",
