@@ -1,0 +1,15 @@
+{
+  "name": "Turbocompressore Saywontec per Motore Diesel GTD17V 855826-0001 per Kit Motore IVECO F1C 3.0TD Euro VI",
+  "brand": "brands/garrett.json",
+  "category": "categories/turbocharger.json",
+  "model": "GTD17V",
+  "oem": "855826-0002",
+  "image": "/media/微信图片_2026-12-24_172335_632.jpg",
+  "images": [
+    "/media/微信图片_2026-12-24_172345_823.jpg",
+    "/media/微信图片_2026-12-24_172349_359.jpg",
+    "/media/微信图片_2026-12-24_172354_768.jpg",
+    "/media/微信图片_2026-12-24_172357_638.jpg"
+  ],
+  "description": "855826-0002\n\n5802445918"
+}
