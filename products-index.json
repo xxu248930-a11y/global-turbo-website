@@ -3471,6 +3471,21 @@
     "description": "1118010J-402\n\n1118010J-802\n\nJiangyan Water-Cooled Explosion-Proof Turbocharger\n\n4-cylinder 1118010J-402\n\n6-cylinder 1118010J-802  \n1118010J-402"
   },
   {
+    "name": "Turbocharger 5408103810004 for Quanchai Engines",
+    "brand": "brands/other-turbocharger-brands.json",
+    "category": "categories/turbocharger.json",
+    "model": "JP60A",
+    "oem": "5408103810004",
+    "image": "/media/微信图片_2026-12-24_151305_737.jpg",
+    "images": [
+      "/media/微信图片_2026-12-24_151316_542.jpg",
+      "/media/微信图片_2026-12-24_151320_174.jpg",
+      "/media/微信图片_2026-12-24_151325_854.jpg",
+      "/media/微信图片_2026-12-24_151329_424.jpg"
+    ],
+    "description": "T261156876  \nTY2850  \n5408103810004"
+  },
+  {
     "name": "Turbocharger 5457189 5457195 Cummins QSG11.8 520 Turbocharger HE500WG 5457189 5457196",
     "brand": "brands/holset.json",
     "category": "categories/turbocharger.json",
