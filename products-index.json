@@ -3335,6 +3335,21 @@
     "description": "RE548734 RE548736 488318  \nRE532282  \n609636986889"
   },
   {
+    "name": "Turbocompressore GT17 822158-5016S ABY 822158-5002S WI0104S JX494/85kw GN1-6K682-AB",
+    "brand": "brands/garrett.json",
+    "category": "categories/turbocharger.json",
+    "model": "GT17",
+    "oem": "822158-5016S",
+    "image": "/media/微信图片_2026-12-24_094722_118.jpg",
+    "images": [
+      "/media/微信图片_2026-12-24_094738_647.jpg",
+      "/media/微信图片_2026-12-24_094742_990.jpg",
+      "/media/微信图片_2026-12-24_094753_071.jpg",
+      "/media/微信图片_2026-12-24_094756_975.jpg"
+    ],
+    "description": "Jiangling Shunda (China V Emission Standard)\n\n822158-5016S\n\nGN1-6K682-AB\n\nGenuine Garrett Turbocharger"
+  },
+  {
     "name": "VG1038110820 Weifu-supplied turbocharger",
     "brand": "brands/other-turbocharger-brands.json",
     "category": "categories/turbocharger.json",
