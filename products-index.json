@@ -1767,6 +1767,19 @@
     "description": "5325398 5325394 HE551W  \nNew He551W Turbo for Dongfeng Qsz13L E3 Engine 5325394 5325398 C5325398 Turbocharger"
   },
   {
+    "name": "Dongfeng Longqing DDI China VI Engine Turbocharger 875054-0022 1118010-E9501",
+    "brand": "brands/holset.json",
+    "category": "categories/turbocharger.json",
+    "oem": "875054-0022 ",
+    "image": "/media/微信图片_2026-12-24_161508_344.jpg",
+    "images": [
+      "/media/微信图片_2026-12-24_161518_216.jpg",
+      "/media/微信图片_2026-12-24_161523_815.jpg",
+      "/media/微信图片_2026-12-24_161528_255.jpg"
+    ],
+    "description": "Dongfeng Longqing DDI China VI Engine Turbocharger 1118010-E9501/875054-0022/792942-0034 1118010-E9501 875054-0022 1118010-E9501"
+  },
+  {
     "name": "Dongfeng Longqing (Dflq) China VI original turbocharger, Model: 1118010-E4600 / 12639700163",
     "brand": "brands/borgwarner.json",
     "category": "categories/turbocharger.json",
