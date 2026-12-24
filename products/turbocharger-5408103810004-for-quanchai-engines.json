@@ -1,0 +1,15 @@
+{
+  "name": "Turbocharger 5408103810004 for Quanchai Engines",
+  "brand": "brands/other-turbocharger-brands.json",
+  "category": "categories/turbocharger.json",
+  "model": "JP60A",
+  "oem": "5408103810004",
+  "image": "/media/微信图片_2026-12-24_151305_737.jpg",
+  "images": [
+    "/media/微信图片_2026-12-24_151316_542.jpg",
+    "/media/微信图片_2026-12-24_151320_174.jpg",
+    "/media/微信图片_2026-12-24_151325_854.jpg",
+    "/media/微信图片_2026-12-24_151329_424.jpg"
+  ],
+  "description": "T261156876  \nTY2850  \n5408103810004"
+}
