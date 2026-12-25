@@ -132,6 +132,19 @@ function makeProductHtml(product, brandName) {
 }
 
 export async function onRequest(context) {
+  const requestUrl = new URL(context.request.url);
+
+  // Permanently move the retired Cummins category URL to the current Cummins page.
+  if (
+    requestUrl.pathname === "/category" &&
+    requestUrl.searchParams.get("slug") === "cummins-engines"
+  ) {
+    return Response.redirect(
+      new URL("/cummins/cummins", requestUrl.origin),
+      301
+    );
+  }
+
   const response = await context.next();
   const contentType = response.headers.get("content-type") || "";
 
@@ -139,7 +152,6 @@ export async function onRequest(context) {
     return response;
   }
 
-  const requestUrl = new URL(context.request.url);
   const isProductPage =
     requestUrl.pathname === "/product-details" ||
     requestUrl.pathname === "/product-details.html" ||
