@@ -1,0 +1,14 @@
+{
+  "name": "BorgWarner Weichai 13839880228 1006352888 Tongli Weichai (for mining applications)",
+  "brand": "brands/borgwarner.json",
+  "category": "categories/turbocharger.json",
+  "model": "B3G",
+  "oem": "13839880228",
+  "image": "/media/微信图片_2026-12-25_095934_126.jpg",
+  "images": [
+    "/media/微信图片_2026-12-25_095945_045.jpg",
+    "/media/微信图片_2026-12-25_095957_037.jpg",
+    "/media/微信图片_2026-12-25_100000_396.jpg"
+  ],
+  "description": "1006352888/13839880228; 1010767898/13839880138 – New Weichai models meeting China VI emission standards"
+}
