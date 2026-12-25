@@ -174,16 +174,17 @@ jobs:
           addProductUrls("general-products", "general-product");
 
           // Dynamic homepage categories:
-          // Use a dedicated page_url when available. Only categories without
-          // a dedicated page should be listed as /category.html?slug=... .
+          // Prefer dedicated page_url; use the generic category URL only when none exists.
           scanJson("homepage-categories", (category) => {
             const pageUrl = String(category.page_url || "").trim();
 
             if (pageUrl) {
-              if (/^https?:\\/\\//i.test(pageUrl)) {
+              if (pageUrl.startsWith("https://") || pageUrl.startsWith("http://")) {
                 addUrl(pageUrl);
               } else if (!pageUrl.startsWith("#")) {
-                addUrl(SITE_URL + "/" + pageUrl.replace(/^\\/+/, ""));
+                let cleanPageUrl = pageUrl;
+                while (cleanPageUrl.startsWith("/")) cleanPageUrl = cleanPageUrl.slice(1);
+                addUrl(SITE_URL + "/" + cleanPageUrl);
               }
             } else if (category.slug) {
               addUrl(
