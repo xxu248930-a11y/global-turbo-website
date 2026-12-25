@@ -163,7 +163,7 @@ jobs:
             "/turbochargers.html",
             "/engine-parts.html",
             "/machinery-parts/machinery-parts.html",
-            "/cummins/cummins.html"
+            "/cummins/cummins"
           ].forEach(page => addUrl(SITE_URL + page));
 
           // All five product systems
@@ -176,6 +176,9 @@ jobs:
           // Dynamic homepage categories:
           // Prefer dedicated page_url; use the generic category URL only when none exists.
           scanJson("homepage-categories", (category) => {
+            // This legacy category is retired; its traffic is redirected to /cummins/cummins.
+            if (String(category.slug || "").trim() === "cummins-engines") return;
+
             const pageUrl = String(category.page_url || "").trim();
 
             if (pageUrl) {
