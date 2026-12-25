@@ -1,0 +1,14 @@
+{
+  "name": "J100/52Z  K0331794KZ0165-43 TURBO",
+  "brand": "brands/other-turbocharger-brands.json",
+  "category": "categories/turbocharger.json",
+  "model": "J100",
+  "oem": "K0331794KZ0165-43",
+  "image": "/media/微信图片_2026-12-25_114134_495.jpg",
+  "images": [
+    "/media/微信图片_2026-12-25_114147_480.jpg",
+    "/media/微信图片_2026-12-25_114153_080.jpg",
+    "/media/微信图片_2026-12-25_114156_768.jpg"
+  ],
+  "description": "J100/52Z  K0331794KZ0165-43 TURBO"
+}
