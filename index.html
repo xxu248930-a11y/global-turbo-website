@@ -211,7 +211,7 @@ function categoryUrl(category) {
   ).trim();
 
   if (slug) {
-    return "/category.html?slug=" + encodeURIComponent(slug);
+    return "/category?slug=" + encodeURIComponent(slug);
   }
 
   return "/all-products.html";
@@ -321,7 +321,7 @@ function productDetailUrl(product) {
   }
 
   if (key.includes("automotive")) {
-    return "/category.html?slug=automotive-engine-parts";
+    return "/category?slug=" + encodeURIComponent(categoryText || "Automotive engine parts");
   }
 
   return "/all-products.html";
