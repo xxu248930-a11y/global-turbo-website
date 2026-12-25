@@ -3468,6 +3468,23 @@
     "description": "Shangchai Natural Gas Turbocharger\n\nS00013411+01  \n240826032\n\n49134-04200\n\nTurbocharger for SAIC Hongyan Genlion (Natural Gas Models)\n\nImproved, upgraded version—guaranteed to perform well!\n\nLarge stock available for immediate delivery at competitive prices."
   },
   {
+    "name": "Shangchai S00037426 Gas Engine  1531001557",
+    "brand": "brands/other-turbocharger-brands.json",
+    "category": "categories/turbocharger.json",
+    "model": "WF70P",
+    "oem": " 1531001557",
+    "image": "/media/微信图片_2026-12-25_113754_680.jpg",
+    "images": [
+      "/media/微信图片_2026-12-25_113804_495.jpg",
+      "/media/微信图片_2026-12-25_113807_327.jpg",
+      "/media/微信图片_2026-12-25_113812_367.jpg",
+      "/media/微信图片_2026-12-25_113816_488.jpg",
+      "/media/微信图片_2026-12-25_113819_655.jpg",
+      "/media/微信图片_2026-12-25_113823_479.jpg"
+    ],
+    "description": "S00037426+02  \n221000088700 A  \n 1531001557  \nWF7OP"
+  },
+  {
     "name": "Shangfei Hong Paver 3769229 5801657445",
     "brand": "brands/holset.json",
     "category": "categories/turbocharger.json",
