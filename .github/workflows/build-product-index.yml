@@ -147,7 +147,7 @@ jobs:
 
               const url =
                 SITE_URL +
-                "/product-details.html?type=" +
+                "/product-details?type=" +
                 encodeURIComponent(type) +
                 "&name=" +
                 encodeURIComponent(String(product.name).trim());
@@ -189,7 +189,7 @@ jobs:
             } else if (category.slug) {
               addUrl(
                 SITE_URL +
-                "/category.html?slug=" +
+                "/category?slug=" +
                 encodeURIComponent(String(category.slug))
               );
             }
