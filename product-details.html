@@ -541,7 +541,7 @@ function addRelatedTurboProducts(parent, currentProduct, turboProducts) {
   selectedProducts.forEach(item => {
     const card = document.createElement("a");
     card.className = "related-card";
-    card.href = "/product-details.html?type=turbo&name=" + encodeURIComponent(item.name);
+    card.href = "/product-details?type=turbo&name=" + encodeURIComponent(item.name);
 
     const imageBox = document.createElement("div");
     imageBox.className = "related-image";
