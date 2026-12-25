@@ -2816,6 +2816,20 @@
     "description": "## 840513-0001 (5801921269) - Turbocharger GTB2056VL\n\nBrand: Garrett\n\nModel: GT20 - GTB2056VL\n\nGarrett Reference: 840513-0001\n\nOEM Numbers: 5801921269\n\n### 840513-0001 - Alternative numbers\n\nGHT (Garrett turbo number): 840513-0001\n\nGHT (Garrett turbo number): 840513-5001S\n\nGHT (Garrett turbo number): 840513-5002S\n\n### 840513-0001 - Technologies and actuation\n\nActuation type: Pneumatic (Pneumatic actuator), Vacuum (Vacuum actuator), APS (Pneumatic actuator with position sensor)\n\nTurbocharger technology: VGT (Variable Geometry (VFT, VG, VGS, VGT, VNT, VTG) Turbocharger)"
   },
   {
+    "name": "J100/52Z  K0331794KZ0165-43 TURBO",
+    "brand": "brands/other-turbocharger-brands.json",
+    "category": "categories/turbocharger.json",
+    "model": "J100",
+    "oem": "K0331794KZ0165-43",
+    "image": "/media/微信图片_2026-12-25_114134_495.jpg",
+    "images": [
+      "/media/微信图片_2026-12-25_114147_480.jpg",
+      "/media/微信图片_2026-12-25_114153_080.jpg",
+      "/media/微信图片_2026-12-25_114156_768.jpg"
+    ],
+    "description": "J100/52Z  K0331794KZ0165-43 TURBO"
+  },
+  {
     "name": "JAC Refine M3 1.5T (China VI Emission Standard) GH510 1644910008-1-LS",
     "brand": "brands/other-turbocharger-brands.json",
     "category": "categories/turbocharger.json",
