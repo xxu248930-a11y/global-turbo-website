@@ -201,7 +201,7 @@ export async function onRequest(context) {
           ).slice(0, 160);
 
           const canonicalUrl = new URL(
-            "/product-details.html",
+            "/product-details",
             requestUrl.origin
           );
           canonicalUrl.searchParams.set(
