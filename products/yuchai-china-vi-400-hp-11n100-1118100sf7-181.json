@@ -1,0 +1,14 @@
+{
+  "name": "Yuchai China VI 400 hp 11N100-1118100SF7-181",
+  "brand": "brands/holset.json",
+  "category": "categories/turbocharger.json",
+  "model": "HE250WG",
+  "oem": "11N100",
+  "image": "/media/微信图片_2026-12-25_100540_789.jpg",
+  "images": [
+    "/media/微信图片_2026-12-25_100551_861.jpg",
+    "/media/微信图片_2026-12-25_100556_318.jpg",
+    "/media/微信图片_2026-12-25_100559_566.jpg"
+  ],
+  "description": "5553417  \n11N100-1118100SF6-181  \nHE250WG"
+}
