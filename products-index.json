@@ -592,6 +592,21 @@
     "description": "EY201028S113"
   },
   {
+    "name": "53039700578 Turbolader 1647284680 1647284780 9813852580 9814415480 95529468",
+    "brand": "brands/borgwarner.json",
+    "category": "categories/turbocharger.json",
+    "model": "K03",
+    "oem": "53039880830",
+    "image": "/media/微信图片_2026-12-25_111846_811.jpg",
+    "images": [
+      "/media/微信图片_2026-12-25_112034_467.jpg",
+      "/media/微信图片_2026-12-25_112038_436.jpg",
+      "/media/微信图片_2026-12-25_112041_987.jpg",
+      "/media/微信图片_2026-12-25_112046_643.jpg"
+    ],
+    "description": "Numer:53039700578/ 53039500209/ 53039880830/ 53039880578/53039700830/40010547/9813852580/ 1647284680/39192914/9814415480"
+  },
+  {
     "name": "53049880293 TURBOCHARGER K04 HAVAL(GWM)2.OL PETROL",
     "brand": "brands/borgwarner.json",
     "category": "categories/turbocharger.json",
