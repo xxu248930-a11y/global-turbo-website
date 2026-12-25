@@ -1,0 +1,15 @@
+{
+  "name": "Kangyue 100043194, electronic fuel injection (EFI) WP10, for wheel loaders",
+  "brand": "brands/other-turbocharger-brands.json",
+  "category": "categories/turbocharger.json",
+  "model": "J85D",
+  "oem": "100043194",
+  "image": "/media/微信图片_2026-12-25_101720_053.jpg",
+  "images": [
+    "/media/微信图片_2026-12-25_101731_566.jpg",
+    "/media/微信图片_2026-12-25_101735_125.jpg",
+    "/media/微信图片_2026-12-25_101741_205.jpg",
+    "/media/微信图片_2026-12-25_101745_031.jpg"
+  ],
+  "description": "KYJG-085K-001T  \nMSC13062  \n100043194"
+}
