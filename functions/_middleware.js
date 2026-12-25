@@ -1,3 +1,4 @@
+
 const faviconLink =
   '<link rel="icon" type="image/svg+xml" href="/favicon.svg">';
 
@@ -6,198 +7,128 @@ const INDEX_FILES = {
   cummins: "/cummins-products-index.json",
   "engine-part": "/engine-parts-index.json",
   "machinery-part": "/machinery-parts-index.json",
-  "general-product": "/general-products-index.json"
+  "general-product": "/general-products-index.json",
 };
 
-const WHATSAPP_NUMBER = "8617377554610";
-
 function escapeHtml(value) {
-  return String(value ?? "").replace(/[&<>"']/g, function (char) {
-    return {
-      "&": "&amp;",
-      "<": "&lt;",
-      ">": "&gt;",
-      '"': "&quot;",
-      "'": "&#39;"
-    }[char];
-  });
+  return String(value ?? "").replace(/[&<>"']/g, (char) => ({
+    "&": "&amp;",
+    "<": "&lt;",
+    ">": "&gt;",
+    '"': "&quot;",
+    "'": "&#39;",
+  })[char]);
 }
 
-function getBrandName(brand) {
-  if (!brand) return "Global Turbo Supplier";
+function getProducts(data) {
+  if (Array.isArray(data)) return data;
+  if (Array.isArray(data?.products)) return data.products;
+  if (Array.isArray(data?.items)) return data.items;
+  return [];
+}
 
-  if (typeof brand === "object") {
-    return brand.name || brand.title || "Global Turbo Supplier";
+function getBrandFallback(value) {
+  if (!value) return "";
+  const text = String(value);
+  const filename = text.split("/").pop().replace(/\.json$/i, "");
+  return filename.replace(/[-_]/g, " ");
+}
+
+async function getBrandName(context, product, requestUrl) {
+  const brand = product.brand || "";
+
+  if (!brand) return "";
+
+  if (!String(brand).endsWith(".json")) {
+    return String(brand);
   }
-
-  return String(brand)
-    .split("/")
-    .pop()
-    .replace(/\.json$/i, "")
-    .replace(/[-_]/g, " ")
-    .replace(/\b\w/g, function (char) {
-      return char.toUpperCase();
-    });
-}
-
-function getAbsoluteImageUrl(image, requestUrl) {
-  if (!image || typeof image !== "string") return "";
 
   try {
-    const url = new URL(image, requestUrl);
+    const brandPath = "/" + String(brand).replace(/^\/+/, "");
+    const response = await context.env.ASSETS.fetch(
+      new URL(brandPath, requestUrl)
+    );
 
-    if (url.protocol !== "https:" && url.protocol !== "http:") {
-      return "";
+    if (response.ok) {
+      const data = await response.json();
+      return data.name || data.title || getBrandFallback(brand);
     }
-
-    return url.href;
-  } catch {
-    return "";
+  } catch (error) {
+    // Use the filename as a safe fallback.
   }
+
+  return getBrandFallback(brand);
 }
 
-function makeProductHtml(product, requestUrl) {
+function makeProductHtml(product, brandName) {
   const name = escapeHtml(product.name || "Product");
-  const brand = escapeHtml(getBrandName(product.brand));
+  const brand = escapeHtml(brandName);
   const model = escapeHtml(product.model || "");
   const oem = escapeHtml(product.oem || "");
+  const description = escapeHtml(product.description || "");
   const origin = escapeHtml(product.origin || "");
   const condition = escapeHtml(product.condition || "");
-  const description = escapeHtml(
-    product.description || "Please contact us for more product information."
-  );
 
-  const imageUrl = getAbsoluteImageUrl(product.image, requestUrl);
-  const imageHtml = imageUrl
-    ? `<img src="${escapeHtml(imageUrl)}" alt="${name} ${oem}" style="max-width:100%;height:auto;display:block;" />`
+  const image = product.image
+    ? escapeHtml(new URL(product.image, "https://turbocharger.cc.cd").href)
     : "";
-
-  const specifications = [];
-
-  if (model) {
-    specifications.push(`<li><strong>Model:</strong> ${model}</li>`);
-  }
-
-  if (oem) {
-    specifications.push(`<li><strong>OEM Number:</strong> ${oem}</li>`);
-  }
-
-  if (origin) {
-    specifications.push(`<li><strong>Origin:</strong> ${origin}</li>`);
-  }
-
-  if (condition) {
-    specifications.push(`<li><strong>Condition:</strong> ${condition}</li>`);
-  }
-
-  const whatsappValue = String(product.whatsapp || WHATSAPP_NUMBER);
-  const whatsappNumber = whatsappValue.replace(/[^\d]/g, "");
-  const whatsappUrl = `https://wa.me/${whatsappNumber || WHATSAPP_NUMBER}?text=${encodeURIComponent(
-    "Hello, I am interested in " + (product.name || "this product") +
-    (product.oem ? " (OEM: " + product.oem + ")" : "")
-  )}`;
 
   const gallery = Array.isArray(product.images)
     ? product.images
-        .map(function (image) {
-          const url = getAbsoluteImageUrl(image, requestUrl);
-          return url
-            ? `<img src="${escapeHtml(url)}" alt="${name}" loading="lazy" style="max-width:180px;height:auto;margin:8px;" />`
-            : "";
+        .filter(Boolean)
+        .map((src) => {
+          const url = escapeHtml(
+            new URL(src, "https://turbocharger.cc.cd").href
+          );
+          return `<img src="${url}" alt="${name}" loading="lazy">`;
         })
         .join("")
     : "";
 
+  const imageHtml = image
+    ? `<div class="seo-product-image">
+         <img src="${image}" alt="${name}" loading="eager">
+       </div>`
+    : "";
+
+  const whatsappUrl =
+    "https://wa.me/8617377554610?text=" +
+    encodeURIComponent("Hello, I am interested in: " + (product.name || ""));
+
   return `
     <article class="seo-product-content">
-      <p><strong>${brand}</strong></p>
-      <h1>${name}</h1>
+      <div class="seo-product-main">
+        ${imageHtml}
+        <div class="seo-product-info">
+          ${brand ? `<p><strong>Brand:</strong> ${brand}</p>` : ""}
+          <h1>${name}</h1>
+          ${model ? `<p><strong>Model:</strong> ${model}</p>` : ""}
+          ${oem ? `<p><strong>OEM Number:</strong> ${oem}</p>` : ""}
+          ${origin ? `<p><strong>Origin:</strong> ${origin}</p>` : ""}
+          ${condition ? `<p><strong>Condition:</strong> ${condition}</p>` : ""}
+          <p>
+            <a href="${escapeHtml(whatsappUrl)}"
+               target="_blank"
+               rel="noopener noreferrer">
+              Contact us for price and quotation
+            </a>
+          </p>
+        </div>
+      </div>
 
-      ${imageHtml}
+      <section class="seo-product-description">
+        <h2>Product Overview</h2>
+        <p>${description || name}</p>
+      </section>
 
-      <h2>Product Overview</h2>
-      <p>${description}</p>
-
-      ${
-        specifications.length
-          ? `<h2>Product Specifications</h2><ul>${specifications.join("")}</ul>`
-          : ""
-      }
-
-      ${gallery ? `<h2>Product Gallery</h2><div>${gallery}</div>` : ""}
-
-      <p>
-        <a href="${escapeHtml(whatsappUrl)}"
-           target="_blank"
-           rel="noopener noreferrer">
-          Contact us on WhatsApp for price and quotation
-        </a>
-      </p>
+      ${gallery ? `
+        <section class="seo-product-gallery">
+          <h2>Product Images</h2>
+          <div>${gallery}</div>
+        </section>
+      ` : ""}
     </article>
   `;
-}
-
-function makeJsonLd(product, pageUrl, imageUrl) {
-  const data = {
-    "@context": "https://schema.org",
-    "@type": "Product",
-    "name": product.name || "Product",
-    "description": product.description || "",
-    "url": pageUrl
-  };
-
-  if (imageUrl) {
-    data.image = [imageUrl];
-  }
-
-  if (product.oem) {
-    data.sku = String(product.oem);
-    data.mpn = String(product.oem);
-  }
-
-  if (product.brand) {
-    data.brand = {
-      "@type": "Brand",
-      "name": getBrandName(product.brand)
-    };
-  }
-
-  return JSON.stringify(data).replace(/</g, "\\u003c");
-}
-
-async function findProduct(context, requestUrl) {
-  const type = requestUrl.searchParams.get("type") || "turbo";
-  const productName = requestUrl.searchParams.get("name") || "";
-  const indexPath = INDEX_FILES[type];
-
-  if (!indexPath || !productName) {
-    return null;
-  }
-
-  if (!context.env || !context.env.ASSETS) {
-    return null;
-  }
-
-  try {
-    const indexUrl = new URL(indexPath, requestUrl);
-    const indexResponse = await context.env.ASSETS.fetch(indexUrl.toString());
-
-    if (!indexResponse.ok) {
-      return null;
-    }
-
-    const products = await indexResponse.json();
-
-    if (!Array.isArray(products)) {
-      return null;
-    }
-
-    return products.find(function (item) {
-      return String(item.name || "").trim() === productName.trim();
-    }) || null;
-  } catch {
-    return null;
-  }
 }
 
 export async function onRequest(context) {
@@ -212,47 +143,93 @@ export async function onRequest(context) {
   const isProductPage =
     requestUrl.pathname === "/product-details" ||
     requestUrl.pathname === "/product-details.html" ||
-    requestUrl.pathname === "/product-details/" ||
-    requestUrl.pathname === "/product-details.html/";
+    requestUrl.pathname === "/product-details/";
 
   let product = null;
+  let brandName = "";
 
   if (isProductPage) {
-    product = await findProduct(context, requestUrl);
+    const type = requestUrl.searchParams.get("type") || "turbo";
+    const productName = requestUrl.searchParams.get("name") || "";
+    const indexPath = INDEX_FILES[type];
+
+    if (indexPath && productName && context.env?.ASSETS) {
+      try {
+        const indexResponse = await context.env.ASSETS.fetch(
+          new URL(indexPath, requestUrl)
+        );
+
+        if (indexResponse.ok) {
+          const data = await indexResponse.json();
+          const products = getProducts(data);
+
+          product = products.find(
+            (item) =>
+              String(item.name || "").trim() === productName.trim()
+          ) || null;
+
+          if (product) {
+            brandName = await getBrandName(
+              context,
+              product,
+              requestUrl
+            );
+          }
+        }
+      } catch (error) {
+        product = null;
+      }
+    }
   }
 
   const rewriter = new HTMLRewriter()
     .on('link[rel~="icon"]', {
       element(element) {
         element.remove();
-      }
+      },
     })
     .on("head", {
       element(element) {
         element.append(faviconLink, { html: true });
 
         if (product) {
-          const productName = product.name || "Product";
+          const title =
+            `${product.name || "Product"} | Global Turbo Supplier`;
+
           const description = String(
-            product.description || product.name || "Product information"
+            product.description || product.name || "Product details"
           ).slice(0, 160);
 
           const canonicalUrl = new URL(
             "/product-details.html",
             requestUrl.origin
           );
-
           canonicalUrl.searchParams.set(
             "type",
             requestUrl.searchParams.get("type") || "turbo"
           );
+          canonicalUrl.searchParams.set("name", product.name || "");
 
-          canonicalUrl.searchParams.set("name", productName);
+          const imageUrl = product.image
+            ? new URL(product.image, requestUrl.origin).href
+            : undefined;
 
-          const imageUrl = getAbsoluteImageUrl(
-            product.image,
-            requestUrl
-          );
+          const structuredData = {
+            "@context": "https://schema.org",
+            "@type": "Product",
+            "name": product.name || "",
+            "description": product.description || "",
+            "image": imageUrl,
+            "sku": product.oem || product.model || undefined,
+            "mpn": product.oem || undefined,
+            "brand": brandName
+              ? { "@type": "Brand", "name": brandName }
+              : undefined,
+            "url": canonicalUrl.href,
+          };
+
+          const jsonLd = JSON.stringify(structuredData)
+            .replace(/</g, "\\u003c");
 
           element.append(
             `<meta name="description" content="${escapeHtml(description)}">`,
@@ -264,18 +241,12 @@ export async function onRequest(context) {
             { html: true }
           );
 
-          const jsonLd = makeJsonLd(
-            product,
-            canonicalUrl.href,
-            imageUrl
-          );
-
           element.append(
             `<script type="application/ld+json">${jsonLd}</script>`,
             { html: true }
           );
         }
-      }
+      },
     });
 
   if (product) {
@@ -285,30 +256,20 @@ export async function onRequest(context) {
           element.setInnerContent(
             `${product.name || "Product"} | Global Turbo Supplier`
           );
-        }
-      })
-      .on("meta[name='description']", {
-        element(element) {
-          element.remove();
-        }
-      })
-      .on("link[rel='canonical']", {
-        element(element) {
-          element.remove();
-        }
+        },
       })
       .on("main#product-content", {
         element(element) {
           element.setInnerContent(
-            makeProductHtml(product, requestUrl),
+            makeProductHtml(product, brandName),
             { html: true }
           );
-        }
+        },
       })
       .on("#crumb-name", {
         element(element) {
           element.setInnerContent(product.name || "Product");
-        }
+        },
       });
   }
 
