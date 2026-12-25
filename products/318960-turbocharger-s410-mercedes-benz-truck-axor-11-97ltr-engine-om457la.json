@@ -1,0 +1,18 @@
+{
+  "name": "318960 TURBOCHARGER S410 MERCEDES-BENZ TRUCK AXOR 11.97LTR(ENGINE OM457LA",
+  "brand": "brands/borgwarner.json",
+  "category": "categories/turbocharger.json",
+  "model": "OM457LA",
+  "oem": "318960",
+  "image": "/media/微信图片_2026-12-25_103939_614.jpg",
+  "images": [
+    "/media/微信图片_2026-12-25_103951_463.jpg",
+    "/media/微信图片_2026-12-25_103955_871.jpg",
+    "/media/微信图片_2026-12-25_104004_936.jpg",
+    "/media/微信图片_2026-12-25_104008_630.jpg",
+    "/media/微信图片_2026-12-25_104012_590.jpg",
+    "/media/微信图片_2026-12-25_104016_111.jpg",
+    "/media/微信图片_2026-12-25_104019_438.jpg"
+  ],
+  "description": "Part Number | 318960 |\n Previous Version | 318932 |\n OE number  0090966599, 0080965099, A0080965099, A0080965099 \n  318960ALTERNATE BORGWARNER PART NUMBER: 318392OEM PART NUMBER (MERCEDES) : 0080965099\nMercedes-Benz S410 Turbocharger / BorgWarner / OM457LA / 318960 = 318932 = 0090966599 = 0080965099 = 14879880000"
+}
