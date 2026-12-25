@@ -2234,6 +2234,21 @@
     "description": "\nTurbo Model:GT20\n\nOEM/Part No.:794901-5003、XAN3-6K682-AC、XAN36K682AC\n\nEngine:JX4D24\n\nDisplacement:\n\nPower:\n\nApplication:FOR JMC LIGHT TRUCK"
   },
   {
+    "name": "GT42 Turbo Universal OilCooling Journal BearingSteyr Truck WD615 723117-5004",
+    "brand": "brands/garrett.json",
+    "category": "categories/turbocharger.json",
+    "model": "GT42",
+    "oem": "723117-5004S",
+    "image": "/media/微信图片_2026-12-25_101121_406.jpg",
+    "images": [
+      "/media/微信图片_2026-12-25_101121_406-1.jpg",
+      "/media/微信图片_2026-12-25_101131_686.jpg",
+      "/media/微信图片_2026-12-25_101134_566.jpg",
+      "/media/微信图片_2026-12-25_101137_798.jpg"
+    ],
+    "description": "Part Number: 723117-5004\n\nInterchangeable Number: 723117-0004, 723117-5004S, 723117-0007,\n\n723117-5007,723117-5007S\n\nOEM Number: 61560116227\n\nTurbo Model:GT4288\n\nEngine: WD615\n\nEngine Manufacturer: Weichai\n\nDisplacement: 3.0-6.0L, 3000-6000 ccm (Gasoline Engine)/6.0-8.0L,\n\n6000-8000 ccm (Diesel Engine)/9.7L, 6 Cylinders (WD615)\n\nEmission Standard: Euro Il\n\nFuel: Diesel\n\nPower: 350-500 hp (Diesel Engine), 359 hp (WD615), 500-800 hp\n\nGasoline Engine)\n\nSpeed: 2200 rpm\n\nBearing:Journal\n\nCompressor A/R:0.72Compressor Trim: 50Cooling: OilExhaust Flange: T6Repair Kit:709153-0001Turbine A/R: 1.34Turbine Trim: 78\n\nCHRA:434251-0071(434251-5071S)\n\nTurbo Technology: Free Floating\n\nApplication:\n\nUniversal for 3.0-6.OL Gasoline EngineUniversal for 6.0-8.0L Diesel Engine\n\nSteyr Heavy Duty Truck with 9.7L Weichai WD615 Diesel Engine"
+  },
+  {
     "name": "GTA42 Turbo 860633-0001, 860633-0008, 1007918983, 612640110399 Turbo for",
     "brand": "brands/garrett.json",
     "category": "categories/turbocharger.json",
