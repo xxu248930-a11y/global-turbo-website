@@ -1,0 +1,15 @@
+{
+  "name": "TURBOCHARGER RHV4 HOLDEN 4JJ1 COLORADO / ISUZU 4JJ1 D-MAX 3.OLVIGM 8974350071",
+  "brand": "brands/borgwarner.json",
+  "category": "categories/turbocharger.json",
+  "model": "VIIP",
+  "oem": "8974350071",
+  "image": "/media/微信图片_2026-12-25_113344_719.jpg",
+  "images": [
+    "/media/微信图片_2026-12-25_113354_487.jpg",
+    "/media/微信图片_2026-12-25_113358_039.jpg",
+    "/media/微信图片_2026-12-25_113403_415.jpg",
+    "/media/微信图片_2026-12-25_113406_471.jpg"
+  ],
+  "description": "  \n8974350071 Isuzu D-MAX 2.5 (4JK1 engine)PART NO:VIGM  \nALTERNATE PART NO: VAD20045 / V41VATS0045B / V41VAT-S0045BOEM (HOLDEN /ISUZU) PART NO: 8981320692 /8981320691 /8981320690/98132069 Turbocompressore RHV4 Turbo VIIP 1605 VIGM 8981320692 898132-0692 8982356281 per Motore ISUZU D-MAX 3.0 CRD 3.0TD 4JJ1 4JJ1-TC"
+}
