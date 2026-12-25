@@ -1574,6 +1574,20 @@
     "description": "**Nowa turbosprężarka BorgWarner KKK**  \nKKK -53049700214 5304988021453049700240 5304988034553049980345 53049980214\n\nOE - 04513773 04515401 04516554 045168840451550104513883 0451840104512576 04518701  \n  \nKKK - 53049700214 53049880214 53049700240  \n53049700214/53049880214/53049700240/53049880345/53049980345/53049980214/04513773/ 04515401/04516554/04516884/04515501/04513883/04518401/04512576/04518701  \n  \n 04513773 04515401 04516554  \n  \n04516884 04515501 04513883  \n  \n**Pojazd:**  \n  \nDeutz Industrial Engine  \n  \n**Silnik:**  \n  \nTier 4F"
   },
   {
+    "name": "BorgWarner Weichai 13839880228 1006352888 Tongli Weichai (for mining applications)",
+    "brand": "brands/borgwarner.json",
+    "category": "categories/turbocharger.json",
+    "model": "B3G",
+    "oem": "13839880228",
+    "image": "/media/微信图片_2026-12-25_095934_126.jpg",
+    "images": [
+      "/media/微信图片_2026-12-25_095945_045.jpg",
+      "/media/微信图片_2026-12-25_095957_037.jpg",
+      "/media/微信图片_2026-12-25_100000_396.jpg"
+    ],
+    "description": "1006352888/13839880228; 1010767898/13839880138 – New Weichai models meeting China VI emission standards"
+  },
+  {
     "name": " BorgWarnerK03 Turbo Chevy CruzeBuick Excelle 1.6L Z16LET 53039980174",
     "brand": "brands/borgwarner.json",
     "category": "categories/turbocharger.json",
