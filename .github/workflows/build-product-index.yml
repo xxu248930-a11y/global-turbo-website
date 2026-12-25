@@ -159,13 +159,11 @@ jobs:
           // Main website pages
           [
             "/",
-            "/index.html",
             "/all-products.html",
             "/turbochargers.html",
             "/engine-parts.html",
             "/machinery-parts/machinery-parts.html",
-            "/cummins/cummins.html",
-            "/category.html"
+            "/cummins/cummins.html"
           ].forEach(page => addUrl(SITE_URL + page));
 
           // All five product systems
@@ -175,26 +173,24 @@ jobs:
           addProductUrls("machinery-parts", "machinery-part");
           addProductUrls("general-products", "general-product");
 
-          // Dynamic homepage categories
+          // Dynamic homepage categories:
+          // Use a dedicated page_url when available. Only categories without
+          // a dedicated page should be listed as /category.html?slug=... .
           scanJson("homepage-categories", (category) => {
-            if (category.slug) {
+            const pageUrl = String(category.page_url || "").trim();
+
+            if (pageUrl) {
+              if (/^https?:\\/\\//i.test(pageUrl)) {
+                addUrl(pageUrl);
+              } else if (!pageUrl.startsWith("#")) {
+                addUrl(SITE_URL + "/" + pageUrl.replace(/^\\/+/, ""));
+              }
+            } else if (category.slug) {
               addUrl(
                 SITE_URL +
                 "/category.html?slug=" +
                 encodeURIComponent(String(category.slug))
               );
-            }
-
-            if (category.page_url) {
-              const pageUrl = String(category.page_url).trim();
-
-              if (/^https?:\/\//i.test(pageUrl)) {
-                addUrl(pageUrl);
-              } else if (pageUrl && !pageUrl.startsWith("#")) {
-                addUrl(
-                  SITE_URL + "/" + pageUrl.replace(/^\/+/, "")
-                );
-              }
             }
           });
 
