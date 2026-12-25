@@ -428,6 +428,20 @@
     "description": "Part Number | 318960 |\n Previous Version | 318932 |\n OE number  0090966599, 0080965099, A0080965099, A0080965099 \n  318960ALTERNATE BORGWARNER PART NUMBER: 318392OEM PART NUMBER (MERCEDES) : 0080965099\nMercedes-Benz S410 Turbocharger / BorgWarner / OM457LA / 318960 = 318932 = 0090966599 = 0080965099 = 14879880000"
   },
   {
+    "name": "3536972H TURBOCHARGER HX35W KOMATSU CONSTRUCTION / INDUSTRIAL(CUMMINS ENGINE 6BTA)",
+    "brand": "brands/holset.json",
+    "category": "categories/turbocharger.json",
+    "model": "HX35",
+    "oem": "3536971",
+    "image": "/media/ScreenShot_2026-12-25_104945_403.png",
+    "images": [
+      "/media/ScreenShot_2026-12-25_105002_754.png",
+      "/media/ScreenShot_2026-12-25_105016_482.png",
+      "/media/ScreenShot_2026-12-25_105027_402.png"
+    ],
+    "description": "PART NO: 3536972H\n\n3536975/3536976\n\nALTERNATE PART NO: 3536971/3536972/3536973/3536974/\n\n6735818260/6735-81-8260/3802767RX\n\nOEM (CUMMINS / KOMATSU) PART NO: 3802767 /500395274 / NEW OEM Holset\n\nHX35W Turbo Cummins6BT Komatsu WA300 Wheel Loader S6D1023536977\n\n Part Number: 3536977\n\nInterchangeable Number: 3536978, 3536978H,3536971,3536972,3536973,3536974,3536975,3536976,3536972H,3534242,3534241\n\nOEM Number: 3802768, 6736-81-8030, 6736818030,6736-81-8190,6736818190\n\nTurbo Model: HX35W, HX35W-L8264T/E12PB11\n\nManufacturer: Holset\n\nYear: 1995-\n\nEngine: 96 SA6D102E, 6BTA\n\nEngine Manufacturer: Cummins Displacement: 5.9L, 5900 ccm Fuel: Diesel"
+  },
+  {
     "name": "3770925 3770924 MC3L2 Turbo",
     "brand": "brands/holset.json",
     "category": "categories/turbocharger.json",
