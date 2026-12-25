@@ -296,6 +296,20 @@
     "description": "\n|  |  |\n| ---------------------------- | ------------------------------------------------------------------------------------------- |\n| Part Number | 4039692 |\n| Previous Version | 3796942, 4033122, 4033122H, 4039693 |\n| OE number | 1732490 |\n| Year | 2004-08 |\n| Description | Truck, Bus |\n| CHRA | 4031318 (403131800) |\n| Turbo Model | HX50-D9864PBA/B86L90NP22HC, HX50 |\n| Engine Manufacturer | Scania |\n| Manufacturer Part Number | 4033122 |\n| Angle α (compressor housing) | 302.5° |\n| Angle β (turbine housing) | 165° |\n| Bearing Housing | 3591794 (3592695)(Oil Cooled)(1900011253D) |\n| Turbine Wheel | 3534287 (3522773)(Ind. 86.0 mm, Exd. 77.0 mm, Trm 13.41, 12 Blades)(1153050436, 1100016122) |\n| Comp. Wheel | 4036530 (3593688, 4040738)(Ind. 63. mm, Exd. 97.79 mm, Trm 5.48, 7+7 Blades Superback) |\n| Back plate | 3528096 (1153055300, 1800016024) |\n| Heat shield Number | 3529846 (3533038)(1153055340) |\n| Repair Kit | 3580758 (3575181)(1153050755, 5000020028B) |\n| Superseded | 3796942 |\n| Manufacturer | HOLSET |\n\n## **Applications**\n\n**2004-08 Scania Truck**"
   },
   {
+    "name": "2005-09 Peugeot, BMW, Citroen K03 Turbo 53039880121",
+    "brand": "brands/borgwarner.json",
+    "category": "categories/turbocharger.json",
+    "model": "K03",
+    "oem": "9824437780",
+    "image": "/media/微信图片_2026-12-25_111634_410.jpg",
+    "images": [
+      "/media/微信图片_2026-12-25_111644_091.jpg",
+      "/media/微信图片_2026-12-25_111649_431.jpg",
+      "/media/微信图片_2026-12-25_111653_014.jpg"
+    ],
+    "description": " Part Number | 53039880121 |\n| Previous Version | 5303-988-0121, 5303 988 0121, 53039880104, 53039880120, 5303-988-0104, 5303-988-0120, 53039880533, 53039880121, 53039880179, 53039880217, 53039880243, 53039880425 |\n| OE Number | V758078980-01, V75807898001, 0375L0, V75466758005, V75649448002, A7F003L01A, 0375N7, A7F003L01A |\n| Year | 2005-07 |\n| Description | Peugeot, BMW, Citroen |\n| Manufacturer Part Number | 5303-970-0121, 5303-970-0120, 5303-970-0104, 53039700121, 53039700120, 53039700104 |\n| CHRA | 53037100533 (5303-710-0533, 5303710120)(1302003933, 1000030183) $295.00 NEW IN STOCK, MADE IN USA |\n| Turbo Model | K03-2068CCC304.92KXAXX, K03-533, KOCS043X89FN30B01QG051K68AF23C86BN |\n| Engine | EP6DT, EP6DT 5FX |"
+  },
+  {
     "name": "2005-12 Man Truck K29 Turbo   53299707120",
     "brand": "brands/borgwarner.json",
     "category": "categories/turbocharger.json",
