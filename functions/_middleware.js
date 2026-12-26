@@ -134,6 +134,24 @@ function makeProductHtml(product, brandName) {
 export async function onRequest(context) {
   const requestUrl = new URL(context.request.url);
 
+  // Permanently redirect the retired short Mercedes C/E250 URL to its existing product.
+  const isLegacyMercedesC250Url =
+    ["/product-details", "/product-details.html", "/product-details/"].includes(
+      requestUrl.pathname
+    ) &&
+    (requestUrl.searchParams.get("type") || "turbo").toLowerCase() === "turbo" &&
+    (requestUrl.searchParams.get("name") || "").trim() === "2009-19";
+
+  if (isLegacyMercedesC250Url) {
+    const targetUrl = new URL("/product-details", requestUrl.origin);
+    targetUrl.searchParams.set("type", "turbo");
+    targetUrl.searchParams.set(
+      "name",
+      "2009-19 Mercedes C/E250 Blue Efficiency IHI Turbo A2760901580 2009-19 Mercedes C/E250 Blue Efficiency IHI Turbo A2760901480"
+    );
+    return Response.redirect(targetUrl, 301);
+  }
+
   // Permanently redirect the retired generic Turbocharger URL to the existing Tata Daewoo / Doosan DV15 product.
   const isLegacyTataDaewooTurboUrl =
     ["/product-details", "/product-details.html", "/product-details/"].includes(
