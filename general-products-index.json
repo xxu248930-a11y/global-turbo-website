@@ -10,7 +10,8 @@
     "origin": "中国",
     "condition": "13",
     "description": "jjjjjjjjjjjjjjjjjj",
-    "whatsapp": "8617377554610"
+    "whatsapp": "8617377554610",
+    "product_id": "general-products/aaaaaaaa"
   },
   {
     "name": "Garrett",
@@ -22,7 +23,8 @@
     "image": "/media/微信截图_20250906100056-3.jpg",
     "images": [
       "/media/微信截图_20250906100056-2.jpg"
-    ]
+    ],
+    "product_id": "general-products/garrett"
   },
   {
     "name": "Holset HX35 Turbocharger",
@@ -30,7 +32,8 @@
     "subcategory": "homepage-subcategories/test-category.json",
     "brand": "收藏收藏",
     "model": " K27 ",
-    "image": "/media/微信截图_20250906100056-1.jpg"
+    "image": "/media/微信截图_20250906100056-1.jpg",
+    "product_id": "general-products/holset-hx35-turbocharger"
   },
   {
     "name": "test-product-2",
@@ -42,6 +45,7 @@
     "image": "/media/微信截图_20250906100056.jpg",
     "images": [
       "/media/A_preview-2.png"
-    ]
+    ],
+    "product_id": "general-products/test-product-2"
   }
 ]
