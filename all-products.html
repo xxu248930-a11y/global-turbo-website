@@ -615,11 +615,13 @@ function createCard(product) {
 
   const productName = product.name || product.model || "";
 
-  details.href =
-    "/product-details?type=" +
-    encodeURIComponent(product.productType) +
-    "&name=" +
-    encodeURIComponent(productName);
+  details.href = product.product_id
+    ? "/product-details?type=" +
+      encodeURIComponent(product.productType) +
+      "&id=" + encodeURIComponent(product.product_id)
+    : "/product-details?type=" +
+      encodeURIComponent(product.productType) +
+      "&name=" + encodeURIComponent(productName);
 
   details.textContent = "View Details";
 
