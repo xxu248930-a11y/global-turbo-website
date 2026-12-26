@@ -749,9 +749,9 @@ function renderProducts(){
     const linkElement = document.createElement("a");
     linkElement.className = "details-btn";
 
-    linkElement.href =
-      "/product-details.html?type=machinery-part&name=" +
-      encodeURIComponent(item.name || "");
+    linkElement.href = item.product_id
+      ? "/product-details?type=machinery-part&id=" + encodeURIComponent(item.product_id)
+      : "/product-details?type=machinery-part&name=" + encodeURIComponent(item.name || "");
 
     linkElement.textContent = "View Details →";
 
