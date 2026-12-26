@@ -384,11 +384,11 @@ function renderProducts() {
     });
 
     const detailLink = document.createElement("a");
-    detailLink.href =
-      "/product-details?type=" +
-      currentProductType +
-      "&name=" +
-      encodeURIComponent(product.name || "");
+    detailLink.href = product.product_id
+      ? "/product-details?type=" + currentProductType +
+        "&id=" + encodeURIComponent(product.product_id)
+      : "/product-details?type=" + currentProductType +
+        "&name=" + encodeURIComponent(product.name || "");
 
     detailLink.textContent = "View Details";
 
