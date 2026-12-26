@@ -743,7 +743,9 @@
 
           const details = document.createElement("a");
           details.className = "details";
-         details.href = "product-details.html?name=" + encodeURIComponent(product.name || product.model || "");
+         details.href = product.product_id
+            ? "/product-details?type=turbo&id=" + encodeURIComponent(product.product_id)
+            : "/product-details?type=turbo&name=" + encodeURIComponent(product.name || product.model || "");
           details.textContent = "Details";
 
           const quote = document.createElement("a");
