@@ -170,7 +170,8 @@ jobs:
             "/turbochargers.html",
             "/engine-parts.html",
             "/machinery-parts/machinery-parts.html",
-            "/cummins/cummins"
+            "/cummins/cummins",
+            "/about.html"
           ].forEach(page => addUrl(SITE_URL + page));
 
           // All five product systems
