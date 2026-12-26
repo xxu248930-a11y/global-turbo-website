@@ -71,8 +71,11 @@ jobs:
             const items = [];
 
             scanJson(directory, (data, file) => {
-              items.push(data);
-              console.log("Added " + label + ":", file);
+              const productId = path.relative(".", file)
+                .replace(/\\/g, "/")
+                .replace(/\.json$/i, "");
+              items.push({ ...data, product_id: productId });
+              console.log("Added " + label + ":", file, "ID:", productId);
             });
 
             fs.writeFileSync(
@@ -142,15 +145,19 @@ jobs:
           }
 
           function addProductUrls(directory, type) {
-            scanJson(directory, (product) => {
+            scanJson(directory, (product, file) => {
               if (!product.name || !String(product.name).trim()) return;
+
+              const productId = path.relative(".", file)
+                .replace(/\\/g, "/")
+                .replace(/\.json$/i, "");
 
               const url =
                 SITE_URL +
                 "/product-details?type=" +
                 encodeURIComponent(type) +
-                "&name=" +
-                encodeURIComponent(String(product.name).trim());
+                "&id=" +
+                encodeURIComponent(productId);
 
               addUrl(url);
             });
