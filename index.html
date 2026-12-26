@@ -104,6 +104,24 @@ footer{background:#101923;color:#aeb9c5;text-align:center;padding:25px 6%;font-s
 @media(max-width:760px){.categories{grid-template-columns:repeat(2,minmax(0,1fr))}.products{grid-template-columns:repeat(3,minmax(0,1fr))}header{padding:13px 5%;align-items:flex-start;flex-direction:column;gap:9px}nav{gap:17px}nav a{font-size:13px}.hero{grid-template-columns:1fr;padding:65px 6% 50px;min-height:0}.hero-art{min-height:230px}.orbit{width:220px}.core{width:85px;height:85px;font-size:28px}.hero h1{font-size:37px}.hero p{font-size:15px}.hero-search{max-width:610px;min-height:54px}.hero-search input{height:42px;padding:0 10px;font-size:14px}.hero-search button{min-width:104px;height:42px;padding:0 12px;font-size:13px}section{padding:52px 5%}.category img{height:125px}.product img{height:160px}.features{grid-template-columns:1fr}}
 @media(max-width:420px){.categories{grid-template-columns:1fr}.products{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.product img{height:110px;padding:0}.product-info{padding:9px}.product-info h3{font-size:13px}.product-info p{font-size:11px}.product-actions{gap:6px;flex-wrap:wrap}.product-actions a{font-size:11px}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+
+/* Unified company contact footer */
+.company-footer{position:relative;overflow:hidden;background:linear-gradient(125deg,#111c29 0%,#192838 58%,#101923 100%);color:#d8e0e8;text-align:left;padding:0 6%;font-size:14px}
+.company-footer:before{content:"";position:absolute;left:0;right:0;top:0;height:4px;background:linear-gradient(90deg,#e32630,#ff7a61 48%,#e32630)}
+.company-footer .footer-inner{position:relative;display:grid;grid-template-columns:1.25fr 1fr 1fr;gap:48px;max-width:1280px;margin:0 auto;padding:48px 0 38px}
+.company-footer .footer-kicker{display:inline-block;color:#ff777e;font-size:10px;font-weight:800;letter-spacing:2px;margin-bottom:13px}
+.company-footer h2{font-size:23px;line-height:1.45;color:#fff;margin:0 0 12px;font-weight:800}
+.company-footer h3{font-size:15px;color:#fff;margin:3px 0 18px;font-weight:800}
+.company-footer h3 span{display:block;color:#8292a3;font-size:9px;letter-spacing:1.8px;margin-top:4px}
+.company-footer p{margin:0;color:#b5c1cd;line-height:1.85}
+.company-footer .footer-contact p{display:grid;grid-template-columns:42px 1fr;gap:10px;margin:0 0 12px}
+.company-footer .footer-contact b{color:#fff;font-weight:700}
+.company-footer a{display:block;color:#d8e0e8;text-decoration:none;line-height:1.8;overflow-wrap:anywhere;transition:color .2s}
+.company-footer a:hover{color:#ff777e}
+.company-footer .footer-note{margin-top:14px;color:#8494a5;font-size:12px}
+.company-footer .footer-bottom{max-width:1280px;margin:0 auto;border-top:1px solid rgba(255,255,255,.12);padding:16px 0 18px;display:flex;justify-content:space-between;gap:15px;color:#8190a0;font-size:11px}
+@media(max-width:760px){.company-footer{padding:0 5%}.company-footer .footer-inner{grid-template-columns:1fr;gap:26px;padding:36px 0 28px}.company-footer h2{font-size:20px}.company-footer .footer-bottom{flex-direction:column;gap:5px}}
+
 </style>
 </head>
 <body>
@@ -184,7 +202,27 @@ footer{background:#101923;color:#aeb9c5;text-align:center;padding:25px 6%;font-s
     </div>
   </section>
 </main>
-<footer>© 2026 Global Turbo & Engine Parts Supplier. All Rights Reserved.</footer>
+<footer class="company-footer">
+  <div class="footer-inner">
+    <div class="footer-company">
+      <span class="footer-kicker">GLOBAL TURBO &amp; ENGINE PARTS</span>
+      <h2>广州市天河区雨明有限公司</h2>
+      <p>专注发动机、涡轮增压器及工程机械配件供应。</p>
+    </div>
+    <div class="footer-contact">
+      <h3>联系信息 <span>CONTACT</span></h3>
+      <p><b>地址</b><span>广州市天河区珠吉路36号珠吉国际机械城<br>十街1007-1009</span></p>
+      <p><b>电话</b><a href="tel:+8617377554610">+86 173 7755 4610</a></p>
+    </div>
+    <div class="footer-email">
+      <h3>电子邮箱 <span>EMAIL</span></h3>
+      <a href="mailto:guangzhoucumminsagency@gmail.com">guangzhoucumminsagency@gmail.com</a>
+      <a href="mailto:xxu248930@gmail.com">xxu248930@gmail.com</a>
+      <p class="footer-note">欢迎咨询产品、库存及出口合作。</p>
+    </div>
+  </div>
+  <div class="footer-bottom"><span>© 2026 广州市天河区雨明有限公司</span><span>Global Supply · Worldwide Export</span></div>
+</footer>
 
 <script>
 const WHATSAPP_NUMBER = "8617377554610";
