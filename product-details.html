@@ -861,6 +861,24 @@ async function loadProduct() {
     return;
   }
 
+  // Give every product one stable canonical URL based on its generated product ID.
+  // This also consolidates legacy name-based URLs onto the same product URL.
+  if (product.product_id) {
+    let canonical = document.querySelector('link[rel="canonical"]');
+    if (!canonical) {
+      canonical = document.createElement("link");
+      canonical.rel = "canonical";
+      document.head.appendChild(canonical);
+    }
+
+    canonical.href =
+      window.location.origin +
+      "/product-details?type=" +
+      encodeURIComponent(productType) +
+      "&id=" +
+      encodeURIComponent(String(product.product_id));
+  }
+
   const turboProducts = productType === "turbo" ? products : [];
 
   renderProduct(product, productType, turboProducts);
