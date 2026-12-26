@@ -795,6 +795,16 @@ function renderProduct(product, type, turboProducts) {
   }
 }
 
+/* NORMALIZE LEGACY PRODUCT NAMES
+   Keep punctuation intact; only normalize Unicode, case, and whitespace. */
+function normalizeProductName(value) {
+  return String(value === undefined || value === null ? "" : value)
+    .normalize("NFKC")
+    .replace(/\\s+/g, " ")
+    .trim()
+    .toLocaleLowerCase("en");
+}
+
 /* LOAD PRODUCT INDEX */
 
 async function loadProduct() {
@@ -818,9 +828,32 @@ async function loadProduct() {
     throw new Error("Invalid product index format");
   }
 
-  const product = productId.trim()
-    ? products.find(item => String(item.product_id || "").trim() === productId.trim())
-    : products.find(item => String(item.name || "").trim() === productName.trim());
+  let product = null;
+
+  if (productId.trim()) {
+    // Stable product IDs remain the primary and exact lookup method.
+    product = products.find(item =>
+      String(item.product_id || "").trim() === productId.trim()
+    );
+  } else {
+    // Preserve the existing exact-name lookup first.
+    product = products.find(item =>
+      String(item.name || "").trim() === productName.trim()
+    );
+
+    // Legacy URLs may differ only by Unicode form, letter case, or whitespace.
+    // Use this fallback only when exactly one product matches.
+    if (!product && productName.trim()) {
+      const normalizedName = normalizeProductName(productName);
+      const matches = products.filter(item =>
+        normalizeProductName(item.name) === normalizedName
+      );
+
+      if (matches.length === 1) {
+        product = matches[0];
+      }
+    }
+  }
 
   if (!product) {
     content.innerHTML =
