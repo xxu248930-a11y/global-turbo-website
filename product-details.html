@@ -351,6 +351,7 @@ footer{
 
 const params = new URLSearchParams(window.location.search);
 const productName = params.get("name") || "";
+const productId = params.get("id") || "";
 const productType = params.get("type") || "turbo";
 const content = document.getElementById("product-content");
 
@@ -541,7 +542,9 @@ function addRelatedTurboProducts(parent, currentProduct, turboProducts) {
   selectedProducts.forEach(item => {
     const card = document.createElement("a");
     card.className = "related-card";
-    card.href = "/product-details?type=turbo&name=" + encodeURIComponent(item.name);
+    card.href = item.product_id
+      ? "/product-details?type=turbo&id=" + encodeURIComponent(item.product_id)
+      : "/product-details?type=turbo&name=" + encodeURIComponent(item.name);
 
     const imageBox = document.createElement("div");
     imageBox.className = "related-image";
@@ -760,8 +763,8 @@ async function loadProduct() {
     throw new Error("Unknown product type: " + productType);
   }
 
-  if (!productName.trim()) {
-    throw new Error("Missing product name in URL");
+  if (!productId.trim() && !productName.trim()) {
+    throw new Error("Missing product ID or product name in URL");
   }
 
   const response = await fetch(indexFiles[productType], {cache:"no-cache"});
@@ -776,9 +779,9 @@ async function loadProduct() {
     throw new Error("Invalid product index format");
   }
 
-  const product = products.find(item =>
-    String(item.name || "").trim() === productName.trim()
-  );
+  const product = productId.trim()
+    ? products.find(item => String(item.product_id || "").trim() === productId.trim())
+    : products.find(item => String(item.name || "").trim() === productName.trim());
 
   if (!product) {
     content.innerHTML =
