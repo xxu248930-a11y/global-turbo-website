@@ -134,6 +134,21 @@ function makeProductHtml(product, brandName) {
 export async function onRequest(context) {
   const requestUrl = new URL(context.request.url);
 
+  // Permanently move the retired Holset product-details URL to the current brand page.
+  const isLegacyHolsetUrl =
+    ["/product-details", "/product-details.html", "/product-details/"].includes(
+      requestUrl.pathname
+    ) &&
+    (requestUrl.searchParams.get("type") || "turbo").toLowerCase() === "turbo" &&
+    (requestUrl.searchParams.get("name") || "").trim().toLowerCase() === "holset";
+
+  if (isLegacyHolsetUrl) {
+    return Response.redirect(
+      new URL("/brand?name=Holset", requestUrl.origin),
+      301
+    );
+  }
+
   // Permanently move the retired Cummins category URL to the current Cummins page.
   if (
     requestUrl.pathname === "/category" &&
