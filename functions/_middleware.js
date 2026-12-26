@@ -134,13 +134,16 @@ function makeProductHtml(product, brandName) {
 export async function onRequest(context) {
   const requestUrl = new URL(context.request.url);
 
-  // Permanently move the retired Holset product-details URL to the current brand page.
+  // Permanently move retired Holset category/product-details URLs to the current brand page.
+  const legacyHolsetNames = ["holset", "holset hx35"];
   const isLegacyHolsetUrl =
     ["/product-details", "/product-details.html", "/product-details/"].includes(
       requestUrl.pathname
     ) &&
     (requestUrl.searchParams.get("type") || "turbo").toLowerCase() === "turbo" &&
-    (requestUrl.searchParams.get("name") || "").trim().toLowerCase() === "holset";
+    legacyHolsetNames.includes(
+      (requestUrl.searchParams.get("name") || "").trim().toLowerCase()
+    );
 
   if (isLegacyHolsetUrl) {
     return Response.redirect(
