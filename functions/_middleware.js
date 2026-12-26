@@ -152,6 +152,21 @@ export async function onRequest(context) {
     );
   }
 
+  // Permanently move the retired generic turbo product URL to the turbochargers category.
+  const isLegacyGenericTurboUrl =
+    ["/product-details", "/product-details.html", "/product-details/"].includes(
+      requestUrl.pathname
+    ) &&
+    (requestUrl.searchParams.get("type") || "turbo").toLowerCase() === "turbo" &&
+    (requestUrl.searchParams.get("name") || "").trim().toLowerCase() === "original";
+
+  if (isLegacyGenericTurboUrl) {
+    return Response.redirect(
+      new URL("/turbochargers", requestUrl.origin),
+      301
+    );
+  }
+
   // Permanently move the retired Cummins category URL to the current Cummins page.
   if (
     requestUrl.pathname === "/category" &&
