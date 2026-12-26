@@ -134,6 +134,24 @@ function makeProductHtml(product, brandName) {
 export async function onRequest(context) {
   const requestUrl = new URL(context.request.url);
 
+  // Permanently redirect the mistaken short URL to the correct full product URL.
+  const isLegacyP13ShortUrl =
+    ["/product-details", "/product-details.html", "/product-details/"].includes(
+      requestUrl.pathname
+    ) &&
+    (requestUrl.searchParams.get("type") || "turbo").toLowerCase() === "turbo" &&
+    (requestUrl.searchParams.get("name") || "").trim() === "13879880418";
+
+  if (isLegacyP13ShortUrl) {
+    const targetUrl = new URL("/product-details", requestUrl.origin);
+    targetUrl.searchParams.set("type", "turbo");
+    targetUrl.searchParams.set(
+      "name",
+      '13879880418 | P13 | 550 hp | China VI emission standard | Dedicated for "green-pass" (toll-exempt) transport'
+    );
+    return Response.redirect(targetUrl, 301);
+  }
+
   // Permanently move retired Holset category/product-details URLs to the current brand page.
   const legacyHolsetNames = ["holset", "holset hx35"];
   const isLegacyHolsetUrl =
