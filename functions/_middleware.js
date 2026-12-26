@@ -250,9 +250,10 @@ export async function onRequest(context) {
   if (isProductPage) {
     const type = requestUrl.searchParams.get("type") || "turbo";
     const productName = requestUrl.searchParams.get("name") || "";
+    const productId = requestUrl.searchParams.get("id") || "";
     const indexPath = INDEX_FILES[type];
 
-    if (indexPath && productName && context.env?.ASSETS) {
+    if (indexPath && (productId || productName) && context.env?.ASSETS) {
       try {
         const indexResponse = await context.env.ASSETS.fetch(
           new URL(indexPath, requestUrl)
@@ -262,10 +263,13 @@ export async function onRequest(context) {
           const data = await indexResponse.json();
           const products = getProducts(data);
 
-          product = products.find(
-            (item) =>
-              String(item.name || "").trim() === productName.trim()
-          ) || null;
+          product = productId.trim()
+            ? products.find(
+                (item) => String(item.product_id || "").trim() === productId.trim()
+              ) || null
+            : products.find(
+                (item) => String(item.name || "").trim() === productName.trim()
+              ) || null;
 
           if (product) {
             brandName = await getBrandName(
