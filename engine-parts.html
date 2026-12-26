@@ -5,8 +5,8 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>Engine Parts | Global Engine Parts Supplier</title>
-<meta name="description" content="Global diesel engine parts supplier. Browse engine spare parts by category, engine model or OEM number.">
+<title>Automotive Engine Parts | Global Automotive Parts Supplier</title>
+<meta name="description" content="Automotive engine parts supplier. Browse genuine and aftermarket automotive parts by vehicle brand, engine model or OEM number.">
 
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
@@ -309,6 +309,66 @@ footer{
   .search-area button{padding:13px}
   .product-image{height:260px}
 }
+
+/* Automotive parts page visual refresh */
+body{background:#f7f8fa;color:#252b35}
+.site-nav{background:#fff;border-bottom:1px solid #e7e9ed}
+.hero{
+  background:linear-gradient(115deg,#fff 0%,#f4f6f8 58%,#fff 100%);
+  color:#222b36;
+  padding:58px 6%;
+  border-bottom:1px solid #e7e9ed;
+  position:relative;
+  overflow:hidden;
+}
+.hero:after{
+  content:"";
+  position:absolute;
+  right:-70px;
+  top:-110px;
+  width:360px;
+  height:360px;
+  border:55px solid rgba(229,43,43,.055);
+  border-radius:50%;
+  pointer-events:none;
+}
+.hero small{color:var(--red);letter-spacing:2.4px}
+.hero h1{font-size:clamp(30px,4vw,44px);font-weight:800;color:#202630}
+.hero p{color:#657080;font-size:16px;max-width:800px}
+.container{max-width:1450px;padding-top:42px;padding-bottom:55px}
+.section-title{font-size:25px;font-weight:800;color:#202630}
+.section-description{max-width:850px}
+.categories{grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.category-card{border-radius:8px;box-shadow:0 3px 14px rgba(20,30,45,.035)}
+.category-image{height:175px;background:#fff}
+.category-image img{object-fit:contain;padding:12px}
+.category-info{padding:17px 18px 19px}
+.category-info h3{font-size:18px}
+.category-info span{letter-spacing:.1px}
+.search-area input{background:#fff;border-color:#dfe3e8}
+.products{grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.product{border-radius:8px;box-shadow:0 2px 10px rgba(20,30,45,.025)}
+.product-image{height:245px;background:#fff}
+.product-image img{object-fit:contain;padding:10px}
+.product-info{padding:16px}
+.product-info h3{font-size:16px}
+.details-btn{font-weight:700}
+footer{background:#202630}
+@media(max-width:1000px){
+  .categories,.products{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+@media(max-width:700px){
+  .categories,.products{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+  .hero{padding:42px 5%}
+  .category-image{height:140px}
+  .product-image{height:190px}
+}
+@media(max-width:420px){
+  .categories,.products{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .category-info,.product-info{padding:12px}
+  .category-info h3,.product-info h3{font-size:14px}
+}
+
 </style>
 </head>
 
@@ -320,7 +380,7 @@ footer{
     <a href="/">Home</a>
     <a href="/turbochargers.html">Turbochargers</a>
     <a href="/cummins/cummins.html">Cummins Engines</a>
-    <a href="/engine-parts.html">Engine Parts</a>
+    <a href="/engine-parts.html">Automotive Engine Parts</a>
     <a href="/machinery-parts/machinery-parts.html">Machinery Parts</a>
     <a href="/all-products.html">All Products</a>
     <a class="site-contact" href="https://wa.me/8617377554610" target="_blank" rel="noopener">Contact Us</a>
@@ -328,56 +388,56 @@ footer{
 </div>
 
 <section class="hero">
-  <small>DIESEL ENGINE COMPONENTS</small>
-  <h1>Engine Parts</h1>
+  <small>AUTOMOTIVE ENGINE COMPONENTS</small>
+  <h1>Automotive Engine Parts</h1>
   <p>
-    Find genuine and aftermarket diesel engine spare parts.
-    Browse categories or search by part name, OEM number or engine model.
+    Find genuine and aftermarket automotive engine parts for passenger cars and light commercial vehicles.
+    Browse by vehicle brand, compatible model or OEM part number.
   </p>
 </section>
 
 <main class="container">
 
-  <h2 class="section-title">Browse Engine Parts Categories</h2>
+  <h2 class="section-title">Browse Automotive Brands</h2>
 
   <p class="section-description">
-    Categories are automatically loaded from our product management system.
+    Choose a vehicle brand to explore its compatible automotive engine parts. Brands and products are managed through the website CMS.
   </p>
 
   <div class="categories" id="categories">
-    <div class="empty">Loading engine parts categories...</div>
+    <div class="empty">Loading automotive brands...</div>
   </div>
 
-  <h2 class="section-title">Engine Parts Catalog</h2>
+  <h2 class="section-title">Automotive Engine Parts Catalog</h2>
 
   <p class="section-description">
-    Search available products by part name, OEM number or compatible engine model.
+    Find automotive parts by product name, vehicle brand, engine model or OEM number.
   </p>
 
   <div class="search-area">
     <input
       type="search"
       id="searchInput"
-      placeholder="Enter part name, OEM number or engine model..."
+      placeholder="Search vehicle brand, part name, engine model or OEM number..."
     >
     <button type="button" id="searchButton">Search</button>
   </div>
 
   <div class="filter-row" id="filters">
     <button type="button" class="filter-btn active" data-category="all">
-      All Engine Parts
+      All Automotive Parts
     </button>
   </div>
 
-  <div id="status" class="status">Loading engine parts...</div>
+  <div id="status" class="status">Loading automotive parts...</div>
 
   <div id="products" class="products"></div>
 
 </main>
 
 <footer>
-  Global Engine Parts Supplier<br>
-  Diesel Engine Spare Parts & Components
+  Global Automotive Parts Supplier<br>
+  Genuine & Aftermarket Automotive Engine Parts
 </footer>
 
 <script>
@@ -527,7 +587,7 @@ async function loadCategories(){
 
   }catch(error){
     container.innerHTML =
-      '<div class="empty">Unable to load engine parts categories. Please check the category index.</div>';
+      '<div class="empty">Unable to load automotive brands. Please check the category index.</div>';
 
     console.error("Category loading error:",error);
   }
@@ -544,14 +604,14 @@ function renderCategories(){
   allButton.type = "button";
   allButton.className = "filter-btn";
   allButton.dataset.category = "all";
-  allButton.textContent = "All Engine Parts";
+  allButton.textContent = "All Automotive Parts";
   filters.appendChild(allButton);
 
   allButton.addEventListener("click",() => selectCategory("all"));
 
   if(allCategories.length === 0){
     container.innerHTML =
-      '<div class="empty">No engine parts categories have been added yet.</div>';
+      '<div class="empty">No automotive brands have been added yet.</div>';
     updateCategoryActiveState();
     return;
   }
@@ -676,7 +736,7 @@ async function loadProducts(){
 
   }catch(error){
     status.textContent =
-      "Unable to load engine parts. Please check the product index.";
+      "Unable to load automotive parts. Please check the product index.";
 
     console.error("Product loading error:",error);
   }
@@ -703,26 +763,26 @@ function renderProducts(){
 
   if(filtered.length === 0){
     status.textContent = allProducts.length
-      ? "No matching engine parts found."
-      : "No engine parts have been uploaded yet.";
+      ? "No matching automotive parts found."
+      : "No automotive parts have been uploaded yet.";
 
     const empty = document.createElement("div");
     empty.className = "empty";
     empty.textContent =
-      "No products are currently available in this category. Please check back later or contact us.";
+      "No automotive parts are currently available in this brand. Please check back later or contact us.";
 
     container.appendChild(empty);
     return;
   }
 
   status.textContent =
-    "Showing " + filtered.length + " engine parts.";
+    "Showing " + filtered.length + " automotive parts.";
 
   filtered.forEach(item => {
     const card = document.createElement("article");
     card.className = "product";
 
-    const name = item.name || item.model || "Engine Part";
+    const name = item.name || item.model || "Automotive Engine Part";
 
     const imageBox = document.createElement("div");
     imageBox.className = "product-image";
@@ -740,7 +800,7 @@ function renderProducts(){
       ["Brand",item.brand],
       ["OEM Number",item.oem],
       ["Part Model",item.model],
-      ["Engine Models",item.engine_models],
+      ["Compatible Vehicle / Engine Models",item.engine_models],
       ["Applications",item.applications]
     ];
 
