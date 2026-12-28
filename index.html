@@ -122,6 +122,22 @@ footer{background:#101923;color:#aeb9c5;text-align:center;padding:25px 6%;font-s
 .company-footer .footer-bottom{max-width:1280px;margin:0 auto;border-top:1px solid rgba(255,255,255,.12);padding:16px 0 18px;display:flex;justify-content:space-between;gap:15px;color:#8190a0;font-size:11px}
 @media(max-width:760px){.company-footer{padding:0 5%}.company-footer .footer-inner{grid-template-columns:1fr;gap:26px;padding:36px 0 28px}.company-footer h2{font-size:20px}.company-footer .footer-bottom{flex-direction:column;gap:5px}}
 
+
+/* Popular brand directory */
+.brand-section{background:#fff}
+.brand-groups{max-width:1400px;margin:0 auto;display:grid;gap:30px}
+.brand-group h3{font-size:17px;color:#263746;margin:0 0 14px;padding-left:12px;border-left:4px solid var(--red)}
+.brand-grid{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:12px}
+.brand-tile{min-width:0;min-height:94px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:9px;padding:13px 8px;border:1px solid #e8edf2;border-radius:9px;background:#fff;color:#263746;box-shadow:0 3px 12px rgba(23,32,43,.035);transition:transform .2s,border-color .2s,box-shadow .2s}
+.brand-tile:hover{transform:translateY(-3px);border-color:var(--red);box-shadow:0 9px 20px rgba(23,32,43,.09)}
+.brand-mark{width:100%;height:34px;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.brand-mark img{display:block;max-width:100%;max-height:32px;width:auto;height:auto;object-fit:contain}
+.brand-wordmark{font-size:16px;font-weight:900;letter-spacing:-.4px;text-align:center;line-height:1.1;color:#263746;overflow-wrap:anywhere}
+.brand-tile small{font-size:11px;color:#778391;text-align:center;line-height:1.25}
+@media(max-width:1100px){.brand-grid{grid-template-columns:repeat(6,minmax(0,1fr))}}
+@media(max-width:760px){.brand-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}.brand-tile{min-height:82px;padding:10px 5px}.brand-wordmark{font-size:13px}.brand-tile small{font-size:10px}}
+@media(max-width:380px){.brand-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+
 </style>
 </head>
 <body>
@@ -166,6 +182,29 @@ footer{background:#101923;color:#aeb9c5;text-align:center;padding:25px 6%;font-s
     </div>
     <div class="categories" id="homepage-category-list">
       <div class="empty">Loading categories...</div>
+    </div>
+  </section>
+
+  
+  <section class="brand-section" id="popular-brands">
+    <div class="section-title reveal">
+      <span class="eyebrow">Popular Brands</span>
+      <h2>Explore Parts by Brand</h2>
+      <p>Find genuine engine, turbocharger, truck and construction machinery parts by manufacturer.</p>
+    </div>
+    <div class="brand-groups" id="popular-brand-list">
+      <div class="brand-group">
+        <h3>Engines &amp; Diesel Power</h3>
+        <div class="brand-grid" id="engine-brand-grid"></div>
+      </div>
+      <div class="brand-group">
+        <h3>Construction Machinery</h3>
+        <div class="brand-grid" id="machinery-brand-grid"></div>
+      </div>
+      <div class="brand-group">
+        <h3>Trucks &amp; Commercial Vehicles</h3>
+        <div class="brand-grid" id="truck-brand-grid"></div>
+      </div>
     </div>
   </section>
 
@@ -440,6 +479,52 @@ function observeReveals() {
 }
 
 document.getElementById("main-whatsapp").href = whatsappLink("product inquiry");
+
+/* Popular brand directory: logo icons with readable wordmark fallback */
+const popularBrandGroups = [
+  {target:"engine-brand-grid",items:[
+    ["Cummins","康明斯","cummins"],["Caterpillar","卡特彼勒","caterpillar"],["Perkins","珀金斯","perkins"],["Deutz","道依茨","deutz"],
+    ["Weichai","潍柴","weichai"],["Yuchai","玉柴","yuchai"],["Mitsubishi","三菱","mitsubishi"],["Yanmar","洋马","yanmar"],
+    ["Volvo Penta","沃尔沃遍达","volvopenta"],["MTU","MTU","mtu"],["Isuzu","五十铃","isuzu"],["FPT","菲亚特动力","fpt"]
+  ]},
+  {target:"machinery-brand-grid",items:[
+    ["Komatsu","小松","komatsu"],["SANY","三一","sany"],["Hitachi","日立","hitachi"],["Volvo CE","沃尔沃工程机械","volvo"],
+    ["XCMG","徐工","xcmg"],["LiuGong","柳工","liugong"],["Doosan","斗山","doosan"],["Hyundai","现代","hyundai"],
+    ["JCB","杰西博","jcb"],["John Deere","约翰迪尔","johndeere"],["Kobelco","神钢","kobelco"],["Liebherr","利勃海尔","liebherr"],
+    ["Kubota","久保田","kubota"],["Shantui","山推","shantui"],["Zoomlion","中联重科","zoomlion"],["SDLG","临工","sdlg"]
+  ]},
+  {target:"truck-brand-grid",items:[
+    ["Volvo Trucks","沃尔沃卡车","volvo"],["Mercedes-Benz","奔驰卡车","mercedesbenz"],["MAN","曼恩","man"],
+    ["Scania","斯堪尼亚","scania"],["Hino","日野","hino"],["Foton","福田","foton"],["Dongfeng","东风","dongfeng"],
+    ["Sinotruk","中国重汽","sinotruk"],["SHACMAN","陕汽","shacman"],["IVECO","依维柯","iveco"],["FAW Jiefang","一汽解放","faw"],["JAC","江淮","jac"]
+  ]}
+];
+function renderPopularBrands(){
+  popularBrandGroups.forEach(group=>{
+    const grid=document.getElementById(group.target);
+    if(!grid)return;
+    group.items.forEach(([name,localName,slug])=>{
+      const link=document.createElement("a");
+      link.className="brand-tile";
+      link.href="/all-products.html?q="+encodeURIComponent(name);
+      link.setAttribute("aria-label","Browse "+name+" products");
+      const mark=document.createElement("span");
+      mark.className="brand-mark";
+      const img=document.createElement("img");
+      img.src="https://cdn.simpleicons.org/"+slug;
+      img.alt=name+" logo";
+      img.loading="lazy";
+      img.onerror=()=>{img.remove();const word=document.createElement("span");word.className="brand-wordmark";word.textContent=name;mark.appendChild(word);};
+      mark.appendChild(img);
+      const local=document.createElement("small");
+      local.textContent=localName;
+      link.append(mark,local);
+      grid.appendChild(link);
+    });
+  });
+}
+renderPopularBrands();
+
 loadCategories();
 loadFeaturedProducts();
 observeReveals();
