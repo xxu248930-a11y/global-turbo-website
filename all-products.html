@@ -677,6 +677,16 @@ function getBrand(product) {
   return normalizeBrand(product.brand) || "Contact us";
 }
 
+// Match public vehicle-brand names to the brand identifiers used by uploaded products.
+function normalizeVehicleBrand(value) {
+  const normalized = normalize(normalizeBrand(value));
+  const aliases = {
+    cat: "caterpillar",
+    caterpillar: "caterpillar"
+  };
+  return aliases[normalized] || normalized;
+}
+
 function getImage(product) {
   return product.image ||
     (Array.isArray(product.images) ? product.images[0] : "") ||
@@ -961,7 +971,7 @@ function renderProducts() {
       !keyword || getSearchText(product).includes(keyword);
 
     const matchesBrand =
-      !brandKeyword || normalize(getBrand(product)) === brandKeyword;
+      !brandKeyword || normalizeVehicleBrand(getBrand(product)) === normalizeVehicleBrand(initialBrandFilter);
 
     const matchesSeries =
       !selectedHomepageCategory ||
