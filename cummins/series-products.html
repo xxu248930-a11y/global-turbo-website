@@ -1,6 +1,26 @@
 <!doctype html>
 <html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>康明斯系列产品</title><style>*{box-sizing:border-box}body{margin:0;font-family:Arial,"Microsoft YaHei",sans-serif;background:#f3f6fa;color:#1c2735}header{padding:35px 20px;text-align:center;background:#172331;color:white}header h1{margin:0}header p{color:#d5dde6}.wrap{max-width:1200px;margin:auto;padding:35px 20px 60px}.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}.card{background:#fff;border:1px solid #e1e7ee;border-radius:14px;overflow:hidden;box-shadow:0 8px 24px #17202b0b}.card img{width:100%;height:210px;object-fit:contain;background:white;padding:10px}.info{padding:16px;border-top:1px solid #edf0f3}.info h3{margin:0 0 8px}.info p{font-size:13px;color:#657181;margin:5px 0}.info a{display:inline-block;color:#e32630;font-weight:bold;text-decoration:none;margin:12px 12px 0 0}.actions{display:flex;gap:18px;flex-wrap:wrap}.actions a{margin-right:0}@media(max-width:900px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:520px){.grid{grid-template-columns:1fr}}.empty{padding:26px;background:white;border-radius:12px;text-align:center;color:#657181}.back{display:inline-block;margin-bottom:20px;color:#e32630;text-decoration:none;font-weight:bold}
 .pagination{display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:8px;margin:28px 0 12px}.pagination button{min-width:38px;height:38px;padding:0 12px;border:1px solid #d9dee5;border-radius:5px;background:#fff;color:#344054;font-size:14px;font-weight:600;cursor:pointer}.pagination button:hover:not(:disabled),.pagination button.active{border-color:#bd252e;background:#bd252e;color:#fff}.pagination button:disabled{opacity:.4;cursor:not-allowed}.pagination .page-summary{width:100%;text-align:center;color:#7b8490;font-size:12px;margin-top:4px}
+
+/* Unified product listing layout: 6 columns desktop, 4 columns mobile */
+@media (min-width: 761px) {
+  .products, .product-grid, .grid, #product-list, #product-grid, #products, #featured-product-list {
+    grid-template-columns: repeat(6, minmax(0, 1fr)) !important;
+  }
+}
+@media (max-width: 760px) {
+  .products, .product-grid, .grid, #product-list, #product-grid, #products, #featured-product-list {
+    grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+    gap: 8px !important;
+  }
+  .products > *, .product-grid > *, .grid > *, #product-list > *, #product-grid > *, #products > *, #featured-product-list > * {
+    min-width: 0 !important;
+  }
+  .products img, .product-grid img, .grid img, #product-list img, #product-grid img, #products img, #featured-product-list img {
+    max-width: 100%;
+    object-fit: contain;
+  }
+}
 </style></head>
 <body><header><h1 id="title">Cummins Series</h1><p>康明斯发动机系列产品</p></header><main class="wrap"><a class="back" href="cummins.html">← 返回康明斯系列目录</a><div id="products" class="grid"><div class="empty">正在加载产品…</div></div></main>
 <script>
