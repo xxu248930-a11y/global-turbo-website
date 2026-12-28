@@ -133,6 +133,13 @@
     object-fit: contain;
   }
 }
+
+/* Equal-height product cards and aligned actions */
+.products>.product{display:flex;flex-direction:column;height:100%}
+.products>.product .product-info,.products>.product .info{display:flex;flex-direction:column;flex:1;min-width:0}
+.products>.product h2,.products>.product h3{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden;min-height:4.5em;line-height:1.5}
+.products>.product .product-actions,.products>.product .actions{margin-top:auto;padding-top:14px}
+
 </style>
 </head>
 
