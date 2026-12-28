@@ -21,6 +21,14 @@
     object-fit: contain;
   }
 }
+
+/* Equal-height product cards and aligned actions */
+.card{display:flex;flex-direction:column;height:100%;min-width:0}
+.card .info{display:flex;flex-direction:column;flex:1;min-width:0}
+.card .info h3{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden;min-height:4.5em;line-height:1.5}
+.card .actions{margin-top:auto;padding-top:14px;display:flex;gap:8px}
+.card .actions a{flex:1;min-height:40px;display:flex;align-items:center;justify-content:center;text-align:center}
+
 </style></head>
 <body><header><h1 id="title">Cummins Series</h1><p>康明斯发动机系列产品</p></header><main class="wrap"><a class="back" href="cummins.html">← 返回康明斯系列目录</a><div id="products" class="grid"><div class="empty">正在加载产品…</div></div></main>
 <script>
