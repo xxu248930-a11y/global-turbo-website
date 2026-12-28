@@ -119,6 +119,22 @@
 .product-info h2,.product-info h3{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden;min-height:4.5em;line-height:1.5}
 .product-actions,.product-buttons{margin-top:auto;padding-top:14px}
 
+
+/* Vehicle and equipment brand directory */
+.vehicle-brand-section{margin-top:48px;padding-top:30px;border-top:1px solid #e5e7eb}
+.vehicle-brand-section h2{text-align:center;margin:0 0 8px;color:#252b34;font-size:25px}
+.vehicle-brand-section .section-intro{text-align:center;color:#68717d;margin:0 0 24px;line-height:1.6}
+.vehicle-brand-group{margin:26px 0 34px}
+.vehicle-brand-group h3{font-size:17px;color:#252b34;margin:0 0 14px;padding-left:12px;border-left:4px solid #e32630}
+.vehicle-brand-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(125px,1fr));gap:12px}
+.vehicle-brand-tile{min-width:0;min-height:104px;padding:13px 9px;background:#fff;border:1px solid #e8eaee;border-radius:9px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;text-align:center;text-decoration:none;color:#343b45;transition:transform .2s,border-color .2s,box-shadow .2s}
+.vehicle-brand-tile:hover{transform:translateY(-3px);border-color:#e32630;box-shadow:0 7px 18px rgba(0,0,0,.06)}
+.vehicle-brand-mark{height:38px;width:100%;display:flex;align-items:center;justify-content:center}
+.vehicle-brand-mark img{max-width:92px;max-height:34px;object-fit:contain}
+.vehicle-brand-wordmark{font-size:14px;font-weight:800;color:#252b34;overflow-wrap:anywhere}
+.vehicle-brand-tile small{font-size:11px;color:#7b8490;line-height:1.35}
+@media(max-width:760px){.vehicle-brand-section{margin-top:34px;padding-top:24px}.vehicle-brand-section h2{font-size:21px}.vehicle-brand-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.vehicle-brand-tile{min-height:92px;padding:10px 5px}.vehicle-brand-mark img{max-width:76px}.vehicle-brand-tile small{font-size:10px}}
+
 </style>
 </head>
 <body>
@@ -184,6 +200,66 @@ fetch("/brands-index.json")
     document.getElementById("brand-list").innerHTML =
       "<p>Unable to load brands. Please try again later.</p >";
   });
+</script>
+
+<section class="vehicle-brand-section" aria-labelledby="vehicle-brand-title">
+  <h2 id="vehicle-brand-title">Browse by Engine, Machinery &amp; Vehicle Brand</h2>
+  <p class="section-intro">Explore turbocharger and related parts by the engine, equipment or vehicle brand you work with.</p>
+  <div class="vehicle-brand-group">
+    <h3>Engines &amp; Diesel Power</h3>
+    <div class="vehicle-brand-grid" id="engine-brand-grid"></div>
+  </div>
+  <div class="vehicle-brand-group">
+    <h3>Construction Machinery</h3>
+    <div class="vehicle-brand-grid" id="machinery-brand-grid"></div>
+  </div>
+  <div class="vehicle-brand-group">
+    <h3>Trucks &amp; Commercial Vehicles</h3>
+    <div class="vehicle-brand-grid" id="truck-brand-grid"></div>
+  </div>
+</section>
+<script>
+/* Same 40 engine, machinery and truck brands as the homepage directory */
+const popularBrandGroups = [
+  {target:"engine-brand-grid",items:[
+    ["Cummins","康明斯","cummins"],["Caterpillar","卡特彼勒","caterpillar"],["Perkins","珀金斯","perkins"],["Deutz","道依茨","deutz"],
+    ["Weichai","潍柴","weichai"],["Yuchai","玉柴","yuchai"],["Mitsubishi","三菱","mitsubishi"],["Yanmar","洋马","yanmar"],
+    ["Volvo Penta","沃尔沃遍达","volvopenta"],["MTU","MTU","mtu"],["Isuzu","五十铃","isuzu"],["FPT","菲亚特动力","fpt"]
+  ]},
+  {target:"machinery-brand-grid",items:[
+    ["Komatsu","小松","komatsu"],["SANY","三一","sany"],["Hitachi","日立","hitachi"],["Volvo CE","沃尔沃工程机械","volvo"],
+    ["XCMG","徐工","xcmg"],["LiuGong","柳工","liugong"],["Doosan","斗山","doosan"],["Hyundai","现代","hyundai"],
+    ["JCB","杰西博","jcb"],["John Deere","约翰迪尔","johndeere"],["Kobelco","神钢","kobelco"],["Liebherr","利勃海尔","liebherr"],
+    ["Kubota","久保田","kubota"],["Shantui","山推","shantui"],["Zoomlion","中联重科","zoomlion"],["SDLG","临工","sdlg"]
+  ]},
+  {target:"truck-brand-grid",items:[
+    ["Volvo Trucks","沃尔沃卡车","volvo"],["Mercedes-Benz","奔驰卡车","mercedesbenz"],["MAN","曼恩","man"],
+    ["Scania","斯堪尼亚","scania"],["Hino","日野","hino"],["Foton","福田","foton"],["Dongfeng","东风","dongfeng"],
+    ["Sinotruk","中国重汽","sinotruk"],["SHACMAN","陕汽","shacman"],["IVECO","依维柯","iveco"],["FAW Jiefang","一汽解放","faw"],["JAC","江淮","jac"]
+  ]}
+];
+popularBrandGroups.forEach(group=>{
+  const grid=document.getElementById(group.target);
+  if(!grid)return;
+  group.items.forEach(([name,localName,slug])=>{
+    const link=document.createElement("a");
+    link.className="vehicle-brand-tile";
+    link.href="/all-products.html?q="+encodeURIComponent(name);
+    link.setAttribute("aria-label","Browse "+name+" products");
+    const mark=document.createElement("span");
+    mark.className="vehicle-brand-mark";
+    const img=document.createElement("img");
+    img.src="https://cdn.simpleicons.org/"+slug;
+    img.alt=name+" logo";
+    img.loading="lazy";
+    img.onerror=()=>{img.remove();const word=document.createElement("span");word.className="vehicle-brand-wordmark";word.textContent=name;mark.appendChild(word);};
+    mark.appendChild(img);
+    const local=document.createElement("small");
+    local.textContent=localName;
+    link.append(mark,local);
+    grid.appendChild(link);
+  });
+});
 </script>
 
   </main>
