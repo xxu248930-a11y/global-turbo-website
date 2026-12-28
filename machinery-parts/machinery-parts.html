@@ -687,6 +687,7 @@ function updateCategoryActiveState(){
 
 function selectCategory(category){
   selectedCategory = category;
+  currentPage = 1;
 
   updateCategoryActiveState();
   renderProducts();
