@@ -531,6 +531,15 @@
     object-fit: contain;
   }
 }
+
+/* Equal-height product cards and aligned actions */
+.product-card{display:flex;flex-direction:column;height:100%}
+.product-info{display:flex;flex-direction:column;flex:1;min-width:0}
+.product-name{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden;min-height:4.5em;line-height:1.5}
+.product-meta{margin-top:10px}
+.product-actions{margin-top:auto}
+.product-actions a{min-height:40px;display:flex;align-items:center;justify-content:center}
+
 </style>
 </head>
 
