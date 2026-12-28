@@ -477,6 +477,8 @@ footer{background:#202630}
 .company-footer .footer-bottom{max-width:1280px;margin:0 auto;border-top:1px solid rgba(255,255,255,.12);padding:16px 0 18px;display:flex;justify-content:space-between;gap:15px;color:#8190a0;font-size:11px}
 @media(max-width:760px){.company-footer{padding:0 5%}.company-footer .footer-inner{grid-template-columns:1fr;gap:26px;padding:36px 0 28px}.company-footer h2{font-size:20px}.company-footer .footer-bottom{flex-direction:column;gap:5px}}
 
+
+.pagination{display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:8px;margin:28px 0 12px}.pagination button{min-width:38px;height:38px;padding:0 12px;border:1px solid #d9dee5;border-radius:5px;background:#fff;color:#344054;font-size:14px;font-weight:600;cursor:pointer}.pagination button:hover:not(:disabled),.pagination button.active{border-color:#bd252e;background:#bd252e;color:#fff}.pagination button:disabled{opacity:.4;cursor:not-allowed}.pagination .page-summary{width:100%;text-align:center;color:#7b8490;font-size:12px;margin-top:4px}
 </style>
 </head>
 
@@ -542,6 +544,7 @@ footer{background:#202630}
   <div id="status" class="status">Loading automotive parts...</div>
 
   <div id="products" class="products"></div>
+  <nav class="pagination" id="product-pagination" aria-label="Product pages"></nav>
 
 </main>
 
@@ -869,6 +872,23 @@ async function loadProducts(){
   }
 }
 
+
+const PRODUCTS_PER_PAGE = 24;
+let currentPage = 1;
+function renderPageControls(host,totalItems){
+ host.innerHTML='';
+ const totalPages=Math.ceil(totalItems/PRODUCTS_PER_PAGE);
+ if(totalPages<=1)return;
+ const add=(label,page,disabled=false,active=false)=>{const b=document.createElement('button');b.type='button';b.textContent=label;b.disabled=disabled;if(active)b.className='active';b.addEventListener('click',()=>{currentPage=page;renderProducts();window.scrollTo({top:document.querySelector('main')?.offsetTop||0,behavior:'smooth'});});host.appendChild(b);};
+ add('Previous',Math.max(1,currentPage-1),currentPage===1);
+ const first=Math.max(1,currentPage-2),last=Math.min(totalPages,currentPage+2);
+ if(first>1){add('1',1);if(first>2){const d=document.createElement('span');d.textContent='…';host.appendChild(d);}}
+ for(let p=first;p<=last;p++)add(String(p),p,false,p===currentPage);
+ if(last<totalPages){if(last<totalPages-1){const d=document.createElement('span');d.textContent='…';host.appendChild(d);}add(String(totalPages),totalPages);}
+ add('Next',Math.min(totalPages,currentPage+1),currentPage===totalPages);
+ const summary=document.createElement('div');summary.className='page-summary';summary.textContent='Page '+currentPage+' of '+totalPages+' · '+totalItems+' products';host.appendChild(summary);
+}
+
 function renderProducts(){
   const keyword = document
     .getElementById("searchInput")
@@ -887,6 +907,10 @@ function renderProducts(){
   });
 
   container.innerHTML = "";
+  const totalPages = Math.max(1, Math.ceil(filtered.length / PRODUCTS_PER_PAGE));
+  currentPage = Math.min(currentPage, totalPages);
+  const pageItems = filtered.slice((currentPage - 1) * PRODUCTS_PER_PAGE, currentPage * PRODUCTS_PER_PAGE);
+  const pager = document.getElementById("product-pagination");
 
   if(filtered.length === 0){
     status.textContent = allProducts.length
@@ -905,7 +929,7 @@ function renderProducts(){
   status.textContent =
     "Showing " + filtered.length + " automotive parts.";
 
-  filtered.forEach(item => {
+  pageItems.forEach(item => {
     const card = document.createElement("article");
     card.className = "product";
 
@@ -955,13 +979,14 @@ function renderProducts(){
     card.appendChild(info);
     container.appendChild(card);
   });
+  renderPageControls(pager, filtered.length);
 }
 
 document.getElementById("searchButton")
-  .addEventListener("click",renderProducts);
+  .addEventListener("click",()=>{currentPage=1;renderProducts();});
 
 document.getElementById("searchInput")
-  .addEventListener("input",renderProducts);
+  .addEventListener("input",()=>{currentPage=1;renderProducts();});
 
 async function init(){
   await Promise.all([
