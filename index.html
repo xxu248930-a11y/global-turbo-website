@@ -138,6 +138,26 @@ footer{background:#101923;color:#aeb9c5;text-align:center;padding:25px 6%;font-s
 @media(max-width:760px){.brand-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}.brand-tile{min-height:82px;padding:10px 5px}.brand-wordmark{font-size:13px}.brand-tile small{font-size:10px}}
 @media(max-width:380px){.brand-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
 
+
+/* Unified product listing layout: 6 columns desktop, 4 columns mobile */
+@media (min-width: 761px) {
+  .products, .product-grid, .grid, #product-list, #product-grid, #products, #featured-product-list {
+    grid-template-columns: repeat(6, minmax(0, 1fr)) !important;
+  }
+}
+@media (max-width: 760px) {
+  .products, .product-grid, .grid, #product-list, #product-grid, #products, #featured-product-list {
+    grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+    gap: 8px !important;
+  }
+  .products > *, .product-grid > *, .grid > *, #product-list > *, #product-grid > *, #products > *, #featured-product-list > * {
+    min-width: 0 !important;
+  }
+  .products img, .product-grid img, .grid img, #product-list img, #product-grid img, #products img, #featured-product-list img {
+    max-width: 100%;
+    object-fit: contain;
+  }
+}
 </style>
 </head>
 <body>
