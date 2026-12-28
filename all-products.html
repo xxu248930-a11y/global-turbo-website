@@ -425,6 +425,8 @@ footer {
 <script>
 const list = document.getElementById("product-list");
 const searchInput = document.getElementById("product-search");
+const initialSearch = new URLSearchParams(window.location.search).get("q") || "";
+searchInput.value = initialSearch;
 const resultInfo = document.getElementById("result-info");
 
 let allProducts = [];
