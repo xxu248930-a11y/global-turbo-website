@@ -244,7 +244,7 @@ popularBrandGroups.forEach(group=>{
   group.items.forEach(([name,localName,slug])=>{
     const link=document.createElement("a");
     link.className="vehicle-brand-tile";
-    link.href="/all-products.html?q="+encodeURIComponent(name);
+    link.href="/all-products.html?brand="+encodeURIComponent(name);
     link.setAttribute("aria-label","Browse "+name+" products");
     const mark=document.createElement("span");
     mark.className="vehicle-brand-mark";
