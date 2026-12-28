@@ -594,7 +594,9 @@ footer {
 <script>
 const list = document.getElementById("product-list");
 const searchInput = document.getElementById("product-search");
-const initialSearch = new URLSearchParams(window.location.search).get("q") || "";
+const pageParams = new URLSearchParams(window.location.search);
+const initialSearch = pageParams.get("q") || "";
+const initialBrandFilter = pageParams.get("brand") || "";
 searchInput.value = initialSearch;
 const resultInfo = document.getElementById("result-info");
 
@@ -953,15 +955,19 @@ function renderPagination(totalPages, totalItems, startIndex, endIndex) {
 function renderProducts() {
   const keyword = normalize(searchInput.value);
 
+  const brandKeyword = normalize(initialBrandFilter);
   const filtered = allProducts.filter(product => {
     const matchesSearch =
       !keyword || getSearchText(product).includes(keyword);
+
+    const matchesBrand =
+      !brandKeyword || normalize(getBrand(product)) === brandKeyword;
 
     const matchesSeries =
       !selectedHomepageCategory ||
       matchesHomepageSeries(product, selectedHomepageCategory);
 
-    return matchesSearch && matchesSeries;
+    return matchesSearch && matchesBrand && matchesSeries;
   });
 
   const totalPages = Math.max(1, Math.ceil(filtered.length / PRODUCTS_PER_PAGE));
@@ -972,6 +978,7 @@ function renderProducts() {
   list.innerHTML = "";
 
   resultInfo.textContent =
+    (initialBrandFilter ? initialBrandFilter + " — " : "") +
     (selectedHomepageCategory ? selectedHomepageCategory.name + " — " : "") +
     "Showing " + filtered.length + " of " + allProducts.length + " products";
 
