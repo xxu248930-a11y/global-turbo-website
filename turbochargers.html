@@ -92,6 +92,26 @@
 .company-footer .footer-bottom{max-width:1280px;margin:0 auto;border-top:1px solid rgba(255,255,255,.12);padding:16px 0 18px;display:flex;justify-content:space-between;gap:15px;color:#8190a0;font-size:11px}
 @media(max-width:760px){.company-footer{padding:0 5%}.company-footer .footer-inner{grid-template-columns:1fr;gap:26px;padding:36px 0 28px}.company-footer h2{font-size:20px}.company-footer .footer-bottom{flex-direction:column;gap:5px}}
 
+
+/* Unified product listing layout: 6 columns desktop, 4 columns mobile */
+@media (min-width: 761px) {
+  .products, .product-grid, .grid, #product-list, #product-grid, #products, #featured-product-list {
+    grid-template-columns: repeat(6, minmax(0, 1fr)) !important;
+  }
+}
+@media (max-width: 760px) {
+  .products, .product-grid, .grid, #product-list, #product-grid, #products, #featured-product-list {
+    grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+    gap: 8px !important;
+  }
+  .products > *, .product-grid > *, .grid > *, #product-list > *, #product-grid > *, #products > *, #featured-product-list > * {
+    min-width: 0 !important;
+  }
+  .products img, .product-grid img, .grid img, #product-list img, #product-grid img, #products img, #featured-product-list img {
+    max-width: 100%;
+    object-fit: contain;
+  }
+}
 </style>
 </head>
 <body>
