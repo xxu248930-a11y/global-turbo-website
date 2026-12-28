@@ -158,6 +158,14 @@ footer{background:#101923;color:#aeb9c5;text-align:center;padding:25px 6%;font-s
     object-fit: contain;
   }
 }
+
+/* Equal-height product cards and aligned actions */
+.product{display:flex;flex-direction:column;height:100%}
+.product-info{display:flex;flex-direction:column;flex:1;min-width:0}
+.product-info h3{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden;min-height:4.5em;line-height:1.5}
+.product-actions{margin-top:auto;padding-top:14px}
+.product-actions a{min-height:38px;display:flex;align-items:center;justify-content:center}
+
 </style>
 </head>
 <body>
