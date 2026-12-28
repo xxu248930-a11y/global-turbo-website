@@ -704,186 +704,160 @@
 
 const PRODUCTS_PER_PAGE = 24;
 let currentPage = 1;
-function renderPageControls(host,totalItems){
- host.innerHTML='';
- const totalPages=Math.ceil(totalItems/PRODUCTS_PER_PAGE);
- if(totalPages<=1)return;
- const add=(label,page,disabled=false,active=false)=>{const b=document.createElement('button');b.type='button';b.textContent=label;b.disabled=disabled;if(active)b.className='active';b.addEventListener('click',()=>{currentPage=page;renderProducts();window.scrollTo({top:document.querySelector('main')?.offsetTop||0,behavior:'smooth'});});host.appendChild(b);};
- add('Previous',Math.max(1,currentPage-1),currentPage===1);
- const first=Math.max(1,currentPage-2),last=Math.min(totalPages,currentPage+2);
- if(first>1){add('1',1);if(first>2){const d=document.createElement('span');d.textContent='…';host.appendChild(d);}}
- for(let p=first;p<=last;p++)add(String(p),p,false,p===currentPage);
- if(last<totalPages){if(last<totalPages-1){const d=document.createElement('span');d.textContent='…';host.appendChild(d);}add(String(totalPages),totalPages);}
- add('Next',Math.min(totalPages,currentPage+1),currentPage===totalPages);
- const summary=document.createElement('div');summary.className='page-summary';summary.textContent='Page '+currentPage+' of '+totalPages+' · '+totalItems+' products';host.appendChild(summary);
+let brandProducts = [];
+
+function renderProducts() {
+  const visibleProducts = brandProducts.filter(product =>
+    product.image || (Array.isArray(product.images) && product.images[0])
+  );
+  const totalPages = Math.max(1, Math.ceil(visibleProducts.length / PRODUCTS_PER_PAGE));
+  currentPage = Math.min(Math.max(1, currentPage), totalPages);
+  const pageProducts = visibleProducts.slice(
+    (currentPage - 1) * PRODUCTS_PER_PAGE,
+    currentPage * PRODUCTS_PER_PAGE
+  );
+  grid.innerHTML = "";
+
+  pageProducts.forEach(product => {
+    const image = product.image || (Array.isArray(product.images) ? product.images[0] : "");
+    const model = product.model || product.name || "";
+    const productName = product.name || model;
+    const oem = product.oem || "";
+    const card = document.createElement("article");
+    card.className = "product-card";
+
+    const imageBox = document.createElement("div");
+    imageBox.className = "product-image";
+    const img = document.createElement("img");
+    img.src = image;
+    img.alt = productName;
+    img.loading = "lazy";
+    imageBox.appendChild(img);
+
+    const info = document.createElement("div");
+    info.className = "product-info";
+    const name = document.createElement("div");
+    name.className = "product-name";
+    name.textContent = productName;
+    info.appendChild(name);
+
+    const meta = document.createElement("div");
+    meta.className = "product-meta";
+    const modelRow = document.createElement("div");
+    modelRow.className = "meta-row";
+    const modelLabel = document.createElement("span");
+    modelLabel.className = "meta-label";
+    modelLabel.textContent = "Model:";
+    const modelValue = document.createElement("span");
+    modelValue.className = "meta-value";
+    modelValue.textContent = model;
+    modelRow.append(modelLabel, modelValue);
+    meta.appendChild(modelRow);
+
+    if (oem) {
+      const oemRow = document.createElement("div");
+      oemRow.className = "meta-row";
+      const oemLabel = document.createElement("span");
+      oemLabel.className = "meta-label";
+      oemLabel.textContent = "OEM:";
+      const oemValue = document.createElement("span");
+      oemValue.className = "meta-value";
+      oemValue.textContent = oem;
+      oemRow.append(oemLabel, oemValue);
+      meta.appendChild(oemRow);
+    }
+    info.appendChild(meta);
+
+    const actions = document.createElement("div");
+    actions.className = "product-actions";
+    const details = document.createElement("a");
+    details.className = "details";
+    details.href = product.product_id
+      ? "/product-details?type=turbo&id=" + encodeURIComponent(product.product_id)
+      : "/product-details?type=turbo&name=" + encodeURIComponent(product.name || product.model || "");
+    details.textContent = "Details";
+    const quote = document.createElement("a");
+    quote.className = "quote";
+    quote.href = "https://wa.me/8617377554610";
+    quote.target = "_blank";
+    quote.rel = "noopener";
+    quote.textContent = "Request a Quote";
+    actions.append(details, quote);
+
+    card.append(imageBox, info, actions);
+    grid.appendChild(card);
+  });
+
+  renderPageControls(pager, visibleProducts.length);
 }
 
-   fetch("/products-index.json?v=" + Date.now(), { cache: "no-store" })
+function renderPageControls(host, totalItems) {
+  host.innerHTML = "";
+  const totalPages = Math.ceil(totalItems / PRODUCTS_PER_PAGE);
+  if (totalPages <= 1) return;
+
+  const add = (label, page, disabled = false, active = false) => {
+    const button = document.createElement("button");
+    button.type = "button";
+    button.textContent = label;
+    button.disabled = disabled;
+    if (active) button.className = "active";
+    button.addEventListener("click", () => {
+      currentPage = page;
+      renderProducts();
+      window.scrollTo({ top: grid.getBoundingClientRect().top + window.scrollY - 100, behavior: "smooth" });
+    });
+    host.appendChild(button);
+  };
+
+  add("Previous", Math.max(1, currentPage - 1), currentPage === 1);
+  const first = Math.max(1, currentPage - 2);
+  const last = Math.min(totalPages, currentPage + 2);
+  if (first > 1) {
+    add("1", 1);
+    if (first > 2) {
+      const dots = document.createElement("span");
+      dots.textContent = "…";
+      host.appendChild(dots);
+    }
+  }
+  for (let page = first; page <= last; page++) add(String(page), page, false, page === currentPage);
+  if (last < totalPages) {
+    if (last < totalPages - 1) {
+      const dots = document.createElement("span");
+      dots.textContent = "…";
+      host.appendChild(dots);
+    }
+    add(String(totalPages), totalPages);
+  }
+  add("Next", Math.min(totalPages, currentPage + 1), currentPage === totalPages);
+
+  const summary = document.createElement("div");
+  summary.className = "page-summary";
+  summary.textContent = "Page " + currentPage + " of " + totalPages + " · " + totalItems + " products";
+  host.appendChild(summary);
+}
+
+fetch("/products-index.json?v=" + Date.now(), { cache: "no-store" })
   .then(response => {
+    if (!response.ok) throw new Error("Product index not found");
+    return response.json();
+  })
+  .then(products => {
+    if (!Array.isArray(products)) throw new Error("Invalid product index");
+    brandProducts = products.filter(product =>
+      normalizeBrand(product.brand) === normalizeBrand(brandName)
+    );
+    currentPage = 1;
+    renderProducts();
+  })
+  .catch(error => {
+    console.error("Product loading error:", error);
+    grid.innerHTML = '<div class="empty">Products could not be loaded. Please try again later.</div>';
+    pager.innerHTML = "";
+  });
 
-        if (!response.ok) {
-          throw new Error("Product index not found");
-        }
-
-        return response.json();
-
-      })
-      .then(products => {
-
-        if (!Array.isArray(products)) {
-          throw new Error("Invalid product index");
-        }
-
-        const filtered = products.filter(product =>
-          normalizeBrand(product.brand) === normalizeBrand(brandName)
-        );
-
-        grid.innerHTML = "";
-
-        if (filtered.length === 0) {
-
-          grid.innerHTML =
-            '<div class="empty">No products found for this brand.</div>';
-
-          return;
-
-        }
-
-        const visibleProducts = filtered.filter(product => product.image || (Array.isArray(product.images) && product.images[0]));
-        const totalPages = Math.max(1, Math.ceil(visibleProducts.length / PRODUCTS_PER_PAGE));
-        currentPage = Math.min(currentPage, totalPages);
-        const pageProducts = visibleProducts.slice((currentPage - 1) * PRODUCTS_PER_PAGE, currentPage * PRODUCTS_PER_PAGE);
-        let displayedCount = 0;
-
-        pageProducts.forEach(product => {
-
-          const image = product.image ||
-            (Array.isArray(product.images) ? product.images[0] : "");
-
-          if (!image) return;
-
-          const model = product.model || product.name || "";
-          const productName = product.name || model;
-          const oem = product.oem || "";
-
-          const detailSlug =
-            product.slug ||
-            (makeSlug(normalizeBrand(product.brand)) + "-" + makeSlug(model));
-
-          const card = document.createElement("article");
-          card.className = "product-card";
-
-          const imageBox = document.createElement("div");
-          imageBox.className = "product-image";
-
-      if (image) {
-  const img = document.createElement("img");
-  img.src = image;
-  img.alt = productName;
-  img.loading = "lazy";
-  imageBox.appendChild(img);
-} else {
-  imageBox.textContent = "Product image coming soon";
-}
-
-          const info = document.createElement("div");
-          info.className = "product-info";
-
-          const name = document.createElement("div");
-          name.className = "product-name";
-          name.textContent = productName;
-
-          info.appendChild(name);
-
-          const meta = document.createElement("div");
-          meta.className = "product-meta";
-
-          const modelRow = document.createElement("div");
-          modelRow.className = "meta-row";
-
-          const modelLabel = document.createElement("span");
-          modelLabel.className = "meta-label";
-          modelLabel.textContent = "Model:";
-
-          const modelValue = document.createElement("span");
-          modelValue.className = "meta-value";
-          modelValue.textContent = model;
-
-          modelRow.appendChild(modelLabel);
-          modelRow.appendChild(modelValue);
-          meta.appendChild(modelRow);
-
-          if (oem) {
-
-            const oemRow = document.createElement("div");
-            oemRow.className = "meta-row";
-
-            const oemLabel = document.createElement("span");
-            oemLabel.className = "meta-label";
-            oemLabel.textContent = "OEM:";
-
-            const oemValue = document.createElement("span");
-            oemValue.className = "meta-value";
-            oemValue.textContent = oem;
-
-            oemRow.appendChild(oemLabel);
-            oemRow.appendChild(oemValue);
-            meta.appendChild(oemRow);
-
-          }
-
-          info.appendChild(meta);
-
-          const actions = document.createElement("div");
-          actions.className = "product-actions";
-
-          const details = document.createElement("a");
-          details.className = "details";
-         details.href = product.product_id
-            ? "/product-details?type=turbo&id=" + encodeURIComponent(product.product_id)
-            : "/product-details?type=turbo&name=" + encodeURIComponent(product.name || product.model || "");
-          details.textContent = "Details";
-
-          const quote = document.createElement("a");
-          quote.className = "quote";
-          quote.href = "https://wa.me/8617377554610";
-          quote.target = "_blank";
-          quote.rel = "noopener";
-          quote.textContent = "Request a Quote";
-
-          actions.appendChild(details);
-          actions.appendChild(quote);
-
-          card.appendChild(imageBox);
-          card.appendChild(info);
-          card.appendChild(actions);
-
-          grid.appendChild(card);
-
-          displayedCount++;
-
-        });
-
-        renderPageControls(pager, visibleProducts.length);
-
-        if (displayedCount === 0) {
-
-          grid.innerHTML =
-            '<div class="empty">No products with images are available for this brand.</div>';
-
-        }
-
-      })
-      .catch(error => {
-
-        console.error("Product loading error:", error);
-
-        grid.innerHTML =
-          '<div class="empty">Products could not be loaded. Please try again later.</div>';
-
-      });
-
-  </script>
+</script>
   
 <script src="/watermark.js"></script>
 
