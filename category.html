@@ -602,6 +602,7 @@ async function loadCategoryPage() {
 document.getElementById("all-products-btn")
   .addEventListener("click", function() {
     selectedSubcategory = "all";
+    currentPage = 1;
     renderSubcategories();
     renderProducts();
   });
