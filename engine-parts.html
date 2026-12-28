@@ -312,7 +312,62 @@ footer{
 
 /* Automotive parts page visual refresh */
 body{background:#f7f8fa;color:#252b35}
-.site-nav{background:#fff;border-bottom:1px solid #e7e9ed}
+.site-nav{
+  position:sticky;
+  top:0;
+  z-index:30;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:22px;
+  padding:15px 6%;
+  background:rgba(255,255,255,.97);
+  border-bottom:1px solid #e7e9ed;
+  box-shadow:0 3px 14px rgba(20,30,45,.035);
+  backdrop-filter:blur(12px);
+}
+.site-brand{
+  flex:0 0 auto;
+  color:#202630;
+  font-size:21px;
+  font-weight:800;
+  letter-spacing:.4px;
+  text-decoration:none;
+  white-space:nowrap;
+}
+.site-brand span{color:#e52b2b}
+.site-nav nav{
+  display:flex;
+  align-items:center;
+  justify-content:flex-end;
+  flex-wrap:wrap;
+  gap:8px 19px;
+}
+.site-nav nav a{
+  color:#354152;
+  font-size:13px;
+  font-weight:700;
+  line-height:1.5;
+  text-decoration:none;
+  transition:color .2s;
+}
+.site-nav nav a:hover{color:#e52b2b}
+.site-nav nav a.site-contact{
+  color:#fff;
+  background:#e52b2b;
+  padding:9px 15px;
+  border-radius:5px;
+}
+.site-nav nav a.site-contact:hover{background:#c91d27;color:#fff}
+@media(max-width:1050px){
+  .site-nav{align-items:flex-start;flex-direction:column;gap:10px;padding:13px 5%}
+  .site-nav nav{justify-content:flex-start;gap:7px 15px}
+}
+@media(max-width:550px){
+  .site-brand{font-size:18px}
+  .site-nav nav{gap:7px 12px}
+  .site-nav nav a{font-size:12px}
+}
 .hero{
   background:linear-gradient(115deg,#fff 0%,#f4f6f8 58%,#fff 100%);
   color:#222b36;
