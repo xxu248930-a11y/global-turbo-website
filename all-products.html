@@ -248,6 +248,43 @@ nav a:hover,
   border-color: #991c24;
 }
 
+.pagination{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  flex-wrap:wrap;
+  gap:8px;
+  margin:30px 0 12px;
+}
+.pagination button{
+  min-width:38px;
+  height:38px;
+  padding:0 12px;
+  border:1px solid #d9dee5;
+  border-radius:5px;
+  background:#fff;
+  color:#344054;
+  font-size:14px;
+  font-weight:600;
+  cursor:pointer;
+}
+.pagination button:hover:not(:disabled),
+.pagination button.active{
+  border-color:#bd252e;
+  background:#bd252e;
+  color:#fff;
+}
+.pagination button:disabled{
+  opacity:.4;
+  cursor:not-allowed;
+}
+.pagination .page-summary{
+  width:100%;
+  text-align:center;
+  color:#7b8490;
+  font-size:12px;
+  margin-top:4px;
+}
 .empty {
   grid-column: 1 / -1;
   background: white;
@@ -398,6 +435,8 @@ footer {
     <div class="empty">Loading products...</div>
   </section>
 
+  <nav class="pagination" id="product-pagination" aria-label="Product pages"></nav>
+
 </main>
 
 <footer class="company-footer">
@@ -432,6 +471,9 @@ const resultInfo = document.getElementById("result-info");
 let allProducts = [];
 let homepageCategories = [];
 let selectedHomepageCategory = null;
+const PRODUCTS_PER_PAGE = 24;
+let currentPage = 1;
+const pagination = document.getElementById("product-pagination");
 
 const productSources = [
   {
@@ -586,6 +628,7 @@ function buildSeriesMenu() {
 
     button.addEventListener("click", () => {
       selectedHomepageCategory = category;
+      currentPage = 1;
       searchInput.value = "";
 
       document.getElementById("series-dropdown").classList.remove("show");
@@ -701,6 +744,82 @@ function createCard(product) {
   return card;
 }
 
+function renderPagination(totalPages, totalItems, startIndex, endIndex) {
+  pagination.innerHTML = "";
+
+  if (totalPages <= 1) return;
+
+  const previous = document.createElement("button");
+  previous.type = "button";
+  previous.textContent = "Previous";
+  previous.disabled = currentPage === 1;
+  previous.addEventListener("click", () => {
+    currentPage = Math.max(1, currentPage - 1);
+    renderProducts();
+    window.scrollTo({ top: document.querySelector(".toolbar").offsetTop - 20, behavior: "smooth" });
+  });
+  pagination.appendChild(previous);
+
+  const firstPage = Math.max(1, currentPage - 2);
+  const lastPage = Math.min(totalPages, currentPage + 2);
+
+  if (firstPage > 1) {
+    const first = document.createElement("button");
+    first.type = "button";
+    first.textContent = "1";
+    first.addEventListener("click", () => { currentPage = 1; renderProducts(); });
+    pagination.appendChild(first);
+    if (firstPage > 2) {
+      const dots = document.createElement("span");
+      dots.textContent = "…";
+      pagination.appendChild(dots);
+    }
+  }
+
+  for (let page = firstPage; page <= lastPage; page++) {
+    const button = document.createElement("button");
+    button.type = "button";
+    button.textContent = String(page);
+    button.className = page === currentPage ? "active" : "";
+    button.setAttribute("aria-current", page === currentPage ? "page" : "false");
+    button.addEventListener("click", () => {
+      currentPage = page;
+      renderProducts();
+      window.scrollTo({ top: document.querySelector(".toolbar").offsetTop - 20, behavior: "smooth" });
+    });
+    pagination.appendChild(button);
+  }
+
+  if (lastPage < totalPages) {
+    if (lastPage < totalPages - 1) {
+      const dots = document.createElement("span");
+      dots.textContent = "…";
+      pagination.appendChild(dots);
+    }
+    const last = document.createElement("button");
+    last.type = "button";
+    last.textContent = String(totalPages);
+    last.addEventListener("click", () => { currentPage = totalPages; renderProducts(); });
+    pagination.appendChild(last);
+  }
+
+  const next = document.createElement("button");
+  next.type = "button";
+  next.textContent = "Next";
+  next.disabled = currentPage === totalPages;
+  next.addEventListener("click", () => {
+    currentPage = Math.min(totalPages, currentPage + 1);
+    renderProducts();
+    window.scrollTo({ top: document.querySelector(".toolbar").offsetTop - 20, behavior: "smooth" });
+  });
+  pagination.appendChild(next);
+
+  const summary = document.createElement("div");
+  summary.className = "page-summary";
+  summary.textContent = "Showing " + startIndex + "–" + endIndex + " of " + totalItems + " products · Page " + currentPage + " of " + totalPages;
+  pagination.appendChild(summary);
+}
+
 function renderProducts() {
   const keyword = normalize(searchInput.value);
 
@@ -715,23 +834,34 @@ function renderProducts() {
     return matchesSearch && matchesSeries;
   });
 
+  const totalPages = Math.max(1, Math.ceil(filtered.length / PRODUCTS_PER_PAGE));
+  currentPage = Math.min(Math.max(1, currentPage), totalPages);
+  const startIndex = filtered.length ? (currentPage - 1) * PRODUCTS_PER_PAGE : 0;
+  const pageProducts = filtered.slice(startIndex, startIndex + PRODUCTS_PER_PAGE);
+
   list.innerHTML = "";
 
   resultInfo.textContent =
-    (selectedHomepageCategory
-      ? selectedHomepageCategory.name + " — "
-      : "") +
+    (selectedHomepageCategory ? selectedHomepageCategory.name + " — " : "") +
     "Showing " + filtered.length + " of " + allProducts.length + " products";
 
   if (filtered.length === 0) {
     list.innerHTML =
       '<div class="empty">No matching products found.</div>';
+    pagination.innerHTML = "";
     return;
   }
 
-  filtered.forEach(product => {
+  pageProducts.forEach(product => {
     list.appendChild(createCard(product));
   });
+
+  renderPagination(
+    totalPages,
+    filtered.length,
+    startIndex + 1,
+    startIndex + pageProducts.length
+  );
 }
 
 async function loadAllProducts() {
@@ -801,6 +931,7 @@ productsMenuButton.addEventListener("click", () => {
 
 document.getElementById("show-all-products").addEventListener("click", () => {
   selectedHomepageCategory = null;
+  currentPage = 1;
   searchInput.value = "";
   seriesDropdown.classList.remove("show");
   productsMenuButton.setAttribute("aria-expanded", "false");
@@ -825,7 +956,10 @@ fetch("/homepage-categories-index.json")
     buildSeriesMenu();
   });
 
-searchInput.addEventListener("input", renderProducts);
+searchInput.addEventListener("input", () => {
+  currentPage = 1;
+  renderProducts();
+});
 
 loadAllProducts().catch(error => {
   console.error("Product loading error:", error);
