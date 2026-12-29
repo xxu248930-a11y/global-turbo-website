@@ -1035,8 +1035,8 @@ function addProductResearchPanel(parent, product, type) {
       });
     }
 
-    if (data && data.summary) addRow("Web Research Summary", cleanResearchText(data.summary));
-    else addRow("Web Research Summary", "No reliable technical summary is currently available.");
+    if (data && data.summary) addRow("Product Details", cleanResearchText(data.summary));
+    else addRow("Product Details", "Detailed product information is currently unavailable.");
 
     status.textContent = (data.cached ? "Saved research loaded — no new search was made. " : "Research completed and saved for future visitors. ") +
       (data.created_at ? "Last researched: " + new Date(data.created_at).toLocaleString() + "." : "");
