@@ -649,6 +649,30 @@ async function loadAutomotiveCategory() {
   allProducts = products;
 }
 
+async function loadMachineryCategory() {
+  currentProductType = "machinery-part";
+  isEngineCategory = true;
+
+  const [categories, products] = await Promise.all([
+    fetchJson("/machinery-categories-index.json"),
+    fetchJson("/machinery-parts-index.json")
+  ]);
+
+  if (!Array.isArray(categories) || !Array.isArray(products)) {
+    throw new Error("Invalid machinery parts data format.");
+  }
+
+  allSubcategories = categories.map(category => ({
+    name: category.name,
+    slug: category.slug,
+    description: category.description,
+    image: category.image,
+    category_file: category.category_file
+  }));
+
+  allProducts = products;
+}
+
 async function loadCategoryPage() {
   if (!currentSlug) {
     document.getElementById("category-title").textContent =
@@ -702,6 +726,8 @@ async function loadCategoryPage() {
 
     if (currentSlug.toLowerCase() === "automotive engine parts") {
       await loadAutomotiveCategory();
+    } else if (currentSlug.toLowerCase() === "machinery-parts") {
+      await loadMachineryCategory();
     } else {
       await loadGeneralCategory(mainCategoryPath);
     }
