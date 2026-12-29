@@ -706,7 +706,7 @@ function addRelatedTurboProducts(parent, currentProduct, turboProducts) {
 /* PRODUCT SEO: derive metadata only from verified product fields. */
 function getSeoBrand(product, type) {
   const raw = type === "cummins" ? "Cummins" : normalizeBrand(product.brand);
-  const key = String(raw || "").trim().toLowerCase().replace(/[\\s_-]+/g, "");
+  const key = String(raw || "").trim().toLowerCase().replace(/[\s_-]+/g, "");
   const knownBrands = {
     cat: "Caterpillar",
     caterpillar: "Caterpillar",
@@ -737,7 +737,7 @@ function getSeoBrand(product, type) {
     bosch: "Bosch"
   };
   if (knownBrands[key]) return knownBrands[key];
-  return String(raw || "").replace(/[-_]+/g, " ").replace(/\\b\\w/g, letter => letter.toUpperCase());
+  return String(raw || "").replace(/[-_]+/g, " ").replace(/\b\w/g, letter => letter.toUpperCase());
 }
 
 function getSeoText(value) {
@@ -837,12 +837,12 @@ function getProductMpn(product) {
   // Prefer a clearly formatted part number in the product name.
   // Do not mistake a model such as TV7804 or an engine model for an MPN.
   const name = getSeoText(product.name);
-  const namedPartNumbers = name.match(/\\b[A-Z0-9]{2,}(?:[-/][A-Z0-9]{2,})+\\b/gi) || [];
+  const namedPartNumbers = name.match(/\b[A-Z0-9]{2,}(?:[-/][A-Z0-9]{2,})+\b/gi) || [];
   if (namedPartNumbers.length) return namedPartNumbers[0];
 
   // If no primary part number is stated in the name, use the first explicit OEM value.
   const oem = getSeoText(product.oem);
-  if (oem) return oem.split(/[,;|\\n]/).map(value => value.trim()).find(Boolean) || "";
+  if (oem) return oem.split(/[,;|\n]/).map(value => value.trim()).find(Boolean) || "";
   return "";
 }
 
