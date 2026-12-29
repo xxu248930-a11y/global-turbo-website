@@ -706,9 +706,38 @@ function addRelatedTurboProducts(parent, currentProduct, turboProducts) {
 /* PRODUCT SEO: derive metadata only from verified product fields. */
 function getSeoBrand(product, type) {
   const raw = type === "cummins" ? "Cummins" : normalizeBrand(product.brand);
-  const key = String(raw || "").toLowerCase();
-  if (key === "cat" || key === "caterpillar") return "Caterpillar";
-  return raw;
+  const key = String(raw || "").trim().toLowerCase().replace(/[\\s_-]+/g, "");
+  const knownBrands = {
+    cat: "Caterpillar",
+    caterpillar: "Caterpillar",
+    cummins: "Cummins",
+    holset: "Holset",
+    garrett: "Garrett",
+    borgwarner: "BorgWarner",
+    schwitzer: "Schwitzer",
+    deutz: "Deutz",
+    perkins: "Perkins",
+    komatsu: "Komatsu",
+    toyota: "Toyota",
+    hitachi: "Hitachi",
+    isuzu: "Isuzu",
+    volvo: "Volvo",
+    iveco: "Iveco",
+    man: "MAN",
+    mtu: "MTU",
+    yanmar: "Yanmar",
+    mitsubishi: "Mitsubishi",
+    mhi: "Mitsubishi Heavy Industries",
+    ihi: "IHI",
+    hyundai: "Hyundai",
+    doosan: "Doosan",
+    kubota: "Kubota",
+    jcb: "JCB",
+    ford: "Ford",
+    bosch: "Bosch"
+  };
+  if (knownBrands[key]) return knownBrands[key];
+  return String(raw || "").replace(/[-_]+/g, " ").replace(/\\b\\w/g, letter => letter.toUpperCase());
 }
 
 function getSeoText(value) {
@@ -789,39 +818,108 @@ function setProductSeo(product, type) {
   return seo;
 }
 
+function getProductMpn(product) {
+  const explicitFields = [
+    product.mpn,
+    product.part_number,
+    product.partNumber,
+    product.part_no,
+    product.partNo,
+    product.main_part_number,
+    product.product_number
+  ];
+
+  for (const value of explicitFields) {
+    const text = getSeoText(value);
+    if (text) return text;
+  }
+
+  // Prefer a clearly formatted part number in the product name.
+  // Do not mistake a model such as TV7804 or an engine model for an MPN.
+  const name = getSeoText(product.name);
+  const namedPartNumbers = name.match(/\\b[A-Z0-9]{2,}(?:[-/][A-Z0-9]{2,})+\\b/gi) || [];
+  if (namedPartNumbers.length) return namedPartNumbers[0];
+
+  // If no primary part number is stated in the name, use the first explicit OEM value.
+  const oem = getSeoText(product.oem);
+  if (oem) return oem.split(/[,;|\\n]/).map(value => value.trim()).find(Boolean) || "";
+  return "";
+}
+
+function collectProductReferences(product) {
+  const values = [
+    product.oem_numbers,
+    product.oem,
+    product.reference_numbers,
+    product.interchange_numbers
+  ];
+  const result = [];
+  const seen = new Set();
+
+  values.forEach(value => {
+    const text = getSeoText(value);
+    if (!text) return;
+    if (Array.isArray(value)) {
+      value.forEach(item => {
+        const itemText = getSeoText(item);
+        const key = itemText.toLowerCase();
+        if (itemText && !seen.has(key)) {
+          seen.add(key);
+          result.push(itemText);
+        }
+      });
+    } else {
+      const key = text.toLowerCase();
+      if (!seen.has(key)) {
+        seen.add(key);
+        result.push(text);
+      }
+    }
+  });
+  return result.join(", ");
+}
+
 function setProductStructuredData(product, type, seo, canonicalUrl) {
   const images = getProductImages(product).map(src => {
     try { return new URL(src, window.location.origin).href; }
     catch (_) { return ""; }
   }).filter(Boolean);
 
+  const fullDescription = getSeoText(product.description) || seo.description;
   const schema = {
     "@context": "https://schema.org",
     "@type": "Product",
-    "name": seo.name,
-    "description": seo.description,
+    "name": getSeoText(product.name) || seo.name,
+    "description": fullDescription,
     "image": images,
     "url": canonicalUrl,
     "brand": { "@type": "Brand", "name": seo.brand || "Global Turbo Supplier" }
   };
 
-  const sku = getSeoText(product.oem) || seo.model;
+  // SKU is an actual SKU when supplied; otherwise preserve the backend product ID.
+  const sku = getSeoText(product.sku) || getSeoText(product.product_id);
   if (sku) schema.sku = sku;
+
+  const mpn = getProductMpn(product);
+  if (mpn) schema.mpn = mpn;
   if (seo.model) schema.model = seo.model;
-  if (seo.oemList) {
-    schema.additionalProperty = [{
+
+  const properties = [];
+  const addProperty = (name, value) => {
+    const text = getSeoText(value);
+    if (text) properties.push({
       "@type": "PropertyValue",
-      "name": "OEM Reference Numbers",
-      "value": seo.oemList
-    }];
-  }
-  if (seo.engines) {
-    schema.additionalProperty = (schema.additionalProperty || []).concat([{
-      "@type": "PropertyValue",
-      "name": "Compatible Engine Models",
-      "value": seo.engines
-    }]);
-  }
+      "name": name,
+      "value": text
+    });
+  };
+
+  addProperty("OEM and Reference Numbers", collectProductReferences(product));
+  addProperty("Compatible Engine Models", product.engine_models || product.engine_model);
+  addProperty("Compatible Machinery Models", product.machine_models || product.machine_model);
+  addProperty("Applications", product.applications);
+
+  if (properties.length) schema.additionalProperty = properties;
 
   let script = document.getElementById("product-jsonld");
   if (!script) {
