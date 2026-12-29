@@ -376,23 +376,19 @@ footer{
 
 /* Product research panel */
 .research-panel{margin-top:34px;padding:24px;border:1px solid var(--border);border-radius:9px;background:#fff}
-.research-panel-head{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;flex-wrap:wrap}
 .research-panel h2{font-size:21px;margin:0 0 8px;padding-left:12px;border-left:5px solid var(--red)}
 .research-subtitle{font-size:13px;color:var(--muted);line-height:1.6;margin:0 0 18px}
-.research-actions{display:flex;gap:10px;flex-wrap:wrap;margin:16px 0}
-.research-button{display:inline-flex;align-items:center;justify-content:center;border:0;border-radius:5px;padding:11px 16px;background:var(--red);color:#fff;font-weight:700;font-size:13px;cursor:pointer}
-.research-button.secondary{background:#fff;color:#b51f27;border:1px solid #e6bfc1}
 .research-table-wrap{overflow-x:auto;margin-top:14px}
 .research-table{width:100%;border-collapse:collapse;font-size:13px}
-.research-table th,.research-table td{padding:11px 12px;border:1px solid var(--border);text-align:left;vertical-align:top;line-height:1.5}
+.research-table th,.research-table td{padding:11px 12px;border:1px solid var(--border);text-align:left;vertical-align:top;line-height:1.5;overflow-wrap:anywhere}
 .research-table th{width:31%;background:var(--light);color:#555;font-weight:700}
 .research-status{font-size:12px;color:#667085;margin-top:10px;line-height:1.6}
-.research-sources{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:14px}
-.research-source{display:block;padding:12px;border:1px solid var(--border);border-radius:6px;color:#333;font-size:13px;font-weight:700}
-.research-source span{display:block;color:var(--muted);font-size:11px;font-weight:400;margin-top:5px;line-height:1.4}
-.research-source:hover{border-color:var(--red);color:var(--red)}
-@media(max-width:750px){.research-panel{padding:16px;margin-top:26px}.research-sources{grid-template-columns:repeat(2,minmax(0,1fr))}.research-table{font-size:12px}.research-table th,.research-table td{padding:9px}}
-
+.research-source-heading{font-size:15px;margin:22px 0 10px}
+.research-source-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.research-source-item{padding:12px;border:1px solid var(--border);border-radius:6px;min-width:0}
+.research-source-item a{color:#a91c23;font-size:13px;font-weight:700;overflow-wrap:anywhere}
+.research-source-item p{margin:6px 0 0;color:#667085;font-size:12px;line-height:1.5;overflow-wrap:anywhere}
+@media(max-width:750px){.research-panel{padding:16px;margin-top:26px}.research-table{font-size:12px}.research-table th,.research-table td{padding:9px}.research-source-list{grid-template-columns:1fr}}
 </style>
 </head>
 
@@ -966,136 +962,156 @@ function setProductStructuredData(product, type, seo, canonicalUrl) {
 }
 
 
-/* PRODUCT INFORMATION BUILDER
-   Builds a structured preview from the product's existing verified fields.
-   External source links are provided for manual cross-checking; this static site
-   does not scrape third-party websites or invent missing specifications. */
+/* AUTOMATIC PRODUCT RESEARCH
+   Loads a saved result first. The server searches only when no saved result exists. */
 function addProductResearchPanel(parent, product, type) {
   if (type !== "turbo") return;
 
   const brand = getSeoBrand(product, type);
-  const model = getSeoText(product.model);
-  const mpn = getProductMpn(product);
-  const name = getSeoText(product.name);
-  const description = getSeoText(product.description);
-  const refs = collectProductReferences(product);
-
   const panel = document.createElement("section");
   panel.className = "research-panel";
 
   const heading = document.createElement("h2");
   heading.textContent = "Technical Specifications & Product Information";
+
   const subtitle = document.createElement("p");
   subtitle.className = "research-subtitle";
-  subtitle.textContent = "Create a structured technical table from the product record, then check external catalogues for additional details. Unverified values are not added automatically.";
+  subtitle.textContent = "Product information is researched automatically and saved for future visitors. Published specifications are shown with source references.";
 
-  const actionRow = document.createElement("div");
-  actionRow.className = "research-actions";
-  const buildButton = document.createElement("button");
-  buildButton.type = "button";
-  buildButton.className = "research-button";
-  buildButton.textContent = "Generate Product Information";
   const status = document.createElement("div");
   status.className = "research-status";
-  status.textContent = "The preview uses information already saved in this product record. External websites are opened as source searches for verification.";
+  status.textContent = "Checking saved product research…";
 
   const tableWrap = document.createElement("div");
   tableWrap.className = "research-table-wrap";
-  tableWrap.hidden = true;
-
   const table = document.createElement("table");
   table.className = "research-table";
   const tbody = document.createElement("tbody");
+  table.appendChild(tbody);
+  tableWrap.appendChild(table);
 
-  const rows = [
-    ["Brand / Manufacturer", brand],
-    ["Product Name", name],
-    ["Turbo Model", model],
-    ["Main Part Number (MPN)", mpn],
-    ["OEM / Reference Numbers", refs],
-    ["Compatible Engine Models", getSeoText(product.engine_models || product.engine_model)],
-    ["Compatible Machinery Models", getSeoText(product.machine_models || product.machine_model)],
-    ["Applications", getSeoText(product.applications)],
-    ["Product Condition", getSeoText(product.condition)],
-    ["Origin", getSeoText(product.origin)]
-  ].filter(row => row[1]);
+  const sourceHeading = document.createElement("h3");
+  sourceHeading.className = "research-source-heading";
+  sourceHeading.textContent = "Web Sources";
+  const sourceList = document.createElement("div");
+  sourceList.className = "research-source-list";
 
-  // Extract additional labelled specifications from the saved product description.
-  const labels = new Set([
-    "previous version","description","chra","engine","prefix","kw","hp","power",
-    "s/n","fuel","bearing housing","turbine wheel","comp. wheel","compressor wheel",
-    "back plate","heat shield","repair kit","turbine housing","compressor cover",
-    "turbine housing ar","replaced by","gasket (turbine inlet)","gasket (oil outlet)",
-    "manufacturer","applications","condition"
-  ]);
-  const lines = description.split(/\r?\n/).map(line => line.trim()).filter(Boolean);
-  for (let i = 0; i < lines.length; i++) {
-    const label = lines[i].toLowerCase();
-    if (labels.has(label) && lines[i + 1]) {
-      const value = lines[i + 1];
-      if (!rows.some(row => row[0].toLowerCase() === label)) {
-        rows.push([lines[i], value]);
-      }
-    }
-  }
+  panel.append(heading, subtitle, status, tableWrap, sourceHeading, sourceList);
+  parent.appendChild(panel);
 
-  rows.forEach(([label, value]) => {
+  function addRow(label, value) {
+    if (value === undefined || value === null || value === "") return;
     const tr = document.createElement("tr");
     const th = document.createElement("th");
     th.scope = "row";
     th.textContent = label;
     const td = document.createElement("td");
-    td.textContent = value;
+    td.textContent = Array.isArray(value) ? value.join(", ") : String(value);
     tr.append(th, td);
     tbody.appendChild(tr);
-  });
+  }
 
-  const rawRow = document.createElement("tr");
-  const rawHead = document.createElement("th");
-  rawHead.scope = "row";
-  rawHead.textContent = "Original Product Description";
-  const rawCell = document.createElement("td");
-  rawCell.textContent = description || "Not available in the product record";
-  rawRow.append(rawHead, rawCell);
-  tbody.appendChild(rawRow);
-  table.appendChild(tbody);
-  tableWrap.appendChild(table);
+  function showResearch(data) {
+    tbody.innerHTML = "";
+    sourceList.innerHTML = "";
 
-  buildButton.addEventListener("click", () => {
-    tableWrap.hidden = false;
-    buildButton.textContent = "Refresh Product Information";
-    status.textContent = "Preview generated from the saved product data. Please use the source searches below to confirm additional specifications before publishing.";
-  });
+    addRow("Brand / Manufacturer", brand);
+    addRow("Product Name", product.name);
+    addRow("Turbo Model", product.model);
+    addRow("Main Part Number (MPN)", getProductMpn(product));
+    addRow("OEM / Reference Numbers", collectProductReferences(product));
+    addRow("Compatible Engine Models", product.engine_models || product.engine_model);
+    addRow("Compatible Machinery Models", product.machine_models || product.machine_model);
+    addRow("Applications", product.applications);
+    addRow("Product Condition", product.condition);
+    addRow("Origin", product.origin);
 
-  const query = [brand, model, mpn, refs].filter(Boolean).join(" ");
-  const sources = [
-    ["Invasion Auto Products","Search product number and turbo model","https://www.google.com/search?q=" + encodeURIComponent("site:invasionautoproducts.com " + query)],
-    ["Denco Diesel","Search turbo and component references","https://www.google.com/search?q=" + encodeURIComponent("site:dencodiesel.com " + query)],
-    ["Made-in-China","Find manufacturers and comparable listings","https://www.google.com/search?q=" + encodeURIComponent("site:made-in-china.com " + query)],
-    ["TurboTurbos","Search turbocharger catalogue references","https://www.google.com/search?q=" + encodeURIComponent("site:turboturbos.com " + query)]
-  ];
-  const sourceGrid = document.createElement("div");
-  sourceGrid.className = "research-sources";
-  sources.forEach(([title, note, href]) => {
-    const link = document.createElement("a");
-    link.className = "research-source";
-    link.href = href;
-    link.target = "_blank";
-    link.rel = "noopener";
-    link.textContent = title;
-    const detail = document.createElement("span");
-    detail.textContent = note;
-    link.appendChild(detail);
-    sourceGrid.appendChild(link);
-  });
+    if (Array.isArray(product.technical_specs)) {
+      product.technical_specs.forEach(function(spec) {
+        if (spec && spec.parameter && spec.value) addRow(spec.parameter, spec.value);
+      });
+    }
 
-  actionRow.appendChild(buildButton);
-  panel.append(heading, subtitle, actionRow, tableWrap, status);
-  const sourceHeading = document.createElement("h3");
-  sourceHeading.textContent = "External Source Searches";
-  sourceHeading.style.cssText = "font-size:15px;margin:22px 0 10px";
-  panel.append(sourceHeading, sourceGrid);
-  parent.appendChild(panel);
+    if (data && data.summary) addRow("Web Research Summary", data.summary);
+    else addRow("Web Research Summary", "No reliable summary was returned. Please check the source references below.");
+
+    const results = data && Array.isArray(data.sources) ? data.sources : [];
+    results.forEach(function(source) {
+      if (!source || !source.url) return;
+      let parsed;
+      try { parsed = new URL(source.url); } catch (error) { return; }
+      if (parsed.protocol !== "https:" && parsed.protocol !== "http:") return;
+
+      const item = document.createElement("div");
+      item.className = "research-source-item";
+      const link = document.createElement("a");
+      link.href = parsed.href;
+      link.target = "_blank";
+      link.rel = "noopener noreferrer";
+      link.textContent = source.title || parsed.hostname;
+      const note = document.createElement("p");
+      note.textContent = source.content || source.domain || parsed.hostname;
+      item.append(link, note);
+      sourceList.appendChild(item);
+    });
+
+    if (!results.length) {
+      const note = document.createElement("p");
+      note.className = "research-status";
+      note.textContent = "No source links were returned for this product.";
+      sourceList.appendChild(note);
+    }
+
+    status.textContent = (data.cached ? "Saved research loaded — no new search was made. " : "Research completed and saved for future visitors. ") +
+      (data.created_at ? "Last researched: " + new Date(data.created_at).toLocaleString() + "." : "");
+  }
+
+  const requestProduct = {
+    product_id: product.product_id || "",
+    name: product.name || "",
+    brand: brand || product.brand || "",
+    model: product.model || "",
+    oem: product.oem || "",
+    oem_numbers: product.oem_numbers || [],
+    reference_numbers: product.reference_numbers || [],
+    interchange_numbers: product.interchange_numbers || [],
+    description: product.description || "",
+    engine_models: product.engine_models || product.engine_model || "",
+    machine_models: product.machine_models || product.machine_model || "",
+    applications: product.applications || [],
+    condition: product.condition || "",
+    origin: product.origin || "",
+    technical_specs: Array.isArray(product.technical_specs) ? product.technical_specs : []
+  };
+
+  async function loadResearch(attempt) {
+    try {
+      const response = await fetch("/api/product-research", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ product: requestProduct })
+      });
+      const data = await response.json();
+
+      if (response.status === 202 && attempt < 5) {
+        status.textContent = "Research for this product is already running. Waiting for the saved result…";
+        window.setTimeout(function() { loadResearch(attempt + 1); }, 1800);
+        return;
+      }
+
+      if (!response.ok) {
+        status.textContent = data.message || "Product research is temporarily unavailable. Existing product details remain available.";
+        return;
+      }
+
+      showResearch(data);
+    } catch (error) {
+      console.error("Product research error:", error);
+      status.textContent = "Unable to load product research right now. Please try again later.";
+    }
+  }
+
+  loadResearch(0);
 }
 
 /* RENDER PRODUCT */
