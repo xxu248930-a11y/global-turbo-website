@@ -976,7 +976,7 @@ function addProductResearchPanel(parent, product, type) {
 
   const subtitle = document.createElement("p");
   subtitle.className = "research-subtitle";
-  subtitle.textContent = "Product information is researched automatically and saved for future visitors. Published specifications are shown with source references.";
+  subtitle.textContent = "Product information is researched automatically and saved for future visitors.";
 
   const status = document.createElement("div");
   status.className = "research-status";
@@ -990,13 +990,7 @@ function addProductResearchPanel(parent, product, type) {
   table.appendChild(tbody);
   tableWrap.appendChild(table);
 
-  const sourceHeading = document.createElement("h3");
-  sourceHeading.className = "research-source-heading";
-  sourceHeading.textContent = "Web Sources";
-  const sourceList = document.createElement("div");
-  sourceList.className = "research-source-list";
-
-  panel.append(heading, subtitle, status, tableWrap, sourceHeading, sourceList);
+  panel.append(heading, subtitle, status, tableWrap);
   parent.appendChild(panel);
 
   function addRow(label, value) {
@@ -1011,9 +1005,18 @@ function addProductResearchPanel(parent, product, type) {
     tbody.appendChild(tr);
   }
 
+  function cleanResearchText(value) {
+    return String(value || "")
+      .replace(/\[([^\]]+)\]\((?:https?:\/\/)[^)]+\)/gi, "$1")
+      .replace(/https?:\/\/[^\s<>()\]]+/gi, "")
+      .replace(/\bwww\.[^\s<>()\]]+/gi, "")
+      .replace(/\b[a-z0-9.-]+\.(?:com|net|org|io|cn|co|info|biz|de|uk|us|in|jp|ru|fr|it|es|au|ca)(?:\/[^\s<>()\]]*)?/gi, "")
+      .replace(/\s{2,}/g, " ")
+      .trim();
+  }
+
   function showResearch(data) {
     tbody.innerHTML = "";
-    sourceList.innerHTML = "";
 
     addRow("Brand / Manufacturer", brand);
     addRow("Product Name", product.name);
@@ -1032,35 +1035,8 @@ function addProductResearchPanel(parent, product, type) {
       });
     }
 
-    if (data && data.summary) addRow("Web Research Summary", data.summary);
-    else addRow("Web Research Summary", "No reliable summary was returned. Please check the source references below.");
-
-    const results = data && Array.isArray(data.sources) ? data.sources : [];
-    results.forEach(function(source) {
-      if (!source || !source.url) return;
-      let parsed;
-      try { parsed = new URL(source.url); } catch (error) { return; }
-      if (parsed.protocol !== "https:" && parsed.protocol !== "http:") return;
-
-      const item = document.createElement("div");
-      item.className = "research-source-item";
-      const link = document.createElement("a");
-      link.href = parsed.href;
-      link.target = "_blank";
-      link.rel = "noopener noreferrer";
-      link.textContent = source.title || parsed.hostname;
-      const note = document.createElement("p");
-      note.textContent = source.content || source.domain || parsed.hostname;
-      item.append(link, note);
-      sourceList.appendChild(item);
-    });
-
-    if (!results.length) {
-      const note = document.createElement("p");
-      note.className = "research-status";
-      note.textContent = "No source links were returned for this product.";
-      sourceList.appendChild(note);
-    }
+    if (data && data.summary) addRow("Web Research Summary", cleanResearchText(data.summary));
+    else addRow("Web Research Summary", "No reliable technical summary is currently available.");
 
     status.textContent = (data.cached ? "Saved research loaded — no new search was made. " : "Research completed and saved for future visitors. ") +
       (data.created_at ? "Last researched: " + new Date(data.created_at).toLocaleString() + "." : "");
