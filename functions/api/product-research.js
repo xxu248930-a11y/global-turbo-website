@@ -117,7 +117,11 @@ export async function onRequestPost(context) {
       product.model ? "model " + product.model : "",
       product.oem ? "part number " + product.oem : "",
       product.oem_numbers.length ? "OEM numbers " + product.oem_numbers.join(", ") : "",
-      product.reference_numbers.length ? "reference numbers " + product.reference_numbers.join(", ") : ""
+      product.reference_numbers.length ? "reference numbers " + product.reference_numbers.join(", ") : "",
+      product.engine_models ? "compatible engines " + (Array.isArray(product.engine_models) ? product.engine_models.join(", ") : product.engine_models) : "",
+      product.machine_models ? "compatible machinery " + (Array.isArray(product.machine_models) ? product.machine_models.join(", ") : product.machine_models) : "",
+      product.applications ? "applications " + (Array.isArray(product.applications) ? product.applications.join(", ") : product.applications) : "",
+      product.description ? "product description " + product.description.slice(0, 500) : ""
     ].filter(Boolean);
 
     const query = "Find reliable manufacturer and technical catalogue information for this exact turbocharger product: " +
