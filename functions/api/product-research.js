@@ -1,13 +1,23 @@
 export async function onRequestGet(context) {
-  const env = context.env || {};
+  const env = context && context.env ? context.env : {};
+  const envKeys = Object.keys(env).sort();
+  const kv = env.PRODUCT_RESEARCH;
+  const apiKey = env.TAVILY_API_KEY;
+
   return json({
     endpoint: "product-research",
     deployed: true,
-    kvConfigured: !!(env.PRODUCT_RESEARCH && typeof env.PRODUCT_RESEARCH.get === "function"),
-    apiKeyConfigured: !!env.TAVILY_API_KEY
+    runtime: {
+      envAvailable: !!context.env,
+      envKeys: envKeys,
+      kvBindingPresent: !!kv,
+      kvGetType: kv ? typeof kv.get : "missing",
+      kvPutType: kv ? typeof kv.put : "missing",
+      apiKeyPresent: typeof apiKey === "string" && apiKey.length > 0,
+      apiKeyType: typeof apiKey
+    }
   });
 }
-
 const MAX_MONTHLY_SEARCH_CREDITS = 700;
 const MAX_BODY_BYTES = 18000;
 
