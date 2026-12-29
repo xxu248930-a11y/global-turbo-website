@@ -216,3 +216,5 @@ export async function onRequestPost(context) {
     return json({ message: "The research service encountered an internal error. Product details are unaffected." }, 500);
   }
 }
+
+// Deployment refresh: reload the Cloudflare Pages Production bindings.
