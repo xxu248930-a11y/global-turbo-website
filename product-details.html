@@ -5,6 +5,11 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Product Details | Global Turbo Supplier</title>
+<meta name="description" content="Browse genuine and aftermarket turbochargers, diesel engines and engine parts from Global Turbo Supplier.">
+<meta property="og:type" content="product">
+<meta property="og:title" content="Product Details | Global Turbo Supplier">
+<meta property="og:description" content="Browse genuine and aftermarket turbochargers, diesel engines and engine parts from Global Turbo Supplier.">
+<meta name="twitter:card" content="summary_large_image">
 
 <style>
 *{box-sizing:border-box}
@@ -515,14 +520,29 @@ function getDescriptionFontSize(text) {
   return "14px";
 }
 
-function addOverview(parent, description) {
-  if (description === undefined || description === null || description === "") return;
+function addOverview(parent, description, seoIntro) {
+  if ((description === undefined || description === null || description === "") && !seoIntro) return;
 
   const section = document.createElement("section");
   section.className = "overview";
 
   const heading = document.createElement("h2");
   heading.textContent = "Product Overview";
+
+  if (seoIntro) {
+    const intro = document.createElement("p");
+    intro.className = "overview-text";
+    intro.textContent = seoIntro;
+    intro.style.fontWeight = "600";
+    intro.style.color = "#444";
+    section.appendChild(intro);
+  }
+
+  if (description === undefined || description === null || description === "") {
+    section.insertBefore(heading, section.firstChild);
+    parent.appendChild(section);
+    return;
+  }
 
   const text = document.createElement("div");
   text.className = "overview-text";
@@ -683,10 +703,140 @@ function addRelatedTurboProducts(parent, currentProduct, turboProducts) {
   parent.appendChild(section);
 }
 
+/* PRODUCT SEO: derive metadata only from verified product fields. */
+function getSeoBrand(product, type) {
+  const raw = type === "cummins" ? "Cummins" : normalizeBrand(product.brand);
+  const key = String(raw || "").toLowerCase();
+  if (key === "cat" || key === "caterpillar") return "Caterpillar";
+  return raw;
+}
+
+function getSeoText(value) {
+  if (Array.isArray(value)) return value.map(item => String(item || "").trim()).filter(Boolean).join(", ");
+  if (value && typeof value === "object") return "";
+  return String(value || "").trim();
+}
+
+function buildProductSeo(product, type) {
+  const brand = getSeoBrand(product, type);
+  const name = getSeoText(product.name) || getSeoText(product.model) || "Product";
+  const model = getSeoText(product.model);
+  const engines = getSeoText(product.engine_models || product.engine_model || product.machine_model);
+  const oemList = getSeoText(product.oem_numbers || product.oem);
+  const isTurbo = type === "turbo";
+  const seoName = isTurbo && brand && model
+    ? brand + " " + model + " Turbocharger"
+    : name;
+
+  let title = seoName;
+  const nameNumbers = name.match(/\\b[\\w-]{4,}\\b/g) || [];
+  const modelNumbers = [getSeoText(product.oem), ...nameNumbers]
+    .filter(Boolean);
+  const partNumber = modelNumbers.find(value => /[0-9]/.test(value));
+  if (partNumber && !title.toLowerCase().includes(partNumber.toLowerCase())) {
+    title += " " + partNumber;
+  }
+  title += " | Global Turbo Supplier";
+
+  const enginePhrase = engines ? " for " + engines + " engines" : "";
+  const oemPhrase = oemList ? " OEM references: " + oemList + "." : "";
+  let description = isTurbo
+    ? seoName + enginePhrase + ". " + (partNumber ? "Part number " + partNumber + "." : "") + oemPhrase + " Contact us for a quote."
+    : name + (brand ? " by " + brand + "." : ".") + (engines ? " Application: " + engines + "." : "") + (oemList ? " Reference numbers: " + oemList + "." : "") + " Contact us for a quote.";
+  description = description.replace(/\\s+/g, " ").trim();
+  if (description.length > 300) description = description.slice(0, 297).replace(/\\s+\\S*$/, "") + "...";
+
+  const introParts = [];
+  if (isTurbo) {
+    introParts.push(seoName + (partNumber ? " (part number " + partNumber + ")" : ""));
+    if (engines) introParts.push("designed for " + engines + " engines");
+    if (oemList) introParts.push("with listed OEM reference numbers " + oemList);
+  } else {
+    introParts.push(name);
+    if (brand) introParts.push("from " + brand);
+    if (engines) introParts.push("for " + engines);
+    if (oemList) introParts.push("with reference numbers " + oemList);
+  }
+  const intro = introParts.join(", ") + ". Please contact us to confirm compatibility and request a quotation.";
+  return { title, description, intro, brand, name, model, engines, oemList };
+}
+
+function setProductSeo(product, type) {
+  const seo = buildProductSeo(product, type);
+  document.title = seo.title;
+
+  let descriptionMeta = document.querySelector('meta[name="description"]');
+  if (!descriptionMeta) {
+    descriptionMeta = document.createElement("meta");
+    descriptionMeta.name = "description";
+    document.head.appendChild(descriptionMeta);
+  }
+  descriptionMeta.content = seo.description;
+
+  const setMeta = (selector, attribute, value) => {
+    let element = document.querySelector(selector);
+    if (!element) {
+      element = document.createElement("meta");
+      if (selector.includes("og:")) element.setAttribute("property", "og:" + attribute);
+      else element.setAttribute("name", attribute);
+      document.head.appendChild(element);
+    }
+    element.content = value;
+  };
+  setMeta('meta[property="og:title"]', "title", seo.title);
+  setMeta('meta[property="og:description"]', "description", seo.description);
+
+  return seo;
+}
+
+function setProductStructuredData(product, type, seo, canonicalUrl) {
+  const images = getProductImages(product).map(src => {
+    try { return new URL(src, window.location.origin).href; }
+    catch (_) { return ""; }
+  }).filter(Boolean);
+
+  const schema = {
+    "@context": "https://schema.org",
+    "@type": "Product",
+    "name": seo.name,
+    "description": seo.description,
+    "image": images,
+    "url": canonicalUrl,
+    "brand": { "@type": "Brand", "name": seo.brand || "Global Turbo Supplier" }
+  };
+
+  const sku = getSeoText(product.oem) || seo.model;
+  if (sku) schema.sku = sku;
+  if (seo.model) schema.model = seo.model;
+  if (seo.oemList) {
+    schema.additionalProperty = [{
+      "@type": "PropertyValue",
+      "name": "OEM Reference Numbers",
+      "value": seo.oemList
+    }];
+  }
+  if (seo.engines) {
+    schema.additionalProperty = (schema.additionalProperty || []).concat([{
+      "@type": "PropertyValue",
+      "name": "Compatible Engine Models",
+      "value": seo.engines
+    }]);
+  }
+
+  let script = document.getElementById("product-jsonld");
+  if (!script) {
+    script = document.createElement("script");
+    script.id = "product-jsonld";
+    script.type = "application/ld+json";
+    document.head.appendChild(script);
+  }
+  script.textContent = JSON.stringify(schema);
+}
+
 /* RENDER PRODUCT */
 
 function renderProduct(product, type, turboProducts) {
-  document.title = (product.name || "Product") + " | Global Turbo Supplier";
+  const seo = setProductSeo(product, type);
 
   document.getElementById("crumb-name").textContent =
     product.name || "Product Details";
@@ -712,7 +862,7 @@ function renderProduct(product, type, turboProducts) {
   mainImage.className = "main-image";
 
   const img = document.createElement("img");
-  img.alt = product.name || "Product";
+  img.alt = seo.name + (seo.model ? " turbocharger product image" : " product image");
 
   const allImages = getProductImages(product);
 
@@ -731,7 +881,7 @@ function renderProduct(product, type, turboProducts) {
   allImages.forEach((src, index) => {
     const thumb = document.createElement("img");
     thumb.src = src;
-    thumb.alt = product.name || "Product";
+    thumb.alt = seo.name + " product image view " + (index + 1);
     thumb.loading = "lazy";
 
     if (index === 0) thumb.classList.add("active");
@@ -818,7 +968,7 @@ function renderProduct(product, type, turboProducts) {
   quote.textContent = "Request a Quote";
 
   infoColumn.append(brand, title, summary, quote);
-  addOverview(infoColumn, product.description);
+  addOverview(infoColumn, product.description, seo.intro);
 
   layout.append(imageColumn, infoColumn);
   content.appendChild(layout);
@@ -945,6 +1095,14 @@ async function loadProduct() {
       "&id=" +
       encodeURIComponent(String(product.product_id));
   }
+
+  const canonicalUrl = product.product_id
+    ? window.location.origin + "/product-details?type=" +
+      encodeURIComponent(productType) + "&id=" +
+      encodeURIComponent(String(product.product_id))
+    : window.location.href;
+  const seo = buildProductSeo(product, productType);
+  setProductStructuredData(product, productType, seo, canonicalUrl);
 
   const turboProducts = productType === "turbo" ? products : [];
 
