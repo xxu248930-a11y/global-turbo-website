@@ -729,10 +729,10 @@ function buildProductSeo(product, type) {
     : name;
 
   let title = seoName;
-  const nameNumbers = name.match(/\\b[\\w-]{4,}\\b/g) || [];
-  const modelNumbers = [getSeoText(product.oem), ...nameNumbers]
-    .filter(Boolean);
-  const partNumber = modelNumbers.find(value => /[0-9]/.test(value));
+  const nameNumbers = name.match(/\b[\w-]{4,}\b/g) || [];
+  const partNumber = nameNumbers.find(value =>
+    /[0-9]/.test(value) && value.toLowerCase() !== model.toLowerCase()
+  ) || getSeoText(product.oem);
   if (partNumber && !title.toLowerCase().includes(partNumber.toLowerCase())) {
     title += " " + partNumber;
   }
@@ -743,8 +743,8 @@ function buildProductSeo(product, type) {
   let description = isTurbo
     ? seoName + enginePhrase + ". " + (partNumber ? "Part number " + partNumber + "." : "") + oemPhrase + " Contact us for a quote."
     : name + (brand ? " by " + brand + "." : ".") + (engines ? " Application: " + engines + "." : "") + (oemList ? " Reference numbers: " + oemList + "." : "") + " Contact us for a quote.";
-  description = description.replace(/\\s+/g, " ").trim();
-  if (description.length > 300) description = description.slice(0, 297).replace(/\\s+\\S*$/, "") + "...";
+  description = description.replace(/\s+/g, " ").trim();
+  if (description.length > 300) description = description.slice(0, 297).replace(/\s+\S*$/, "") + "...";
 
   const introParts = [];
   if (isTurbo) {
