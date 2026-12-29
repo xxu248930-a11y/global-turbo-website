@@ -6,6 +6,11 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Product Category | Global Turbo</title>
 <meta name="description" content="Browse diesel engine, turbocharger and machinery parts by category.">
+<script>
+if (new URLSearchParams(window.location.search).get("slug") === "machinery-parts") {
+  window.location.replace("/machinery-parts/");
+}
+</script>
 
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
@@ -291,7 +296,7 @@ footer{
     <a href="/turbochargers.html">Turbochargers</a>
     <a href="/cummins/cummins.html">Cummins Engines</a>
     <a href="/engine-parts.html">Automotive Engine Parts</a>
-    <a href="/machinery-parts/machinery-parts.html">Machinery Parts</a>
+    <a href="/machinery-parts/">Machinery Parts</a>
     <a href="/category?slug=Best-selling%20engines">Best-selling Engines</a>
     <a href="/all-products.html">All Products</a>
     <a href="/about.html">About Us</a>
