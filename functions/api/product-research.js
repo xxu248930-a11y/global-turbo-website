@@ -1,3 +1,13 @@
+export async function onRequestGet(context) {
+  const env = context.env || {};
+  return json({
+    endpoint: "product-research",
+    deployed: true,
+    kvConfigured: !!(env.PRODUCT_RESEARCH && typeof env.PRODUCT_RESEARCH.get === "function"),
+    apiKeyConfigured: !!env.TAVILY_API_KEY
+  });
+}
+
 const MAX_MONTHLY_SEARCH_CREDITS = 700;
 const MAX_BODY_BYTES = 18000;
 
@@ -62,9 +72,9 @@ export async function onRequestPost(context) {
     brand: clean(input.brand, 120),
     model: clean(input.model, 120),
     oem: clean(input.oem, 160),
-    oem_numbers: clean(input.oem_numbers, 1000),
-    reference_numbers: clean(input.reference_numbers, 1000),
-    interchange_numbers: clean(input.interchange_numbers, 1000),
+    oem_numbers: Array.isArray(input.oem_numbers) ? clean(input.oem_numbers, 160) : clean(input.oem_numbers, 1000),
+    reference_numbers: Array.isArray(input.reference_numbers) ? clean(input.reference_numbers, 160) : clean(input.reference_numbers, 1000),
+    interchange_numbers: Array.isArray(input.interchange_numbers) ? clean(input.interchange_numbers, 160) : clean(input.interchange_numbers, 1000),
     description: clean(input.description, 1200),
     engine_models: clean(input.engine_models, 500),
     machine_models: clean(input.machine_models, 500),
@@ -116,8 +126,8 @@ export async function onRequestPost(context) {
       product.name,
       product.model ? "model " + product.model : "",
       product.oem ? "part number " + product.oem : "",
-      product.oem_numbers.length ? "OEM numbers " + product.oem_numbers.join(", ") : "",
-      product.reference_numbers.length ? "reference numbers " + product.reference_numbers.join(", ") : "",
+      product.oem_numbers ? "OEM numbers " + (Array.isArray(product.oem_numbers) ? product.oem_numbers.join(", ") : product.oem_numbers) : "",
+      product.reference_numbers ? "reference numbers " + (Array.isArray(product.reference_numbers) ? product.reference_numbers.join(", ") : product.reference_numbers) : "",
       product.engine_models ? "compatible engines " + (Array.isArray(product.engine_models) ? product.engine_models.join(", ") : product.engine_models) : "",
       product.machine_models ? "compatible machinery " + (Array.isArray(product.machine_models) ? product.machine_models.join(", ") : product.machine_models) : "",
       product.applications ? "applications " + (Array.isArray(product.applications) ? product.applications.join(", ") : product.applications) : "",
