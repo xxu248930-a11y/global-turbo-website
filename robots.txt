@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://turbocharger.cc.cd/sitemap.xml
+Sitemap: https://yumingcorp.com/sitemap.xml
