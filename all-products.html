@@ -677,14 +677,56 @@ function getBrand(product) {
   return normalizeBrand(product.brand) || "Contact us";
 }
 
-// Match public vehicle-brand names to the brand identifiers used by uploaded products.
+// Match vehicle/equipment brands against both the product brand field
+// and application information. A turbo maker (e.g. BorgWarner) can differ
+// from the vehicle brand (e.g. Hyundai) the product fits.
 function normalizeVehicleBrand(value) {
   const normalized = normalize(normalizeBrand(value));
   const aliases = {
     cat: "caterpillar",
-    caterpillar: "caterpillar"
+    caterpillar: "caterpillar",
+    "volvoce": "volvo",
+    "volvotrucks": "volvo",
+    "mercedesbenz": "mercedesbenz"
   };
   return aliases[normalized] || normalized;
+}
+
+function matchesVehicleBrand(product, selectedBrand) {
+  const target = normalizeVehicleBrand(selectedBrand);
+  if (!target) return true;
+
+  const productBrand = normalizeVehicleBrand(getBrand(product));
+  if (productBrand === target) return true;
+
+  // Search descriptive/application fields, not only the turbocharger maker.
+  const searchable = normalize([
+    product.name,
+    product.model,
+    product.oem,
+    product.description,
+    product.application,
+    product.applications,
+    product.machine_model,
+    product.vehicle,
+    product.vehicle_model,
+    product.engine,
+    product.series
+  ].filter(Boolean).join(" "));
+
+  if (searchable.includes(target)) return true;
+
+  // Common public-directory names that differ from wording in product records.
+  const aliases = {
+    caterpillar: ["cat"],
+    volvo: ["volvoce", "volvotrucks"],
+    "mercedesbenz": ["mercedes", "benz"],
+    "john deere": ["johndeere"],
+    "fawjiefang": ["faw", "jiefang"],
+    "sinotruk": ["cnhtc"]
+  };
+
+  return (aliases[target] || []).some(alias => searchable.includes(normalize(alias)));
 }
 
 function getImage(product) {
@@ -971,7 +1013,7 @@ function renderProducts() {
       !keyword || getSearchText(product).includes(keyword);
 
     const matchesBrand =
-      !brandKeyword || normalizeVehicleBrand(getBrand(product)) === normalizeVehicleBrand(initialBrandFilter);
+      !brandKeyword || matchesVehicleBrand(product, initialBrandFilter);
 
     const matchesSeries =
       !selectedHomepageCategory ||
