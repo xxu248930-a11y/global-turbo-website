@@ -43,7 +43,7 @@ jobs:
           const fs = require("fs");
           const path = require("path");
 
-          const SITE_URL = "https://turbocharger.cc.cd";
+          const SITE_URL = "https://yumingcorp.com";
 
           function scanJson(dir, callback) {
             if (!fs.existsSync(dir)) return;
