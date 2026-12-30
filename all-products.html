@@ -696,37 +696,44 @@ function matchesVehicleBrand(product, selectedBrand) {
   const target = normalizeVehicleBrand(selectedBrand);
   if (!target) return true;
 
-  const productBrand = normalizeVehicleBrand(getBrand(product));
-  if (productBrand === target) return true;
-
-  // Search descriptive/application fields, not only the turbocharger maker.
+  // Vehicle-brand directory rule:
+  // include a product when the selected vehicle/equipment brand appears
+  // in either its product title (name) or Product Overview (description).
+  // Do not depend on the turbocharger manufacturer stored in product.brand.
   const searchable = normalize([
     product.name,
-    product.model,
-    product.oem,
-    product.description,
-    product.application,
-    product.applications,
-    product.machine_model,
-    product.vehicle,
-    product.vehicle_model,
-    product.engine,
-    product.series
+    product.description
   ].filter(Boolean).join(" "));
 
   if (searchable.includes(target)) return true;
 
-  // Common public-directory names that differ from wording in product records.
+  // Recognize common short forms and alternate spellings across all directory brands.
   const aliases = {
     caterpillar: ["cat"],
-    volvo: ["volvoce", "volvotrucks"],
-    "mercedesbenz": ["mercedes", "benz"],
-    "john deere": ["johndeere"],
-    "fawjiefang": ["faw", "jiefang"],
-    "sinotruk": ["cnhtc"]
+    volvo: ["volvoce", "volvopenta", "volvotrucks"],
+    mercedesbenz: ["mercedes", "benz"],
+    johndeere: ["john deere"],
+    faw: ["fawjiefang", "jiefang"],
+    sinotruk: ["cnhtc"],
+    doosan: ["doosan"],
+    hyundai: ["현대"],
+    komatsu: ["小松"],
+    hitachi: ["日立"],
+    kobelco: ["神钢", "神鋼"],
+    sany: ["三一"],
+    liugong: ["柳工"],
+    xcmg: ["徐工"],
+    shacman: ["陕汽", "陝汽"],
+    weichai: ["潍柴", "濰柴"],
+    yuchai: ["玉柴"],
+    isuzu: ["五十铃", "五十鈴"],
+    deutz: ["道依茨"],
+    perkins: ["珀金斯"]
   };
 
-  return (aliases[target] || []).some(alias => searchable.includes(normalize(alias)));
+  return (aliases[target] || []).some(alias =>
+    searchable.includes(normalize(alias))
+  );
 }
 
 function getImage(product) {
