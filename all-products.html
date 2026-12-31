@@ -75,7 +75,8 @@ nav a:hover,
   display: block;
 }
 
-.series-dropdown button {
+.series-dropdown button,
+.series-dropdown a {
   display: block;
   width: 100%;
   padding: 11px;
@@ -87,9 +88,16 @@ nav a:hover,
   border-radius: 5px;
 }
 
-.series-dropdown button:hover {
+.series-dropdown button:hover,
+.series-dropdown a:hover {
   background: #f1f2f4;
   color: #bd252e;
+}
+.series-dropdown .series-menu-link {
+  color: #263746;
+  text-decoration: none;
+  font: inherit;
+  box-sizing: border-box;
 }
 
 .hero {
@@ -525,7 +533,7 @@ footer {
       >Products ▾</button>
 
       <div class="series-dropdown" id="series-dropdown">
-        <button type="button" id="show-all-products">All Products</button>
+        <a class="series-menu-link" href="/all-products.html">All Products</a>
         <div id="series-menu-items">Loading product series...</div>
       </div>
     </div>
@@ -541,8 +549,8 @@ footer {
 </header>
 
 <section class="hero">
-  <h1>All Products</h1>
-  <p>Turbochargers, Engines, Engine Parts & Machinery Parts</p>
+  <h1 id="brand-hero-title">All Products</h1>
+  <p id="brand-hero-description">Explore our range of turbochargers, diesel engines, engine parts and construction machinery components.</p>
 </section>
 
 <main class="container">
@@ -598,6 +606,24 @@ const pageParams = new URLSearchParams(window.location.search);
 const initialSearch = pageParams.get("q") || "";
 const initialBrandFilter = pageParams.get("brand") || "";
 searchInput.value = initialSearch;
+
+function updateBrandHero() {
+  const title = document.getElementById("brand-hero-title");
+  const description = document.getElementById("brand-hero-description");
+  if (!initialBrandFilter) return;
+
+  const brand = initialBrandFilter.trim();
+  const normalized = brand.toLowerCase().replace(/[^a-z0-9]/g, "");
+  if (normalized === "cummins") {
+    title.textContent = "Cummins Turbochargers & Diesel Engine Parts";
+    description.textContent = "Explore turbochargers and replacement components for Cummins diesel engines, including Holset turbocharger applications, engine models and related parts.";
+  } else {
+    title.textContent = brand + " Turbochargers & Engine Parts";
+    description.textContent = "Browse turbochargers and related diesel engine parts for " + brand + " engines, trucks and equipment. Explore matching products and request a quotation.";
+  }
+  document.title = brand + " Turbochargers & Engine Parts | Yuming";
+}
+updateBrandHero();
 const resultInfo = document.getElementById("result-info");
 
 let allProducts = [];
@@ -813,23 +839,20 @@ function buildSeriesMenu() {
   );
 
   homepageCategories.forEach(category => {
-    const button = document.createElement("button");
-    button.type = "button";
-    button.textContent = category.name || category.slug || "Product Series";
+    const link = document.createElement("a");
+    link.className = "series-menu-link";
+    link.textContent = category.name || category.slug || "Product Series";
 
-    button.addEventListener("click", () => {
-      selectedHomepageCategory = category;
-      currentPage = 1;
-      searchInput.value = "";
+    // Every menu item must navigate to its own dedicated category page.
+    const pageUrl = String(category.page_url || "").trim();
+    if (!pageUrl) {
+      console.warn("Missing page_url for homepage category:", category);
+      link.href = "/all-products.html";
+    } else {
+      link.href = pageUrl.startsWith("/") ? pageUrl : "/" + pageUrl;
+    }
 
-      document.getElementById("series-dropdown").classList.remove("show");
-      document.getElementById("products-menu-button")
-        .setAttribute("aria-expanded", "false");
-
-      renderProducts();
-    });
-
-    holder.appendChild(button);
+    holder.appendChild(link);
   });
 
   if (!homepageCategories.length) {
