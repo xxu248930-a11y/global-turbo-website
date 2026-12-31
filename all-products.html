@@ -1148,15 +1148,6 @@ productsMenuButton.addEventListener("click", () => {
   productsMenuButton.setAttribute("aria-expanded", String(opened));
 });
 
-document.getElementById("show-all-products").addEventListener("click", () => {
-  selectedHomepageCategory = null;
-  currentPage = 1;
-  searchInput.value = "";
-  seriesDropdown.classList.remove("show");
-  productsMenuButton.setAttribute("aria-expanded", "false");
-  renderProducts();
-});
-
 document.addEventListener("click", event => {
   if (!event.target.closest(".products-menu")) {
     seriesDropdown.classList.remove("show");
@@ -1165,14 +1156,18 @@ document.addEventListener("click", event => {
 });
 
 fetch("/homepage-categories-index.json")
-  .then(response => response.ok ? response.json() : [])
+  .then(response => {
+    if (!response.ok) throw new Error("HTTP " + response.status);
+    return response.json();
+  })
   .then(categories => {
     homepageCategories = Array.isArray(categories) ? categories : [];
     buildSeriesMenu();
   })
   .catch(error => {
     console.warn("Could not load homepage categories:", error);
-    buildSeriesMenu();
+    const holder = document.getElementById("series-menu-items");
+    holder.textContent = "Product categories are temporarily unavailable.";
   });
 
 searchInput.addEventListener("input", () => {
