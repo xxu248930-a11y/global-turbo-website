@@ -726,16 +726,25 @@ function matchesVehicleBrand(product, selectedBrand) {
   // include a product when the selected vehicle/equipment brand appears
   // in either its product title (name) or Product Overview (description).
   // Do not depend on the turbocharger manufacturer stored in product.brand.
-  const searchable = normalize([
+  const rawSearchable = [
     product.name,
     product.description
-  ].filter(Boolean).join(" "));
+  ].filter(Boolean).join(" ");
+
+  const searchable = normalize(rawSearchable);
+
+  // Caterpillar needs a stricter CAT abbreviation match.
+  // Do not match incidental letter sequences such as "application".
+  // Accept CAT as a standalone abbreviation or before a model number (e.g. CAT306D).
+  if (target === "caterpillar") {
+    return /caterpillar|卡特彼勒|卡特/i.test(rawSearchable) ||
+      /(^|[^a-z0-9])cat(?=[0-9]|[^a-z0-9]|$)/i.test(rawSearchable);
+  }
 
   if (searchable.includes(target)) return true;
 
   // Recognize common short forms and alternate spellings across all directory brands.
   const aliases = {
-    caterpillar: ["cat"],
     volvo: ["volvoce", "volvopenta", "volvotrucks"],
     mercedesbenz: ["mercedes", "benz"],
     johndeere: ["john deere"],
