@@ -1051,8 +1051,14 @@ function renderProducts() {
     const matchesSearch =
       !keyword || getSearchText(product).includes(keyword);
 
+    const isCaterpillarBrandPage =
+      brandKeyword === "caterpillar" || brandKeyword === "cat";
+
+    // Caterpillar brand directory is specifically for turbochargers only.
     const matchesBrand =
-      !brandKeyword || matchesVehicleBrand(product, initialBrandFilter);
+      !brandKeyword ||
+      (matchesVehicleBrand(product, initialBrandFilter) &&
+       (!isCaterpillarBrandPage || product.productType === "turbo"));
 
     const matchesSeries =
       !selectedHomepageCategory ||
