@@ -4065,7 +4065,7 @@
   },
   {
     "name": "Turbocharger 8888809078 Levc TX Vista Volvo XC40 1.5 150 BHP 111 KW",
-    "brand": "brands/cat.json",
+    "brand": "brands/other-turbocharger-brands.json",
     "category": "categories/turbocharger.json",
     "model": "3G15TD",
     "oem": "8888809078",
