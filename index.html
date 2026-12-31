@@ -23,6 +23,8 @@ nav a:hover{color:var(--red)}
 .hero{position:relative;overflow:hidden;min-height:480px;padding:88px 7%;display:grid;grid-template-columns:1.2fr .8fr;align-items:center;gap:30px;color:white;background:radial-gradient(circle at 78% 48%,rgba(227,38,48,.25),transparent 28%),linear-gradient(120deg,#111b29,#263748 65%,#182331)}
 .hero:before{content:"";position:absolute;width:430px;height:430px;border:1px solid rgba(255,255,255,.13);border-radius:50%;right:8%;top:50%;transform:translateY(-50%);box-shadow:0 0 0 35px rgba(255,255,255,.025),0 0 0 75px rgba(255,255,255,.02)}
 .hero-copy{position:relative;z-index:1;max-width:720px}
+.hero-primary{display:block;color:#ff777e}
+.category-core-label{display:inline-flex;align-items:center;margin:0 0 9px;padding:4px 9px;border-radius:4px;background:#e32630;color:#fff;font-size:10px;font-weight:800;letter-spacing:1px}
 .eyebrow{display:inline-block;color:#ffb7bb;font-size:12px;font-weight:800;letter-spacing:2px;text-transform:uppercase;margin-bottom:17px}
 .hero h1{font-size:clamp(34px,5vw,58px);line-height:1.1;letter-spacing:-1.4px}
 .hero p{max-width:650px;color:#d5dde6;font-size:17px;margin:22px 0 26px}
@@ -69,10 +71,7 @@ section{padding:68px 6%}
 .category:nth-child(5n+5){--card-bg:#fff1ed;--card-border:#f3d0c7;--card-accent:#d77a55;--card-title:#773d2b}
 .category:before{content:"";position:absolute;left:16px;right:16px;top:0;height:4px;border-radius:0 0 6px 6px;background:linear-gradient(90deg,var(--card-accent),#ff8b4d)}
 .category:hover{transform:translateY(-5px);border-color:var(--card-accent);box-shadow:0 16px 32px rgba(23,32,43,.12)}
-.category:nth-child(5){order:3}
-.category:nth-child(3){order:4}
-.category:nth-child(4){order:5}
-.category--turbochargers{--card-bg:#fff0eb;--card-border:#e32630;--card-accent:#e32630;--card-title:#8f1e25;border-width:2px;box-shadow:0 12px 30px rgba(227,38,48,.15),0 0 0 4px rgba(227,38,48,.055);transform:translateY(-3px)}
+.category--turbochargers{--card-bg:#fff0eb;--card-border:#e32630;--card-accent:#e32630;--card-title:#8f1e25;order:-1;border-width:2px;box-shadow:0 12px 30px rgba(227,38,48,.15),0 0 0 4px rgba(227,38,48,.055);transform:translateY(-3px)}
 .category--turbochargers:before{left:12px;right:12px;height:6px;background:linear-gradient(90deg,#e32630,#ff8b4d)}
 .category--turbochargers:hover{transform:translateY(-8px);border-color:#c91d27;box-shadow:0 20px 38px rgba(227,38,48,.2),0 0 0 5px rgba(227,38,48,.07)}
 .category-body{padding:22px 20px 24px}
@@ -290,14 +289,15 @@ footer{background:#101923;color:#aeb9c5;text-align:center;padding:25px 6%;font-s
 <main>
   <section class="hero" id="home">
     <div class="hero-copy">
-      <span class="eyebrow">Global Export · OEM & Aftermarket</span>
-      <h1>Genuine Turbochargers, Diesel Engines &amp; Industrial Parts Supplier</h1>
-      <p>YUMING is a professional global supplier specializing in Cummins engines, Holset and other turbochargers, diesel engine parts and construction machinery components. We provide OEM and aftermarket parts, factory-direct sourcing, reliable stock support and worldwide shipping for distributors, wholesalers, repair workshops and equipment operators.</p>
+      <span class="eyebrow">YUMING · TURBOCHARGER SPECIALIST · GLOBAL EXPORT</span>
+      <h1><span class="hero-primary">Genuine Turbochargers</span> &amp; Diesel Engine and Industrial Parts Supplier</h1>
+      <p>Turbochargers are our core product line. We supply genuine Holset, Garrett, BorgWarner and other turbocharger brands, alongside Cummins diesel engines, engine parts and construction machinery components. OEM and aftermarket sourcing, stock support and worldwide shipping.</p>
       <form class="hero-search" action="/all-products.html" method="get" role="search">
         <label class="sr-only" for="hero-product-search">Search products</label>
         <input id="hero-product-search" type="search" name="q" placeholder="Search by product name, model or part number..." aria-label="Search by product name, model or part number" autocomplete="off">
         <button type="submit" aria-label="Search products"><span aria-hidden="true">⌕</span> Search</button>
       </form>
+      <a class="btn" href="/turbochargers.html">Explore Turbochargers</a>
       <a class="btn outline hero-quote" href="#contact">Request a Quote</a>
     </div>
     <div class="hero-art" aria-hidden="true">
@@ -307,9 +307,9 @@ footer{background:#101923;color:#aeb9c5;text-align:center;padding:25px 6%;font-s
 
   <section id="categories">
     <div class="section-title reveal">
-      <span class="eyebrow">What We Supply</span>
-      <h2>Our Product Categories</h2>
-      <p>Parts and solutions for diesel engines, turbocharging systems and industrial applications.</p>
+      <span class="eyebrow">FIVE PRODUCT SERIES · TURBOCHARGERS FIRST</span>
+      <h2>Explore Our Five Product Series</h2>
+      <p>Turbochargers are our primary focus, with four additional product series supporting your diesel engine and machinery needs.</p>
     </div>
     <div class="categories" id="homepage-category-list">
       <div class="empty">Loading categories...</div>
@@ -430,6 +430,14 @@ async function loadCategories() {
     if (!response.ok) throw new Error("Category index unavailable");
     let categories = await response.json();
     if (!Array.isArray(categories)) categories = categories ? [categories] : [];
+    categories.sort((a, b) => {
+      const orderA = Number(a.sort_order);
+      const orderB = Number(b.sort_order);
+      if (Number.isFinite(orderA) && Number.isFinite(orderB)) return orderA - orderB;
+      if (Number.isFinite(orderA)) return -1;
+      if (Number.isFinite(orderB)) return 1;
+      return 0;
+    });
     container.innerHTML = "";
     if (!categories.length) {
       container.innerHTML = '<div class="empty">Product categories will be displayed here soon.</div>';
@@ -457,6 +465,12 @@ async function loadCategories() {
 
       const body = document.createElement("div");
       body.className = "category-body";
+      if (link.classList.contains("category--turbochargers")) {
+        const coreLabel = document.createElement("span");
+        coreLabel.className = "category-core-label";
+        coreLabel.textContent = "CORE PRODUCT LINE";
+        body.appendChild(coreLabel);
+      }
       const title = document.createElement("h3");
       title.textContent = name;
       const desc = document.createElement("p");
