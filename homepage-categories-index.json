@@ -3,7 +3,7 @@
     "name": "Cummins Engines",
     "slug": "cummins-engines",
     "description": "Genuine Cummins diesel engines and engine assemblies.",
-    "page_url": "cummins/cummins.html",
+    "page_url": "/cummins/cummins.html",
     "sort_order": "2",
     "category_file": "homepage-categories/cummins-engines.json"
   },
@@ -11,7 +11,7 @@
     "name": "Automotive engine parts",
     "slug": "Automotive engine parts",
     "description": "Japanese and Korean automotive engines and engine parts",
-    "page_url": "engine-parts.html",
+    "page_url": "/engine-parts.html",
     "sort_order": "3",
     "category_file": "homepage-categories/engine-parts.json"
   },
@@ -28,13 +28,14 @@
     "slug": "Best-selling engines",
     "description": "Caterpillar, Komatsu, Perkins, and other engines and spare parts",
     "sort_order": "5",
-    "category_file": "homepage-categories/test-new-category.json"
+    "category_file": "homepage-categories/test-new-category.json",
+    "page_url": "/category?slug=Best-selling%20engines"
   },
   {
     "name": "TURBOCHARGERS",
     "slug": "TURBOCHARGERS",
     "description": "Holset Garrett and other turbocharger brands.",
-    "page_url": "turbochargers.html",
+    "page_url": "/turbochargers.html",
     "sort_order": "1",
     "category_file": "homepage-categories/turbochargers.json"
   }
