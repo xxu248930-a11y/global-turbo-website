@@ -2,5 +2,6 @@
   "name": "Best-selling engines",
   "slug": "Best-selling engines",
   "description": "Caterpillar, Komatsu, Perkins, and other engines and spare parts",
-  "sort_order": "5"
+  "sort_order": "5",
+  "page_url": "/category?slug=Best-selling%20engines"
 }
