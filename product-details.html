@@ -923,7 +923,12 @@ function setProductStructuredData(product, type, seo, canonicalUrl) {
     "description": fullDescription,
     "image": images,
     "url": canonicalUrl,
-    "brand": { "@type": "Brand", "name": seo.brand || "Global Turbo Supplier" }
+    "brand": { "@type": "Brand", "name": seo.brand || "Global Turbo Supplier" },
+    "offers": {
+      "@type": "Offer",
+      "url": canonicalUrl,
+      "availability": "https://schema.org/InStock"
+    }
   };
 
   // SKU is an actual SKU when supplied; otherwise preserve the backend product ID.
@@ -1210,6 +1215,7 @@ function renderProduct(product, type, turboProducts) {
   summary.className = "product-summary";
 
   addInfoRow(summary, "Brand", brandName);
+  addInfoRow(summary, "Availability", "In Stock");
 
   if (type === "cummins") {
     addInfoRow(summary, "Engine Model", product.model);
