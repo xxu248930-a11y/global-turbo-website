@@ -46,6 +46,19 @@
     "product_id": "engine-parts/brand-new-original-luk-clutch-pressure-plate-three-piece-set-31230-0k050-31001-0k010-6283585000"
   },
   {
+    "name": "Fuel Filter Assembly 23300-30341 Genuine, in original packaging, brand new",
+    "category": "engine-categories/piston.json",
+    "oem": "23300-30341",
+    "image": "/media/微信图片_2027-01-01_112134_960.jpg",
+    "images": [
+      "/media/微信图片_2027-01-01_112149_114.jpg",
+      "/media/微信图片_2027-01-01_112153_059.jpg",
+      "/media/微信图片_2027-01-01_112156_858.jpg"
+    ],
+    "description": "Fuel Filter Assembly 23300-30341 Genuine, in original packaging, brand new",
+    "product_id": "engine-parts/fuel-filter-assembly-23300-30341-genuine-in-original-packaging-brand-new"
+  },
+  {
     "name": "Hilux Pickup Water Pump 16100-19365 16100-09711",
     "brand": "Toyota/Lexus",
     "category": "engine-categories/piston.json",
