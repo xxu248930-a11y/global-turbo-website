@@ -64,35 +64,48 @@ async function getSavedProductResearch(context, product, brandName) {
   const kv = context.env && context.env.PRODUCT_RESEARCH;
   if (!kv || typeof kv.get !== "function") return null;
 
-  // Match the exact cache-key identity used by /api/product-research.
-  const identity = [
-    String(product.product_id || "").trim(),
-    String(brandName || product.brand || "").trim(),
-    String(product.model || "").trim(),
-    String(product.oem || "").trim(),
-    String(product.name || "").trim()
-  ].join("|").toLowerCase();
+  // The browser research request may use the normalized brand label while
+  // older saved KV entries may use the raw CMS brand value. Try both forms.
+  const rawBrand = String(product.brand || "").trim();
+  const brandCandidates = [
+    String(brandName || "").trim(),
+    rawBrand,
+    getBrandFallback(rawBrand)
+  ].filter(Boolean);
+  const uniqueBrands = [...new Set(brandCandidates)];
 
-  try {
-    const digest = await crypto.subtle.digest(
-      "SHA-256",
-      new TextEncoder().encode(identity)
-    );
-    const hash = Array.from(new Uint8Array(digest))
-      .map((byte) => byte.toString(16).padStart(2, "0"))
-      .join("");
-    const saved = await kv.get("product:" + hash, { type: "json" });
+  for (const brand of uniqueBrands) {
+    const identity = [
+      String(product.product_id || "").trim(),
+      brand,
+      String(product.model || "").trim(),
+      String(product.oem || "").trim(),
+      String(product.name || "").trim()
+    ].join("|").toLowerCase();
 
-    if (!saved || saved.version !== 1 || !saved.summary) return null;
+    try {
+      const digest = await crypto.subtle.digest(
+        "SHA-256",
+        new TextEncoder().encode(identity)
+      );
+      const hash = Array.from(new Uint8Array(digest))
+        .map((byte) => byte.toString(16).padStart(2, "0"))
+        .join("");
+      const saved = await kv.get("product:" + hash, { type: "json" });
 
-    return {
-      summary: String(saved.summary).trim(),
-      sources: Array.isArray(saved.sources) ? saved.sources.slice(0, 5) : [],
-      created_at: saved.created_at || ""
-    };
-  } catch (error) {
-    return null;
+      if (saved && saved.version === 1 && saved.summary) {
+        return {
+          summary: String(saved.summary).trim(),
+          sources: Array.isArray(saved.sources) ? saved.sources.slice(0, 5) : [],
+          created_at: saved.created_at || ""
+        };
+      }
+    } catch (error) {
+      // Continue to the next brand-key variant; do not break product rendering.
+    }
   }
+
+  return null;
 }
 
 function makeProductHtml(product, brandName, research) {
