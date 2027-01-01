@@ -146,7 +146,7 @@ export async function onRequestPost(context) {
       product.description ? "product description " + product.description.slice(0, 500) : ""
     ].filter(Boolean);
 
-    const researchType = (product.product_type + " " + product.product_category).toLowerCase();
+    const researchType = (product.product_type + " " + product.product_category + " " + product.brand + " " + product.name + " " + product.description).toLowerCase();
     let researchFocus;
 
     if (/turbo/.test(researchType)) {
