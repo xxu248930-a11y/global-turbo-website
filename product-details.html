@@ -636,35 +636,92 @@ function shuffleArray(array) {
 
 /* SAME-BRAND TURBOCHARGER RECOMMENDATIONS */
 
-function addRelatedTurboProducts(parent, currentProduct, turboProducts) {
-  if (productType !== "turbo") return;
+function relatedValues(value) {
+  if (value === undefined || value === null || value === "") return [];
+  const values = Array.isArray(value) ? value : [value];
+  return values.flatMap(item => {
+    if (item && typeof item === "object") {
+      return [item.name, item.value, item.model, item.title].filter(Boolean);
+    }
+    return [String(item)];
+  }).map(item => String(item).trim().toLowerCase()).filter(Boolean);
+}
 
+function hasSharedValues(left, right) {
+  const a = relatedValues(left);
+  const b = relatedValues(right);
+  return a.some(value => b.some(other =>
+    value === other || (value.length >= 4 && other.length >= 4 &&
+      (value.includes(other) || other.includes(value)))
+  ));
+}
+
+/* RELATED PRODUCTS: keep recommendations within the current product family. */
+function addRelatedProducts(parent, currentProduct, products, type) {
+  if (!Array.isArray(products) || products.length === 0) return;
+
+  const currentId = String(currentProduct.product_id || "").trim();
+  const currentName = normalizeProductName(currentProduct.name);
   const currentBrand = normalizeBrand(currentProduct.brand).toLowerCase();
-  if (!currentBrand) return;
 
-  const currentName = String(currentProduct.name || "").trim().toLowerCase();
+  const candidates = products
+    .filter(item => {
+      if (!item || (!item.name && !item.model)) return false;
+      if (currentId && String(item.product_id || "").trim() === currentId) return false;
+      return normalizeProductName(item.name) !== currentName;
+    })
+    .map(item => {
+      const itemBrand = normalizeBrand(item.brand).toLowerCase();
+      let score = 0;
 
-  const sameBrandProducts = turboProducts.filter(item => {
-    if (!item || !item.name) return false;
+      if (type === "turbo") {
+        if (currentBrand && itemBrand === currentBrand) score += 100;
+      } else {
+        if (currentBrand && itemBrand && itemBrand === currentBrand) score += 100;
+        if (hasSharedValues(currentProduct.series, item.series)) score += 45;
+        if (hasSharedValues(currentProduct.engine_models || currentProduct.engine_model,
+                            item.engine_models || item.engine_model)) score += 55;
+        if (hasSharedValues(currentProduct.machine_models || currentProduct.machine_model,
+                            item.machine_models || item.machine_model)) score += 55;
+        if (hasSharedValues(currentProduct.applications, item.applications)) score += 35;
+        if (hasSharedValues(currentProduct.main_category, item.main_category) &&
+            type === "general-product") score += 15;
+      }
 
-    const itemBrand = normalizeBrand(item.brand).toLowerCase();
-    const itemName = String(item.name || "").trim().toLowerCase();
+      return { item, score };
+    })
+    .filter(entry => entry.score > 0)
+    .sort((a, b) => b.score - a.score);
 
-    return itemBrand === currentBrand && itemName !== currentName;
-  });
+  if (!candidates.length) return;
 
-  if (sameBrandProducts.length === 0) return;
+  // Keep the strongest match tier first; shuffle only within equal scores.
+  const ranked = [];
+  for (let i = 0; i < candidates.length;) {
+    const score = candidates[i].score;
+    let j = i;
+    while (j < candidates.length && candidates[j].score === score) j++;
+    ranked.push(...shuffleArray(candidates.slice(i, j)).map(entry => entry.item));
+    i = j;
+  }
+  const selectedProducts = ranked.slice(0, 6);
+  if (!selectedProducts.length) return;
 
-  const selectedProducts = shuffleArray(sameBrandProducts).slice(0, 6);
+  const labels = {
+    turbo: "More " + (normalizeBrand(currentProduct.brand) || "Related") + " Turbochargers",
+    cummins: "Related Cummins Engines",
+    "engine-part": "Related Engine Parts",
+    "machinery-part": "Related Construction Machinery Parts",
+    "general-product": "Related Products"
+  };
 
   const section = document.createElement("section");
   section.className = "related-section";
 
   const headingRow = document.createElement("div");
   headingRow.className = "related-heading";
-
   const heading = document.createElement("h2");
-  heading.textContent = "More " + normalizeBrand(currentProduct.brand) + " Turbochargers";
+  heading.textContent = labels[type] || "Related Products";
   headingRow.appendChild(heading);
 
   const grid = document.createElement("div");
@@ -674,40 +731,33 @@ function addRelatedTurboProducts(parent, currentProduct, turboProducts) {
     const card = document.createElement("a");
     card.className = "related-card";
     card.href = item.product_id
-      ? "/product-details?type=turbo&id=" + encodeURIComponent(item.product_id)
-      : "/product-details?type=turbo&name=" + encodeURIComponent(item.name);
+      ? "/product-details?type=" + encodeURIComponent(type) + "&id=" + encodeURIComponent(item.product_id)
+      : "/product-details?type=" + encodeURIComponent(type) + "&name=" + encodeURIComponent(item.name || item.model || "");
 
     const imageBox = document.createElement("div");
     imageBox.className = "related-image";
-
-    if (item.image) {
+    const imageSrc = item.image || item.main_image || "";
+    if (imageSrc) {
       const image = document.createElement("img");
-      image.src = item.image;
-      image.alt = item.name || "Related turbocharger";
+      image.src = imageSrc;
+      image.alt = item.name || item.model || "Related product";
       image.loading = "lazy";
       imageBox.appendChild(image);
     }
 
     const info = document.createElement("div");
     info.className = "related-card-info";
-
     const title = document.createElement("div");
     title.className = "related-card-title";
-    title.textContent = item.name || item.model || "Turbocharger";
+    title.textContent = item.name || item.model || "Related product";
     info.appendChild(title);
 
     if (item.model || item.oem) {
       const model = document.createElement("div");
       model.className = "related-card-model";
-
-      if (item.model && item.oem) {
-        model.textContent = item.model + " | OEM: " + item.oem;
-      } else if (item.model) {
-        model.textContent = "Model: " + item.model;
-      } else {
-        model.textContent = "OEM: " + item.oem;
-      }
-
+      model.textContent = item.model && item.oem
+        ? item.model + " | OEM: " + item.oem
+        : item.model ? "Model: " + item.model : "OEM: " + item.oem;
       info.appendChild(model);
     }
 
@@ -718,7 +768,6 @@ function addRelatedTurboProducts(parent, currentProduct, turboProducts) {
   section.append(headingRow, grid);
   parent.appendChild(section);
 }
-
 /* PRODUCT SEO: derive metadata only from verified product fields. */
 function getSeoBrand(product, type) {
   const raw = type === "cummins" ? "Cummins" : normalizeBrand(product.brand);
@@ -1142,7 +1191,7 @@ function addProductResearchPanel(parent, product, type, serverResearchSummary) {
 
 /* RENDER PRODUCT */
 
-function renderProduct(product, type, turboProducts) {
+function renderProduct(product, type, relatedProducts) {
   const seo = setProductSeo(product, type);
 
   document.getElementById("crumb-name").textContent =
@@ -1322,9 +1371,7 @@ function renderProduct(product, type, turboProducts) {
     content.appendChild(section);
   }
 
-  if (type === "turbo") {
-    addRelatedTurboProducts(content, product, turboProducts || []);
-  }
+  addRelatedProducts(content, product, relatedProducts || [], type);
 
   // All product families receive the same research/specification section;
   // type-specific facts are rendered only when the product data contains them.
@@ -1423,9 +1470,8 @@ async function loadProduct() {
   const seo = buildProductSeo(product, productType);
   setProductStructuredData(product, productType, seo, canonicalUrl);
 
-  const turboProducts = productType === "turbo" ? products : [];
-
-  renderProduct(product, productType, turboProducts);
+  // The current type's own index is the only recommendation pool.
+  renderProduct(product, productType, products);
 }
 
 loadProduct().catch(error => {
