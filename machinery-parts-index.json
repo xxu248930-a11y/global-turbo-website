@@ -84,5 +84,14 @@
     "image": "/media/486-1577.png",
     "description": "Swing Motor Assembly 452-6210 for Caterpillar CAT Engine C2.6 C2.4 C3.3B Excavator 307E 307E2 308E 308E2  \n**Replacement Part Number:** CA4526210, 452-6210, 4526210  \n**Fit For Caterpillar CAT Engine:** C2.6, C2.4, C3.3B  \n**Applications:**  \nFit For Caterpillar CAT Excavator: 307E, 307E2, 308E, 308E2 486-1577, 486-1574, 4861577, 4861574 – Swing Reduction Gearbox for 307E and 308E Excavators",
     "product_id": "machinery-parts/swing-motor-assembly-452-6210-for-caterpillar-cat-engine-c2-6-c2-4-c3-3b-excavator-307e-307e2-308e-308e2"
+  },
+  {
+    "name": "Swing Reduction Gearbox 4398053 for Hitachi EX60-5 Excavator",
+    "brand": "日标",
+    "category": "machinery-categories/wheel-loader-3.json",
+    "oem": "4398053",
+    "image": "/media/4398053.png",
+    "description": "Application ️Compatible with Hitachi EG40R EX60-5LC EX60-5 EX60BUN-5 EX70LCK-5",
+    "product_id": "machinery-parts/swing-reduction-gearbox-4398053-for-hitachi-ex60-5-excavator"
   }
 ]
