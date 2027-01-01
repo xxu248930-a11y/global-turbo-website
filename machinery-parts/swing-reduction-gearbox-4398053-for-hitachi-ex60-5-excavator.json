@@ -2,6 +2,7 @@
   "name": "Swing Reduction Gearbox 4398053 for Hitachi EX60-5 Excavator",
   "brand": "日标",
   "category": "machinery-categories/wheel-loader-3.json",
+  "machine_model": "EX60-5",
   "oem": "4398053",
   "image": "/media/4398053.png",
   "description": "Application ️Compatible with Hitachi EG40R EX60-5LC EX60-5 EX60BUN-5 EX70LCK-5"
