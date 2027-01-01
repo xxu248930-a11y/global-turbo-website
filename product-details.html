@@ -1266,7 +1266,7 @@ function renderProduct(product, type, turboProducts) {
 
   if (type === "turbo") {
     addRelatedTurboProducts(content, product, turboProducts || []);
-    addProductResearchPanel(content, product, type);
+    // Automatic research remains stored in the backend, but is not shown to visitors.
   }
 }
 
