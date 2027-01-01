@@ -974,14 +974,6 @@ function addProductResearchPanel(parent, product, type) {
   const heading = document.createElement("h2");
   heading.textContent = "Technical Specifications & Product Information";
 
-  const subtitle = document.createElement("p");
-  subtitle.className = "research-subtitle";
-  subtitle.textContent = "Product information is researched automatically and saved for future visitors.";
-
-  const status = document.createElement("div");
-  status.className = "research-status";
-  status.textContent = "Checking saved product research…";
-
   const tableWrap = document.createElement("div");
   tableWrap.className = "research-table-wrap";
   const table = document.createElement("table");
@@ -990,7 +982,7 @@ function addProductResearchPanel(parent, product, type) {
   table.appendChild(tbody);
   tableWrap.appendChild(table);
 
-  panel.append(heading, subtitle, status, tableWrap);
+  panel.append(heading, tableWrap);
   parent.appendChild(panel);
 
   function addRow(label, value) {
@@ -1038,8 +1030,7 @@ function addProductResearchPanel(parent, product, type) {
     if (data && data.summary) addRow("Product Details", cleanResearchText(data.summary));
     else addRow("Product Details", "Detailed product information is currently unavailable.");
 
-    status.textContent = (data.cached ? "Saved research loaded — no new search was made. " : "Research completed and saved for future visitors. ") +
-      (data.created_at ? "Last researched: " + new Date(data.created_at).toLocaleString() + "." : "");
+
   }
 
   const requestProduct = {
@@ -1070,20 +1061,20 @@ function addProductResearchPanel(parent, product, type) {
       const data = await response.json();
 
       if (response.status === 202 && attempt < 5) {
-        status.textContent = "Research for this product is already running. Waiting for the saved result…";
+
         window.setTimeout(function() { loadResearch(attempt + 1); }, 1800);
         return;
       }
 
       if (!response.ok) {
-        status.textContent = data.message || "Product research is temporarily unavailable. Existing product details remain available.";
+        console.warn("Product research unavailable:", data.message || response.status);
         return;
       }
 
       showResearch(data);
     } catch (error) {
       console.error("Product research error:", error);
-      status.textContent = "Unable to load product research right now. Please try again later.";
+
     }
   }
 
@@ -1266,7 +1257,7 @@ function renderProduct(product, type, turboProducts) {
 
   if (type === "turbo") {
     addRelatedTurboProducts(content, product, turboProducts || []);
-    // Automatic research remains stored in the backend, but is not shown to visitors.
+    addProductResearchPanel(content, product, type);
   }
 }
 
