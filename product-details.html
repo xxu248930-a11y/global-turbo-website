@@ -964,7 +964,7 @@ function setProductStructuredData(product, type, seo, canonicalUrl) {
 
 /* AUTOMATIC PRODUCT RESEARCH
    Loads a saved result first. The server searches only when no saved result exists. */
-function addProductResearchPanel(parent, product, type) {
+function addProductResearchPanel(parent, product, type, serverResearchSummary) {
   if (type !== "turbo") return;
 
   const brand = getSeoBrand(product, type);
@@ -1033,6 +1033,10 @@ function addProductResearchPanel(parent, product, type) {
 
   }
 
+  // Render product facts immediately, using the server-rendered saved research
+  // summary when available. The API can refresh this information afterwards.
+  showResearch({ summary: serverResearchSummary || "" });
+
   const requestProduct = {
     product_id: product.product_id || "",
     name: product.name || "",
@@ -1088,6 +1092,13 @@ function renderProduct(product, type, turboProducts) {
 
   document.getElementById("crumb-name").textContent =
     product.name || "Product Details";
+
+  // Preserve research text inserted by the Cloudflare middleware before
+  // rebuilding the interactive product layout.
+  const serverResearchNode = content.querySelector(".seo-product-research p");
+  const serverResearchSummary = serverResearchNode
+    ? serverResearchNode.textContent.trim()
+    : "";
 
   content.innerHTML = "";
 
@@ -1257,7 +1268,7 @@ function renderProduct(product, type, turboProducts) {
 
   if (type === "turbo") {
     addRelatedTurboProducts(content, product, turboProducts || []);
-    addProductResearchPanel(content, product, type);
+    addProductResearchPanel(content, product, type, serverResearchSummary);
   }
 }
 
