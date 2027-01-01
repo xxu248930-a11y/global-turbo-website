@@ -15,6 +15,22 @@
     "product_id": "engine-parts/48910-60033-32-31-genuine-oem-height-control-pump-motor-assy-lx570-land-cruiser"
   },
   {
+    "name": "Brand new, original LuK Clutch pressure plate Three-piece set 31230-0K050 31001-0K010 6283585000",
+    "brand": "LUK",
+    "category": "engine-categories/piston.json",
+    "model": "GUN125",
+    "oem": "31001-0K010",
+    "image": "/media/微信图片_2027-01-01_110930_864.jpg",
+    "images": [
+      "/media/微信图片_2027-01-01_110943_425.jpg",
+      "/media/微信图片_2027-01-01_110947_672.jpg",
+      "/media/微信图片_2027-01-01_110951_634.jpg",
+      "/media/微信图片_2027-01-01_110956_017.jpg"
+    ],
+    "description": "Brand new, original LuK Clutch pressure plate Three-piece set 31230-0K050 31001-0K010 6283585000",
+    "product_id": "engine-parts/brand-new-original-luk-clutch-pressure-plate-three-piece-set-31230-0k050-31001-0k010-6283585000"
+  },
+  {
     "name": "Hilux Pickup Water Pump 16100-19365 16100-09711",
     "brand": "Toyota/Lexus",
     "category": "engine-categories/piston.json",
