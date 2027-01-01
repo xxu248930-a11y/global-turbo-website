@@ -690,7 +690,10 @@ function addRelatedProducts(parent, currentProduct, products, type) {
 
       return { item, score };
     })
-    .filter(entry => entry.score > 0)
+    // Automotive Engine Parts must always show recommendations when the
+    // engine-parts index contains other products. Rank strong matches first,
+    // then fill remaining slots from this same series only.
+    .filter(entry => type === "engine-part" || entry.score > 0)
     .sort((a, b) => b.score - a.score);
 
   if (!candidates.length) return;
