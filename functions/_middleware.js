@@ -60,12 +60,60 @@ async function getBrandName(context, product, requestUrl) {
   return getBrandFallback(brand);
 }
 
-function makeProductHtml(product, brandName) {
+async function getSavedProductResearch(context, product, brandName) {
+  const kv = context.env && context.env.PRODUCT_RESEARCH;
+  if (!kv || typeof kv.get !== "function") return null;
+
+  // Match the exact cache-key identity used by /api/product-research.
+  const identity = [
+    String(product.product_id || "").trim(),
+    String(brandName || product.brand || "").trim(),
+    String(product.model || "").trim(),
+    String(product.oem || "").trim(),
+    String(product.name || "").trim()
+  ].join("|").toLowerCase();
+
+  try {
+    const digest = await crypto.subtle.digest(
+      "SHA-256",
+      new TextEncoder().encode(identity)
+    );
+    const hash = Array.from(new Uint8Array(digest))
+      .map((byte) => byte.toString(16).padStart(2, "0"))
+      .join("");
+    const saved = await kv.get("product:" + hash, { type: "json" });
+
+    if (!saved || saved.version !== 1 || !saved.summary) return null;
+
+    return {
+      summary: String(saved.summary).trim(),
+      sources: Array.isArray(saved.sources) ? saved.sources.slice(0, 5) : [],
+      created_at: saved.created_at || ""
+    };
+  } catch (error) {
+    return null;
+  }
+}
+
+function makeProductHtml(product, brandName, research) {
   const name = escapeHtml(product.name || "Product");
   const brand = escapeHtml(brandName);
   const model = escapeHtml(product.model || "");
   const oem = escapeHtml(product.oem || "");
-  const description = escapeHtml(product.description || "");
+  const baseDescription = String(product.description || "").trim();
+  const researchSummary = research && research.summary ? String(research.summary).trim() : "";
+  const description = escapeHtml(baseDescription);
+  const researchHtml = researchSummary
+    ? `<section class="seo-product-research">
+         <h2>Additional Technical Information</h2>
+         <p>${escapeHtml(researchSummary)}</p>
+         ${research.sources.length ? `<h3>Reference Sources</h3><ul>${research.sources.map((source) => {
+           const url = String(source.url || "");
+           if (!/^https?:\\/\\//i.test(url)) return "";
+           return `<li><a href="${escapeHtml(url)}" rel="nofollow noopener" target="_blank">${escapeHtml(source.title || source.domain || "Reference")}</a></li>`;
+         }).join("")}</ul>` : ""}
+       </section>`
+    : "";
   const origin = escapeHtml(product.origin || "");
   const condition = escapeHtml(product.condition || "");
 
@@ -120,6 +168,8 @@ function makeProductHtml(product, brandName) {
         <h2>Product Overview</h2>
         <p>${description || name}</p>
       </section>
+
+      ${researchHtml}
 
       ${gallery ? `
         <section class="seo-product-gallery">
@@ -246,6 +296,7 @@ export async function onRequest(context) {
 
   let product = null;
   let brandName = "";
+  let savedResearch = null;
 
   if (isProductPage) {
     const type = requestUrl.searchParams.get("type") || "turbo";
@@ -277,6 +328,11 @@ export async function onRequest(context) {
               product,
               requestUrl
             );
+            savedResearch = await getSavedProductResearch(
+              context,
+              product,
+              brandName
+            );
           }
         }
       } catch (error) {
@@ -299,8 +355,12 @@ export async function onRequest(context) {
           const title =
             `${product.name || "Product"} | Global Turbo Supplier`;
 
+          const fullDescription = [
+            product.description || "",
+            savedResearch && savedResearch.summary ? savedResearch.summary : ""
+          ].filter(Boolean).join(" ");
           const description = String(
-            product.description || product.name || "Product details"
+            fullDescription || product.name || "Product details"
           ).slice(0, 160);
 
           const canonicalUrl = new URL(
@@ -321,7 +381,15 @@ export async function onRequest(context) {
             "@context": "https://schema.org",
             "@type": "Product",
             "name": product.name || "",
-            "description": product.description || "",
+            "description": fullDescription || product.name || "",
+            "keywords": [
+              brandName,
+              product.name || "",
+              product.model || "",
+              product.oem || "",
+              product.engine_models || product.engine_model || "",
+              product.machine_models || product.machine_model || ""
+            ].filter(Boolean).join(", "),
             "image": imageUrl,
             "sku": product.oem || product.model || undefined,
             "mpn": product.oem || undefined,
@@ -364,7 +432,7 @@ export async function onRequest(context) {
       .on("main#product-content", {
         element(element) {
           element.setInnerContent(
-            makeProductHtml(product, brandName),
+            makeProductHtml(product, brandName, savedResearch),
             { html: true }
           );
         },
