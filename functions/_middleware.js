@@ -109,7 +109,7 @@ function makeProductHtml(product, brandName, research) {
          <p>${escapeHtml(researchSummary)}</p>
          ${research.sources.length ? `<h3>Reference Sources</h3><ul>${research.sources.map((source) => {
            const url = String(source.url || "");
-           if (!/^https?:\\/\\//i.test(url)) return "";
+           if (!url.startsWith("https://") && !url.startsWith("http://")) return "";
            return `<li><a href="${escapeHtml(url)}" rel="nofollow noopener" target="_blank">${escapeHtml(source.title || source.domain || "Reference")}</a></li>`;
          }).join("")}</ul>` : ""}
        </section>`
