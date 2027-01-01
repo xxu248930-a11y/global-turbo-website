@@ -113,30 +113,31 @@ function extractResearchFacts(research, product) {
     research && research.summary,
     ...(research && Array.isArray(research.sources) ? research.sources.map((item) => item && item.content) : [])
   ].filter(Boolean).map(String);
-  const text = texts.join("\\n");
+  const text = texts.join("\n");
   const pick = (patterns) => {
     for (const pattern of patterns) {
       const match = text.match(pattern);
-      if (match && match[1]) return match[1].replace(/\\s+/g, " ").trim().slice(0, 500);
+      if (match && match[1]) return match[1].replace(/\s+/g, " ").trim().slice(0, 500);
     }
     return "";
   };
   let engines = product.engine_models || product.engine_model || pick([
-    /(?:compatible\\s+)?engine\\s+models?\\s*[:：-]\\s*([^.;\\n]+)/i,
-    /(?:compatible\\s+)?engines?\\s*[:：-]\\s*([^.;\\n]+)/i,
-    /(?:引擎型号|发动机型号|适配发动机|发动机)\\s*[:：：-]\\s*([^。；;\\n]+)/i
+    /(?:compatible\s+)?engine\s+models?\s*[:：-]\s*([^.;\n]+)/i,
+    /(?:compatible\s+)?engines?\s*[:：-]\s*([^.;\n]+)/i,
+    /(?:引擎型号|发动机型号|适配发动机|发动机)\s*[:：：-]\s*([^。；;\n]+)/i
   ]);
   if (!engines) {
-    const codes = text.match(/\\b(?:3406[BC]|[0-9]{3,4}[A-Z]{1,2})\\b/g) || [];
+    const codes = text.match(/\b(?:3406[BC]|[0-9]{3,4}[A-Z]{1,2})\b/g) || [];
     engines = [...new Set(codes)].join(", ");
   }
   const applications = product.applications || pick([
-    /applications?\\s*(?:include|:|：|-)\\s*([^.;\\n]+)/i,
-    /applicable\\s+(?:to|for)\\s*[:：-]?\\s*([^.;\\n]+)/i,
-    /(?:应用范围|适用设备|适用车型|应用程序|应用)\\s*[:：：-]?\\s*([^。；;\\n]+)/i
+    /applications?\s*(?:include|:|：|-)\s*([^.;\n]+)/i,
+    /applicable\s+(?:to|for)\s*[:：-]?\s*([^.;\n]+)/i,
+    /(?:应用范围|适用设备|适用车型|应用程序|应用)\s*[:：：-]?\s*([^。；;\n]+)/i
   ]);
   return { engines: String(engines || "").trim(), applications: String(applications || "").trim() };
 }
+
 
 function makeProductHtml(product, brandName, research) {
   const name = escapeHtml(product.name || "Product");
