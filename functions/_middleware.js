@@ -147,6 +147,7 @@ function makeProductHtml(product, brandName, research) {
   const researchSummary = research && research.summary ? String(research.summary).trim() : "";
   const researchFacts = extractResearchFacts(research, product);
   const description = escapeHtml(baseDescription);
+  const researchSources = research && Array.isArray(research.sources) ? research.sources : [];
   const researchHtml = researchSummary || researchFacts.engines || researchFacts.applications
     ? `<section class="seo-product-research">
          <h2>Technical Specifications & Product Information</h2>
@@ -155,7 +156,7 @@ function makeProductHtml(product, brandName, research) {
            ${researchFacts.applications ? `<tr><th>Applications</th><td>${escapeHtml(researchFacts.applications)}</td></tr>` : ""}
            ${researchSummary ? `<tr><th>Product Details</th><td>${escapeHtml(researchSummary)}</td></tr>` : ""}
          </tbody></table>
-         ${research.sources.length ? `<h3>Reference Sources</h3><ul>${research.sources.map((source) => {
+         ${researchSources.length ? `<h3>Reference Sources</h3><ul>${researchSources.map((source) => {
            const url = String(source.url || "");
            if (!url.startsWith("https://") && !url.startsWith("http://")) return "";
            return `<li><a href="${escapeHtml(url)}" rel="nofollow noopener" target="_blank">${escapeHtml(source.title || source.domain || "Reference")}</a></li>`;
@@ -410,6 +411,7 @@ export async function onRequest(context) {
           const description = String(
             fullDescription || product.name || "Product details"
           ).slice(0, 160);
+          const researchFacts = extractResearchFacts(savedResearch, product);
 
           const canonicalUrl = new URL(
             "/product-details",
@@ -435,9 +437,18 @@ export async function onRequest(context) {
               product.name || "",
               product.model || "",
               product.oem || "",
-              product.engine_models || product.engine_model || "",
+              researchFacts.engines,
+              researchFacts.applications,
               product.machine_models || product.machine_model || ""
             ].filter(Boolean).join(", "),
+            "additionalProperty": [
+              researchFacts.engines
+                ? { "@type": "PropertyValue", "name": "Compatible Engine Models", "value": researchFacts.engines }
+                : null,
+              researchFacts.applications
+                ? { "@type": "PropertyValue", "name": "Applications", "value": researchFacts.applications }
+                : null
+            ].filter(Boolean),
             "image": imageUrl,
             "sku": product.oem || product.model || undefined,
             "mpn": product.oem || undefined,
