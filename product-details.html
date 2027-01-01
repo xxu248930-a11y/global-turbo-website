@@ -966,32 +966,33 @@ function setProductStructuredData(product, type, seo, canonicalUrl) {
    Loads a saved result first. The server searches only when no saved result exists. */
 function extractClientResearchFacts(data, product) {
   const sourceText = Array.isArray(data && data.sources)
-    ? data.sources.map(item => item && item.content || "").join("\\n")
+    ? data.sources.map(item => item && item.content || "").join("\n")
     : "";
-  const text = [data && data.summary || "", sourceText].join("\\n");
+  const text = [data && data.summary || "", sourceText].join("\n");
   const pick = (patterns) => {
     for (const pattern of patterns) {
       const match = text.match(pattern);
-      if (match && match[1]) return match[1].replace(/\\s+/g, " ").trim().slice(0, 500);
+      if (match && match[1]) return match[1].replace(/\s+/g, " ").trim().slice(0, 500);
     }
     return "";
   };
   let engines = product.engine_models || product.engine_model || pick([
-    /(?:compatible\\s+)?engine\\s+models?\\s*[:：-]\\s*([^.;\\n]+)/i,
-    /(?:compatible\\s+)?engines?\\s*[:：-]\\s*([^.;\\n]+)/i,
-    /(?:引擎型号|发动机型号|适配发动机|发动机)\\s*[:：：-]\\s*([^。；;\\n]+)/i
+    /(?:compatible\s+)?engine\s+models?\s*[:：-]\s*([^.;\n]+)/i,
+    /(?:compatible\s+)?engines?\s*[:：-]\s*([^.;\n]+)/i,
+    /(?:引擎型号|发动机型号|适配发动机|发动机)\s*[:：：-]\s*([^。；;\n]+)/i
   ]);
   if (!engines) {
-    const codes = text.match(/\\b(?:3406[BC]|[0-9]{3,4}[A-Z]{1,2})\\b/g) || [];
+    const codes = text.match(/\b(?:3406[BC]|[0-9]{3,4}[A-Z]{1,2})\b/g) || [];
     engines = [...new Set(codes)].join(", ");
   }
   const applications = product.applications || pick([
-    /applications?\\s*(?:include|:|：|-)\\s*([^.;\\n]+)/i,
-    /applicable\\s+(?:to|for)\\s*[:：-]?\\s*([^.;\\n]+)/i,
-    /(?:应用范围|适用设备|适用车型|应用程序|应用)\\s*[:：：-]?\\s*([^。；;\\n]+)/i
+    /applications?\s*(?:include|:|：|-)\s*([^.;\n]+)/i,
+    /applicable\s+(?:to|for)\s*[:：-]?\s*([^.;\n]+)/i,
+    /(?:应用范围|适用设备|适用车型|应用程序|应用)\s*[:：：-]?\s*([^。；;\n]+)/i
   ]);
   return { engines: String(engines || "").trim(), applications: String(applications || "").trim() };
 }
+
 
 function addProductResearchPanel(parent, product, type, serverResearchSummary) {
   if (type !== "turbo") return;
