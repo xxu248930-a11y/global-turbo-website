@@ -108,6 +108,36 @@ async function getSavedProductResearch(context, product, brandName) {
   return null;
 }
 
+function extractResearchFacts(research, product) {
+  const texts = [
+    research && research.summary,
+    ...(research && Array.isArray(research.sources) ? research.sources.map((item) => item && item.content) : [])
+  ].filter(Boolean).map(String);
+  const text = texts.join("\\n");
+  const pick = (patterns) => {
+    for (const pattern of patterns) {
+      const match = text.match(pattern);
+      if (match && match[1]) return match[1].replace(/\\s+/g, " ").trim().slice(0, 500);
+    }
+    return "";
+  };
+  let engines = product.engine_models || product.engine_model || pick([
+    /(?:compatible\\s+)?engine\\s+models?\\s*[:：-]\\s*([^.;\\n]+)/i,
+    /(?:compatible\\s+)?engines?\\s*[:：-]\\s*([^.;\\n]+)/i,
+    /(?:引擎型号|发动机型号|适配发动机|发动机)\\s*[:：：-]\\s*([^。；;\\n]+)/i
+  ]);
+  if (!engines) {
+    const codes = text.match(/\\b(?:3406[BC]|[0-9]{3,4}[A-Z]{1,2})\\b/g) || [];
+    engines = [...new Set(codes)].join(", ");
+  }
+  const applications = product.applications || pick([
+    /applications?\\s*(?:include|:|：|-)\\s*([^.;\\n]+)/i,
+    /applicable\\s+(?:to|for)\\s*[:：-]?\\s*([^.;\\n]+)/i,
+    /(?:应用范围|适用设备|适用车型|应用程序|应用)\\s*[:：：-]?\\s*([^。；;\\n]+)/i
+  ]);
+  return { engines: String(engines || "").trim(), applications: String(applications || "").trim() };
+}
+
 function makeProductHtml(product, brandName, research) {
   const name = escapeHtml(product.name || "Product");
   const brand = escapeHtml(brandName);
@@ -115,11 +145,16 @@ function makeProductHtml(product, brandName, research) {
   const oem = escapeHtml(product.oem || "");
   const baseDescription = String(product.description || "").trim();
   const researchSummary = research && research.summary ? String(research.summary).trim() : "";
+  const researchFacts = extractResearchFacts(research, product);
   const description = escapeHtml(baseDescription);
-  const researchHtml = researchSummary
+  const researchHtml = researchSummary || researchFacts.engines || researchFacts.applications
     ? `<section class="seo-product-research">
-         <h2>Additional Technical Information</h2>
-         <p>${escapeHtml(researchSummary)}</p>
+         <h2>Technical Specifications & Product Information</h2>
+         <table class="research-table"><tbody>
+           ${researchFacts.engines ? `<tr><th>Compatible Engine Models</th><td>${escapeHtml(researchFacts.engines)}</td></tr>` : ""}
+           ${researchFacts.applications ? `<tr><th>Applications</th><td>${escapeHtml(researchFacts.applications)}</td></tr>` : ""}
+           ${researchSummary ? `<tr><th>Product Details</th><td>${escapeHtml(researchSummary)}</td></tr>` : ""}
+         </tbody></table>
          ${research.sources.length ? `<h3>Reference Sources</h3><ul>${research.sources.map((source) => {
            const url = String(source.url || "");
            if (!url.startsWith("https://") && !url.startsWith("http://")) return "";
