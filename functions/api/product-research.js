@@ -89,6 +89,8 @@ export async function onRequestPost(context) {
     engine_models: clean(input.engine_models, 500),
     machine_models: clean(input.machine_models, 500),
     applications: clean(input.applications, 500),
+    product_type: clean(input.product_type, 80).toLowerCase(),
+    product_category: clean(input.product_category, 120),
     condition: clean(input.condition, 100),
     origin: clean(input.origin, 100),
     technical_specs: Array.isArray(input.technical_specs) ? input.technical_specs.slice(0, 25).map(function(item) {
@@ -144,9 +146,23 @@ export async function onRequestPost(context) {
       product.description ? "product description " + product.description.slice(0, 500) : ""
     ].filter(Boolean);
 
-    const query = "Find reliable manufacturer and technical catalogue information for this exact turbocharger product: " +
-      identityParts.join("; ") +
-      ". Identify manufacturer, turbo model, exact part and OEM numbers, compatible engines and machinery, applications, technical specifications, dimensions, and replacement references where documented. Prefer manufacturer datasheets and authoritative parts catalogues. Do not guess or merge specifications from similar models. Clearly state when a detail cannot be verified.";
+    const researchType = (product.product_type + " " + product.product_category).toLowerCase();
+    let researchFocus;
+
+    if (/turbo/.test(researchType)) {
+      researchFocus = "Research this exact turbocharger. Identify turbocharger manufacturer and model, exact turbo part number, OEM and cross-reference numbers, compatible engine models, machinery and vehicle applications, and documented turbocharger specifications. Prefer manufacturer catalogues and authoritative parts databases.";
+    } else if (/cummins|engine|发动机/.test(researchType)) {
+      researchFocus = "Research this exact diesel engine or engine-related product. Identify whether it is a complete engine or an engine component; manufacturer and exact engine/component model; engine family or series; cylinder configuration and displacement; rated power, torque and rated speed; fuel injection system; aspiration and cooling; emissions standard when documented; compatible machinery, vehicles, generator sets or industrial applications; and OEM/part reference numbers. For engine parts, identify the exact component and its verified compatible engine models. Do not present complete-engine specifications as component specifications.";
+    } else if (/machinery|construction|工程机械/.test(researchType)) {
+      researchFocus = "Research this exact construction machinery part or machine. Identify manufacturer, exact part name and model, compatible machine make and model, machine series, OEM and cross-reference numbers, application/position on the machine, and relevant documented technical specifications. Distinguish a complete machine from a replacement component.";
+    } else {
+      researchFocus = "Identify the exact product category and manufacturer, model, OEM/reference numbers, compatible engines or machinery, applications, and technical specifications that are explicitly documented for this exact product.";
+    }
+
+    const query = "Find reliable manufacturer and technical catalogue information for this exact product. Product type: " +
+      product.product_type + "; product category: " + product.product_category + ". " +
+      identityParts.join("; ") + ". " + researchFocus +
+      " Prefer original manufacturer documentation, official parts catalogues, and authoritative technical databases. Match the exact model and part number. Do not guess, infer from similar models, or merge specifications across variants. If a detail cannot be verified, omit it or state that it is not available.";
 
     let apiResponse;
     try {
