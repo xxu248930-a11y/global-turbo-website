@@ -1000,7 +1000,14 @@ function extractClientResearchFacts(data, product) {
 
 
 function addProductResearchPanel(parent, product, type, serverResearchSummary) {
-  if (type !== "turbo") return;
+  const productTypeLabels = {
+    turbo: "Turbocharger",
+    cummins: "Cummins Diesel Engine",
+    "engine-part": "Automotive Engine Part",
+    "machinery-part": "Construction Machinery Part",
+    "general-product": "Product"
+  };
+  const productTypeLabel = productTypeLabels[type] || "Product";
 
   const brand = getSeoBrand(product, type);
   const panel = document.createElement("section");
@@ -1045,17 +1052,25 @@ function addProductResearchPanel(parent, product, type, serverResearchSummary) {
   function showResearch(data) {
     tbody.innerHTML = "";
 
+    addRow("Product Type", productTypeLabel);
     addRow("Brand / Manufacturer", brand);
     addRow("Product Name", product.name);
-    addRow("Turbo Model", product.model);
+    addRow(type === "turbo" ? "Turbocharger Model" : type === "cummins" ? "Engine Model" : "Product Model", product.model);
+    addRow("Engine Series", product.series);
     addRow("Main Part Number (MPN)", getProductMpn(product));
     addRow("OEM / Reference Numbers", collectProductReferences(product));
-    const researchFacts = extractClientResearchFacts(data, product);
     addRow("Compatible Engine Models", researchFacts.engines);
     addRow("Compatible Machinery Models", product.machine_models || product.machine_model);
-    addRow("Applications", researchFacts.applications);
+    addRow("Applications / Equipment", researchFacts.applications);
+    addRow("Engine Type", product.engine_type);
+    addRow("Displacement", product.displacement);
+    addRow("Rated Power / Speed", product.rated_power_speed || product.power);
+    addRow("Fuel System", product.fuel_system);
+    addRow("Cooling System", product.cooling_system);
+    addRow("Aspiration Method", product.aspiration_method);
     addRow("Product Condition", product.condition);
     addRow("Origin", product.origin);
+    addRow("Warranty", product.warranty);
 
     if (Array.isArray(product.technical_specs)) {
       product.technical_specs.forEach(function(spec) {
@@ -1073,6 +1088,8 @@ function addProductResearchPanel(parent, product, type, serverResearchSummary) {
   showResearch({ summary: serverResearchSummary || "" });
 
   const requestProduct = {
+    product_type: type,
+    product_category: productTypeLabel,
     product_id: product.product_id || "",
     name: product.name || "",
     brand: brand || product.brand || "",
@@ -1304,8 +1321,11 @@ function renderProduct(product, type, turboProducts) {
 
   if (type === "turbo") {
     addRelatedTurboProducts(content, product, turboProducts || []);
-    addProductResearchPanel(content, product, type, serverResearchSummary);
   }
+
+  // All product families receive the same research/specification section;
+  // type-specific facts are rendered only when the product data contains them.
+  addProductResearchPanel(content, product, type, serverResearchSummary);
 }
 
 /* NORMALIZE LEGACY PRODUCT NAMES
