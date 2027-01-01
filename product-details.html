@@ -1052,6 +1052,9 @@ function addProductResearchPanel(parent, product, type, serverResearchSummary) {
   function showResearch(data) {
     tbody.innerHTML = "";
 
+    // Rebuild the verified engine/application facts for this product before rendering.
+    const researchFacts = extractClientResearchFacts(data, product);
+
     addRow("Product Type", productTypeLabel);
     addRow("Brand / Manufacturer", brand);
     addRow("Product Name", product.name);
