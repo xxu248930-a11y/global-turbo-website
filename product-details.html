@@ -1078,6 +1078,7 @@ async function addCustomerReviews(parent, product) {
   const summary = document.createElement("div");
   summary.className = "reviews-summary";
   const list = document.createElement("div");
+  list.className = "reviews-list";
   const form = document.createElement("form");
   form.className = "review-form";
   form.innerHTML = `
@@ -1090,7 +1091,7 @@ async function addCustomerReviews(parent, product) {
     <div class="review-status" role="status" aria-live="polite"></div>
     <p class="review-status">Reviews are checked before publication. Please review only products you have actually purchased or used.</p>
   `;
-  section.append(heading, summary, list, form);
+  section.append(heading, summary, form, list);
   parent.appendChild(section);
 
   const productId = String(product.product_id || "").trim();
@@ -1132,7 +1133,17 @@ async function addCustomerReviews(parent, product) {
       list.appendChild(card);
     });
   } else {
-    summary.textContent = "No reviews yet. Be the first to share your experience.";
+    summary.textContent = "No reviews have been published for this product yet.";
+    const empty = document.createElement("p");
+    empty.className = "reviews-empty";
+    empty.textContent = "No reviews yet. Be the first to share your experience.";
+    empty.style.margin = "16px 0";
+    empty.style.padding = "16px";
+    empty.style.border = "1px solid #e5e7eb";
+    empty.style.borderRadius = "8px";
+    empty.style.color = "#666";
+    empty.style.background = "#fafafa";
+    list.appendChild(empty);
   }
   applyReviewStructuredData(reviews);
 
