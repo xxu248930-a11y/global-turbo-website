@@ -44,6 +44,12 @@
     "model": "3054E",
     "oem": "1104D-44TA3054C",
     "image": "/media/ScreenShot_2027-01-02_163105_601.png",
+    "images": [
+      "/media/ScreenShot_2027-01-02_163129_744.png",
+      "/media/ScreenShot_2027-01-02_163139_296.png",
+      "/media/ScreenShot_2027-01-02_163148_482.png",
+      "/media/ScreenShot_2027-01-02_163157_800.png"
+    ],
     "product_id": "general-products/garrett"
   },
   {
