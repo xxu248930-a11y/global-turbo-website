@@ -60,6 +60,48 @@ async function getBrandName(context, product, requestUrl) {
   return getBrandFallback(brand);
 }
 
+async function getApprovedProductReviews(context, product) {
+  const kv = context.env && context.env.PRODUCT_RESEARCH;
+  const productId = String(product && product.product_id || "").trim();
+  if (!kv || typeof kv.list !== "function" || !productId) return [];
+
+  try {
+    const digest = await crypto.subtle.digest(
+      "SHA-256",
+      new TextEncoder().encode(productId)
+    );
+    const productKey = Array.from(new Uint8Array(digest))
+      .map((byte) => byte.toString(16).padStart(2, "0"))
+      .join("");
+    const prefix = "review:approved:" + productKey + ":";
+    const result = await kv.list({ prefix, limit: 100 });
+    const reviews = [];
+
+    for (const key of result.keys || []) {
+      const item = await kv.get(key.name, { type: "json" });
+      if (!item) continue;
+      const rating = Number(item.rating);
+      const name = String(item.name || "").trim();
+      const review = String(item.review || "").trim();
+      if (
+        item.status === "approved" &&
+        Number.isInteger(rating) && rating >= 1 && rating <= 5 &&
+        name && review
+      ) {
+        reviews.push({
+          name: name.slice(0, 80),
+          rating,
+          review: review.slice(0, 2000),
+          created_at: String(item.created_at || "")
+        });
+      }
+    }
+    return reviews.sort((a, b) => b.created_at.localeCompare(a.created_at));
+  } catch (error) {
+    return [];
+  }
+}
+
 async function getSavedProductResearch(context, product, brandName) {
   const kv = context.env && context.env.PRODUCT_RESEARCH;
   if (!kv || typeof kv.get !== "function") return null;
@@ -347,6 +389,7 @@ export async function onRequest(context) {
   let product = null;
   let brandName = "";
   let savedResearch = null;
+  let approvedReviews = [];
 
   if (isProductPage) {
     const type = requestUrl.searchParams.get("type") || "turbo";
@@ -383,6 +426,7 @@ export async function onRequest(context) {
               product,
               brandName
             );
+            approvedReviews = await getApprovedProductReviews(context, product);
           }
         }
       } catch (error) {
@@ -459,6 +503,31 @@ export async function onRequest(context) {
             "url": canonicalUrl.href,
           };
 
+          if (approvedReviews.length) {
+            const averageRating = approvedReviews.reduce(
+              (sum, item) => sum + item.rating, 0
+            ) / approvedReviews.length;
+            structuredData.aggregateRating = {
+              "@type": "AggregateRating",
+              "ratingValue": Number(averageRating.toFixed(2)),
+              "reviewCount": approvedReviews.length,
+              "bestRating": 5,
+              "worstRating": 1
+            };
+            structuredData.review = approvedReviews.slice(0, 20).map((item) => ({
+              "@type": "Review",
+              "author": { "@type": "Person", "name": item.name },
+              ...(item.created_at ? { "datePublished": item.created_at.slice(0, 10) } : {}),
+              "reviewBody": item.review,
+              "reviewRating": {
+                "@type": "Rating",
+                "ratingValue": item.rating,
+                "bestRating": 5,
+                "worstRating": 1
+              }
+            }));
+          }
+
           const jsonLd = JSON.stringify(structuredData)
             .replace(/</g, "\\u003c");
 
@@ -473,7 +542,7 @@ export async function onRequest(context) {
           );
 
           element.append(
-            `<script type="application/ld+json">${jsonLd}</script>`,
+            `<script id="product-jsonld" type="application/ld+json">${jsonLd}</script>`,
             { html: true }
           );
         }
