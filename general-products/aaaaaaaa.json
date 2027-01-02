@@ -1,13 +1,19 @@
 {
-  "name": "aaaaaaaa",
+  "name": "CAT C15 Construction machinery engine",
   "main_category": "homepage-categories/test-new-category.json",
   "subcategory": "homepage-subcategories/test-category.json",
-  "brand": "qqq",
-  "model": " K27 ",
-  "oem": "55455555",
-  "image": "/media/微信图片_20260903154316_3008_4-1.jpg",
+  "brand": "CAT",
+  "model": "C15",
+  "image": "/media/ScreenShot_2027-01-02_153353_987.png",
+  "images": [
+    "/media/ScreenShot_2027-01-02_153520_449.png",
+    "/media/ScreenShot_2027-01-02_153559_796.png",
+    "/media/ScreenShot_2027-01-02_153615_738.png",
+    "/media/ScreenShot_2027-01-02_153631_926.png",
+    "/media/ScreenShot_2027-01-02_153645_222.png"
+  ],
   "origin": "中国",
   "condition": "13",
-  "description": "jjjjjjjjjjjjjjjjjj",
+  "description": " Item | Spec \nConfiguration | Inline 6, direct injection, turbocharged-aftercooled (TA) |\nDisplacement | 15.2 L (928 in³), bore × stroke 137 × 171 mm |\nPower | 354–433 kW (475–580 hp) @ 1800–2100 rpm |\nPeak torque | 2,655 N·m (1,958 lb-ft) @ 1400 rpm |\nCompression / rotation | 17.0:1 / counter-clockwise viewed from flywheel |\nTypical machine | Cat 374 excavator (361 kW net @ 1700 rpm), large drill rigs, crushing plants |",
   "whatsapp": "8617377554610"
 }
