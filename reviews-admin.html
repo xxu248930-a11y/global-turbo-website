@@ -3,70 +3,38 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Review Moderation | Global Turbo Supplier</title>
+<title>Review Moderation Instructions | YumingCorp</title>
 <style>
-*{box-sizing:border-box}body{margin:0;background:#f5f6f8;color:#292d33;font-family:Arial,Helvetica,sans-serif}
-main{max-width:980px;margin:40px auto;padding:24px;background:#fff;border:1px solid #e5e7eb;border-radius:10px}
-h1{font-size:24px;margin-top:0}.hint{color:#667085;font-size:14px;line-height:1.6}
-.toolbar{display:flex;gap:10px;flex-wrap:wrap;margin:20px 0}
-input{flex:1;min-width:240px;padding:12px;border:1px solid #ccd2da;border-radius:5px}
-button{border:0;border-radius:5px;padding:11px 16px;background:#e32630;color:#fff;font-weight:700;cursor:pointer}
-button.secondary{background:#475467}button.reject{background:#667085}
-.review{border:1px solid #e5e7eb;border-radius:7px;padding:16px;margin:12px 0}
-.review h3{font-size:16px;margin:0 0 8px}.stars{color:#d99a19}.review p{line-height:1.6;overflow-wrap:anywhere}
-.actions{display:flex;gap:8px}.status{font-size:13px;color:#475467;margin:10px 0}
-@media(max-width:600px){main{margin:12px;padding:16px}.toolbar{display:grid}.toolbar input{min-width:0}}
+*{box-sizing:border-box}body{margin:0;background:#f5f6f8;color:#252a31;font-family:Arial,Helvetica,sans-serif;line-height:1.65}
+main{max-width:850px;margin:36px auto;padding:26px;background:#fff;border:1px solid #e5e7eb;border-radius:10px}
+h1{font-size:24px;margin:0 0 12px}h2{font-size:18px;margin:24px 0 8px;color:#b4232c}
+.note{background:#fff7ed;border-left:4px solid #e58b27;padding:12px 15px;margin:18px 0}
+code{background:#f1f3f5;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere}
+li{margin:8px 0}.muted{color:#667085;font-size:14px}
 </style>
 </head>
 <body>
 <main>
 <h1>Customer Review Moderation</h1>
-<p class="hint">Enter the private REVIEW_ADMIN_TOKEN configured in Cloudflare Pages. Pending reviews are visible only to an authorized administrator. Approve only genuine customer feedback. Never approve fabricated or incentivized ratings.</p>
-<div class="toolbar">
-<input id="token" type="password" placeholder="Admin token" autocomplete="off">
-<button id="load">Load Pending Reviews</button>
-</div>
-<div id="status" class="status" role="status"></div>
-<div id="reviews"></div>
+<p>Customer reviews are stored privately until you approve them. This page does not expose pending reviews or provide public approval controls.</p>
+<div class="note"><strong>Important:</strong> Do not create a public no-password approval page. Anyone who can approve reviews could publish fake or malicious content.</div>
+<h2>Where to review submissions</h2>
+<ol>
+<li>Open your Cloudflare dashboard and select the YumingCorp Pages project.</li>
+<li>Open <strong>Workers & Pages</strong> → your Pages project → <strong>Settings</strong> → <strong>Bindings</strong> (or the section where the <code>PRODUCT_RESEARCH</code> KV namespace is connected).</li>
+<li>Open the linked KV namespace in Cloudflare Storage & Databases → KV.</li>
+<li>Find keys beginning with <code>review:pending:</code>. Open each value and check the product name, reviewer name, rating, and review text.</li>
+</ol>
+<h2>Approve a genuine review</h2>
+<ol>
+<li>Copy the complete JSON value of the pending record.</li>
+<li>In the same KV namespace, create a new key using the same suffix, changing only the prefix from <code>review:pending:</code> to <code>review:approved:</code>.</li>
+<li>In the copied JSON value, remove the <code>product_key</code> property and its value. Keep the other fields unchanged. You may change <code>status</code> to <code>approved</code> and add an <code>approved_at</code> timestamp.</li>
+<li>Save the new approved key, then delete the original pending key.</li>
+</ol>
+<h2>Reject a review</h2>
+<p>Delete its <code>review:pending:</code> key. Do not create an approved key.</p>
+<p class="muted">Only publish genuine customer feedback. The product page reads approved reviews only; rating/review structured data is intended to appear only when approved reviews exist.</p>
 </main>
-<script>
-"use strict";
-const tokenInput=document.getElementById("token");
-const statusBox=document.getElementById("status");
-const list=document.getElementById("reviews");
-async function api(body){
- const response=await fetch("/api/reviews",{method:"POST",headers:{"Content-Type":"application/json","Authorization":"Bearer "+tokenInput.value},body:JSON.stringify(body)});
- const data=await response.json();
- if(!response.ok)throw new Error(data.message||"Request failed");
- return data;
-}
-async function load(){
- list.innerHTML="";
- statusBox.textContent="Loading...";
- try{
-  const data=await api({action:"admin_list"});
-  if(!data.reviews.length){statusBox.textContent="There are no pending reviews.";return;}
-  statusBox.textContent=data.reviews.length+" pending review(s).";
-  data.reviews.forEach(item=>{
-   const card=document.createElement("article");card.className="review";
-   const title=document.createElement("h3");title.textContent=item.product_name||"Product";
-   const meta=document.createElement("div");meta.className="stars";meta.textContent="★".repeat(Number(item.rating))+"☆".repeat(5-Number(item.rating))+" · "+(item.name||"Customer");
-   const date=document.createElement("div");date.className="hint";date.textContent=item.created_at||"";
-   const body=document.createElement("p");body.textContent=item.review||"";
-   const actions=document.createElement("div");actions.className="actions";
-   const approve=document.createElement("button");approve.textContent="Approve";
-   approve.addEventListener("click",()=>moderate(item.storage_key,"approve",card));
-   const reject=document.createElement("button");reject.className="reject";reject.textContent="Reject";
-   reject.addEventListener("click",()=>moderate(item.storage_key,"reject",card));
-   actions.append(approve,reject);card.append(title,meta,date,body,actions);list.appendChild(card);
-  });
- }catch(error){statusBox.textContent=error.message;}
-}
-async function moderate(key,action,card){
- try{await api({action,storage_key:key});card.remove();statusBox.textContent="Review "+(action==="approve"?"approved and published.":"rejected and removed.");}
- catch(error){statusBox.textContent=error.message;}
-}
-document.getElementById("load").addEventListener("click",load);
-</script>
 </body>
 </html>
