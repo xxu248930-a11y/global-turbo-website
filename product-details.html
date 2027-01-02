@@ -1475,7 +1475,6 @@ function renderProduct(product, type, relatedProducts) {
   const minimumOrder = product.minimum_order_quantity || product.min_order_quantity || product.moq || "1 Piece";
   addInfoRow(summary, "Minimum Order Quantity (MOQ)", minimumOrder);
   addInfoRow(summary, "Availability", "In Stock");
-  addInfoRow(summary, "Price", "The final price varies depending on order quantity. Please contact us for a quotation.");
 
   if (type === "cummins") {
     addInfoRow(summary, "Engine Series", product.series);
@@ -1503,6 +1502,9 @@ function renderProduct(product, type, relatedProducts) {
     addInfoRow(summary, "Main Category", formatCategory(product.main_category));
     addInfoRow(summary, "Subcategory", formatCategory(product.subcategory));
   }
+
+  // Keep the long quotation text as the final information row.
+  addInfoRow(summary, "Price", "The final price varies depending on order quantity. Please contact us for a quotation.");
 
   const quote = document.createElement("a");
   quote.className = "quote-button";
