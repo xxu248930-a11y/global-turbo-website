@@ -203,10 +203,11 @@ nav a:hover{color:var(--red)}
 .overview-toggle:hover{background:#e52b2b;color:#fff}
 .overview-text{
   font-size:14px;
-  line-height:1.75;
+  line-height:1.45;
   color:#555;
-  white-space:pre-wrap;
+  white-space:pre-line;
   overflow-wrap:anywhere;
+  margin:0;
 }
 .section{margin-top:45px}
 .section h2{
@@ -580,9 +581,14 @@ function addOverview(parent, description, seoIntro) {
   const text = document.createElement("div");
   text.className = "overview-text";
 
-  const descriptionText = typeof description === "string"
+  const rawDescriptionText = typeof description === "string"
     ? description
     : JSON.stringify(description, null, 2);
+  // Remove empty spacer lines while preserving intentional single line breaks.
+  const descriptionText = rawDescriptionText
+    .replace(/\r\n?/g, "\n")
+    .replace(/\n[ \t]*\n+/g, "\n")
+    .trim();
 
   text.textContent = descriptionText;
   text.style.fontSize = getDescriptionFontSize(descriptionText);
