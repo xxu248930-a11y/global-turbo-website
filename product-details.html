@@ -1152,7 +1152,7 @@ async function addCustomerReviews(parent, product, reviewSummaryTarget) {
       list.appendChild(card);
     });
   } else {
-    summary.innerHTML = '<span class="reviews-stars" aria-label="No ratings yet">☆☆☆☆☆</span><span>No reviews have been published for this product yet.</span>';
+    summary.innerHTML = '<span class="reviews-stars" aria-hidden="true">★★★★★</span><span>No reviews have been published for this product yet.</span>';
     const empty = document.createElement("p");
     empty.className = "reviews-empty";
     empty.textContent = "No reviews yet. Be the first to share your experience.";
