@@ -375,7 +375,23 @@ footer{
 
 
 /* Product research panel */
-.research-panel{margin-top:34px;padding:24px;border:1px solid var(--border);border-radius:9px;background:#fff}
+/* Customer reviews */
+.reviews-section{margin-top:42px;padding:26px;border:1px solid var(--border);border-radius:9px;background:#fff}
+.reviews-section h2{font-size:21px;margin:0 0 8px;padding-left:12px;border-left:5px solid var(--red)}
+.reviews-summary{display:flex;align-items:center;gap:12px;margin:14px 0 22px}
+.reviews-stars{color:#d99a19;letter-spacing:2px;font-size:22px}
+.review-card{padding:16px 0;border-top:1px solid var(--border)}
+.review-card strong{font-size:14px}
+.review-card p{margin:8px 0 0;color:#555;line-height:1.65;overflow-wrap:anywhere}
+.review-form{display:grid;gap:12px;margin-top:22px;padding-top:20px;border-top:1px solid var(--border)}
+.review-form label{font-size:13px;font-weight:700;color:#555}
+.review-form input,.review-form textarea,.review-form select{width:100%;padding:11px;border:1px solid #d9dde3;border-radius:5px;font:inherit}
+.review-form textarea{min-height:110px;resize:vertical}
+.review-form button{justify-self:start;background:var(--red);color:#fff;border:0;border-radius:5px;padding:12px 20px;font-weight:700;cursor:pointer}
+.review-status{font-size:13px;color:#555;line-height:1.5}
+.review-honeypot{position:absolute;left:-9999px;opacity:0}
+@media(max-width:750px){.reviews-section{padding:17px}.reviews-section h2{font-size:18px}}
+\n.research-panel{margin-top:34px;padding:24px;border:1px solid var(--border);border-radius:9px;background:#fff}
 .research-panel h2{font-size:21px;margin:0 0 8px;padding-left:12px;border-left:5px solid var(--red)}
 .research-subtitle{font-size:13px;color:var(--muted);line-height:1.6;margin:0 0 18px}
 .research-table-wrap{overflow-x:auto;margin-top:14px}
@@ -1016,6 +1032,144 @@ function setProductStructuredData(product, type, seo, canonicalUrl) {
   script.textContent = JSON.stringify(schema);
 }
 
+function applyReviewStructuredData(reviews) {
+  const script = document.getElementById("product-jsonld");
+  if (!script) return;
+  let schema;
+  try { schema = JSON.parse(script.textContent || "{}"); } catch (_) { return; }
+  const valid = Array.isArray(reviews) ? reviews.filter(item =>
+    Number.isInteger(Number(item.rating)) && Number(item.rating) >= 1 &&
+    Number(item.rating) <= 5 && item.name && item.review
+  ) : [];
+  if (valid.length) {
+    const average = valid.reduce((sum, item) => sum + Number(item.rating), 0) / valid.length;
+    schema.aggregateRating = {
+      "@type": "AggregateRating",
+      "ratingValue": Number(average.toFixed(2)),
+      "reviewCount": valid.length,
+      "bestRating": 5,
+      "worstRating": 1
+    };
+    schema.review = valid.slice(0, 20).map(item => ({
+      "@type": "Review",
+      "author": { "@type": "Person", "name": String(item.name).slice(0, 80) },
+      "datePublished": String(item.created_at || "").slice(0, 10),
+      "reviewBody": String(item.review).slice(0, 2000),
+      "reviewRating": {
+        "@type": "Rating",
+        "ratingValue": Number(item.rating),
+        "bestRating": 5,
+        "worstRating": 1
+      }
+    }));
+  } else {
+    delete schema.aggregateRating;
+    delete schema.review;
+  }
+  script.textContent = JSON.stringify(schema);
+}
+
+async function addCustomerReviews(parent, product) {
+  const section = document.createElement("section");
+  section.className = "reviews-section";
+  section.id = "customer-reviews";
+  const heading = document.createElement("h2");
+  heading.textContent = "Customer Reviews";
+  const summary = document.createElement("div");
+  summary.className = "reviews-summary";
+  const list = document.createElement("div");
+  const form = document.createElement("form");
+  form.className = "review-form";
+  form.innerHTML = `
+    <h3>Write a Review</h3>
+    <div><label for="review-name">Your Name</label><input id="review-name" name="name" maxlength="80" required autocomplete="name"></div>
+    <div><label for="review-rating">Your Rating</label><select id="review-rating" name="rating" required><option value="">Select a rating</option><option value="5">★★★★★ - Excellent</option><option value="4">★★★★☆ - Very Good</option><option value="3">★★★☆☆ - Good</option><option value="2">★★☆☆☆ - Fair</option><option value="1">★☆☆☆☆ - Poor</option></select></div>
+    <div><label for="review-text">Your Review</label><textarea id="review-text" name="review" minlength="10" maxlength="2000" required placeholder="Share your experience with this product..."></textarea></div>
+    <div class="review-honeypot" aria-hidden="true"><label>Website<input name="website" tabindex="-1" autocomplete="off"></label></div>
+    <button type="submit">Submit Review</button>
+    <div class="review-status" role="status" aria-live="polite"></div>
+    <p class="review-status">Reviews are checked before publication. Please review only products you have actually purchased or used.</p>
+  `;
+  section.append(heading, summary, list, form);
+  parent.appendChild(section);
+
+  const productId = String(product.product_id || "").trim();
+  if (!productId) {
+    summary.textContent = "Reviews are not available for this legacy product URL.";
+    form.hidden = true;
+    return;
+  }
+
+  let reviews = [];
+  try {
+    const response = await fetch("/api/reviews?product_id=" + encodeURIComponent(productId), { cache: "no-store" });
+    const data = await response.json();
+    if (!response.ok) throw new Error(data.message || "Unable to load reviews.");
+    reviews = Array.isArray(data.reviews) ? data.reviews : [];
+  } catch (error) {
+    summary.textContent = "Customer reviews are temporarily unavailable.";
+  }
+
+  if (reviews.length) {
+    const average = reviews.reduce((sum, item) => sum + Number(item.rating || 0), 0) / reviews.length;
+    summary.innerHTML = '<span class="reviews-stars">' + "★".repeat(Math.round(average)) + "☆".repeat(5 - Math.round(average)) + '</span><strong>' + average.toFixed(1) + '/5</strong><span>' + reviews.length + ' verified published review(s)</span>';
+    reviews.forEach(item => {
+      const card = document.createElement("article");
+      card.className = "review-card";
+      const meta = document.createElement("div");
+      const stars = document.createElement("span");
+      stars.className = "reviews-stars";
+      stars.textContent = "★".repeat(Number(item.rating)) + "☆".repeat(5 - Number(item.rating));
+      const author = document.createElement("strong");
+      author.textContent = " " + String(item.name || "Customer");
+      const date = document.createElement("span");
+      date.className = "review-status";
+      date.textContent = item.created_at ? " · " + new Date(item.created_at).toLocaleDateString() : "";
+      const body = document.createElement("p");
+      body.textContent = String(item.review || "");
+      meta.append(stars, author, date);
+      card.append(meta, body);
+      list.appendChild(card);
+    });
+  } else {
+    summary.textContent = "No reviews yet. Be the first to share your experience.";
+  }
+  applyReviewStructuredData(reviews);
+
+  form.addEventListener("submit", async event => {
+    event.preventDefault();
+    const status = form.querySelector(".review-status");
+    const button = form.querySelector("button[type=submit]");
+    const formData = new FormData(form);
+    button.disabled = true;
+    button.textContent = "Submitting...";
+    status.textContent = "";
+    try {
+      const response = await fetch("/api/reviews", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          product_id: productId,
+          product_name: product.name || "",
+          name: formData.get("name"),
+          rating: Number(formData.get("rating")),
+          review: formData.get("review"),
+          website: formData.get("website")
+        })
+      });
+      const data = await response.json();
+      if (!response.ok) throw new Error(data.message || "Submission failed.");
+      status.textContent = data.message || "Thank you. Your review is awaiting approval.";
+      form.reset();
+    } catch (error) {
+      status.textContent = error.message || "Unable to submit your review.";
+    } finally {
+      button.disabled = false;
+      button.textContent = "Submit Review";
+    }
+  });
+}
+
 
 /* AUTOMATIC PRODUCT RESEARCH
    Loads a saved result first. The server searches only when no saved result exists. */
@@ -1380,6 +1534,7 @@ function renderProduct(product, type, relatedProducts) {
   // All product families receive the same research/specification section;
   // type-specific facts are rendered only when the product data contains them.
   addProductResearchPanel(content, product, type, serverResearchSummary);
+  addCustomerReviews(content, product);
 }
 
 /* NORMALIZE LEGACY PRODUCT NAMES
