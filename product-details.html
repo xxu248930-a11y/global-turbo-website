@@ -1512,10 +1512,7 @@ function renderProduct(product, type, relatedProducts) {
     addInfoRow(summary, "Warranty", product.warranty);
   }
 
-  if (type === "general-product") {
-    addInfoRow(summary, "Main Category", formatCategory(product.main_category));
-    addInfoRow(summary, "Subcategory", formatCategory(product.subcategory));
-  }
+
 
   // Keep the long quotation text as the final information row.
   addInfoRow(summary, "Price", "The final price varies depending on order quantity. Please contact us for a quotation.");
