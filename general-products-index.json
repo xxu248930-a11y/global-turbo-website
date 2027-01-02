@@ -33,12 +33,18 @@
     "product_id": "general-products/garrett"
   },
   {
-    "name": "Holset HX35 Turbocharger",
+    "name": "Caterpillar C18-765HP, manufactured in September 2023, brand-new unit (China Stage III emission standard).",
     "main_category": "homepage-categories/test-new-category.json",
     "subcategory": "homepage-subcategories/test-category.json",
-    "brand": "收藏收藏",
-    "model": " K27 ",
-    "image": "/media/微信截图_20250906100056-1.jpg",
+    "brand": "CAT",
+    "model": "C18",
+    "oem": "3591886",
+    "image": "/media/ScreenShot_2027-01-02_154926_740.png",
+    "images": [
+      "/media/ScreenShot_2027-01-02_154903_219.png",
+      "/media/ScreenShot_2027-01-02_154939_449.png",
+      "/media/ScreenShot_2027-01-02_155733_385.png"
+    ],
     "product_id": "general-products/holset-hx35-turbocharger"
   },
   {
