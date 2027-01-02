@@ -68,6 +68,25 @@
     "product_id": "general-products/holset-hx35-turbocharger"
   },
   {
+    "name": "Komatsu WD600-3, SAA6D170E-3 engine assembly",
+    "main_category": "homepage-categories/test-new-category.json",
+    "subcategory": "homepage-subcategories/test-subcategory-2.json",
+    "brand": "Komatsu ",
+    "model": "WD600-3",
+    "image": "/media/微信图片_2027-01-02_174030_905.jpg",
+    "images": [
+      "/media/微信图片_2027-01-02_174044_568.jpg",
+      "/media/微信图片_2027-01-02_174048_369.jpg",
+      "/media/微信图片_2027-01-02_174052_603.jpg",
+      "/media/微信图片_2027-01-02_174056_370.jpg",
+      "/media/微信图片_2027-01-02_174100_256.jpg",
+      "/media/微信图片_2027-01-02_174104_169.jpg",
+      "/media/微信图片_2027-01-02_174107_530.jpg",
+      "/media/微信图片_2027-01-02_174111_258.jpg"
+    ],
+    "product_id": "general-products/komatsu-wd600-3-saa6d170e-3-engine-assembly"
+  },
+  {
     "name": "Komatsu 200-7 6D102 Engine. Brand new, original, made by Komatsu (Japan). Komatsu PC200-7 SAA6D102E-2 Engine Assembly #EngineAssembly #ExcavatorPartsSpecialist #OriginalImport",
     "main_category": "homepage-categories/test-new-category.json",
     "subcategory": "homepage-subcategories/test-subcategory-2.json",
