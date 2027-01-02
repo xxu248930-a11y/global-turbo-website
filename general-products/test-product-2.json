@@ -1,12 +1,13 @@
 {
-  "name": "test-product-2",
+  "name": "Komatsu 200-7 6D102 Engine. Brand new, original, made by Komatsu (Japan). Komatsu PC200-7 SAA6D102E-2 Engine Assembly #EngineAssembly #ExcavatorPartsSpecialist #OriginalImport",
   "main_category": "homepage-categories/test-new-category.json",
   "subcategory": "homepage-subcategories/test-subcategory-2.json",
-  "brand": "Test Brand",
-  "model": "TEST-002",
-  "oem": "TEST002",
-  "image": "/media/微信截图_20250906100056.jpg",
+  "brand": "Komatsu",
+  "model": "SAA6D",
+  "oem": "26430069",
   "images": [
-    "/media/A_preview-2.png"
+    "/media/ScreenShot_2027-01-02_170752_042.png",
+    "/media/ScreenShot_2027-01-02_170802_270.png",
+    "/media/ScreenShot_2027-01-02_170812_919.png"
   ]
 }
