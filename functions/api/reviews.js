@@ -66,34 +66,8 @@ export async function onRequestPost({ request, env }) {
   let body;
   try { body = await request.json(); } catch (_) { return json({ message: "Invalid request." }, 400); }
 
-  const action = clean(body.action, 30);
-  const token = String(request.headers.get("Authorization") || "").replace(/^Bearer\s+/i, "");
-  const adminToken = String(env.REVIEW_ADMIN_TOKEN || "");
-
-  if (action === "admin_list" || action === "approve" || action === "reject") {
-    if (!adminToken || token !== adminToken) return json({ message: "Unauthorized." }, 401);
-    if (action === "admin_list") {
-      const result = await env.PRODUCT_RESEARCH.list({ prefix: "review:pending:", limit: 100 });
-      const reviews = [];
-      for (const key of result.keys || []) {
-        const item = await env.PRODUCT_RESEARCH.get(key.name, { type: "json" });
-        if (item) reviews.push({ ...item, storage_key: key.name });
-      }
-      return json({ reviews });
-    }
-    const storageKey = clean(body.storage_key, 500);
-    if (!storageKey.startsWith("review:pending:")) return json({ message: "Invalid review reference." }, 400);
-    const review = await env.PRODUCT_RESEARCH.get(storageKey, { type: "json" });
-    if (!review) return json({ message: "Review not found." }, 404);
-    if (action === "approve") {
-      const targetKey = "review:approved:" + review.product_key + ":" + review.id;
-      const approved = { ...review, status: "approved", approved_at: new Date().toISOString() };
-      delete approved.product_key;
-      await env.PRODUCT_RESEARCH.put(targetKey, JSON.stringify(approved));
-    }
-    await env.PRODUCT_RESEARCH.delete(storageKey);
-    return json({ success: true });
-  }
+  // Moderation is intentionally disabled through the public API. Use the private Cloudflare KV dashboard.
+  if (body.action) return json({ message: "Admin actions are disabled. Please moderate reviews in the Cloudflare KV dashboard." }, 403);
 
   // Honeypot field: silently accept bots without storing a review.
   if (clean(body.website, 200)) return json({ success: true, message: "Thank you. Your review has been submitted for moderation." });
