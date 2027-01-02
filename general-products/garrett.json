@@ -1,12 +1,9 @@
 {
-  "name": "Garrett",
+  "name": "Perkins 1104D-44TA3054C",
   "main_category": "homepage-categories/test-new-category.json",
   "subcategory": "homepage-subcategories/test-subcategory-2.json",
-  "brand": "收藏收藏",
-  "model": "TEST-002",
-  "oem": "55455555",
-  "image": "/media/微信截图_20250906100056-3.jpg",
-  "images": [
-    "/media/微信截图_20250906100056-2.jpg"
-  ]
+  "brand": "Perkins",
+  "model": "3054E",
+  "oem": "1104D-44TA3054C",
+  "image": "/media/ScreenShot_2027-01-02_163105_601.png"
 }
