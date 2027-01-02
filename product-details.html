@@ -386,6 +386,9 @@ footer{
 .customer-review-display{margin-top:8px;padding-top:8px;border-top:1px solid var(--border)}
 .customer-review-display h2{font-size:13px;line-height:1.35;font-weight:700;margin:0 0 4px;padding:0;border:0;color:#555}
 .reviews-summary{display:flex;align-items:center;flex-wrap:wrap;gap:7px;margin:4px 0 8px;font-size:12px;color:#666}
+.review-meta-row{display:flex;align-items:center;flex-wrap:wrap;gap:18px;margin:2px 0 3px;font-size:11px;line-height:1.35;color:#555}
+.review-meta-item{display:inline-flex;align-items:center;gap:4px;white-space:nowrap}
+.review-meta-item strong{color:#222;font-size:11px;font-weight:700}
 .reviews-stars{display:inline-block;color:#e32636;letter-spacing:2px;font-size:18px;line-height:1;text-shadow:0 1px 0 #ffd6da,0 0 7px rgba(227,38,54,.22);}
 .review-card{padding:16px 0;border-top:1px solid var(--border)}
 .review-card strong{font-size:14px}
@@ -1084,7 +1087,7 @@ function applyReviewStructuredData(reviews) {
   script.textContent = JSON.stringify(schema);
 }
 
-async function addCustomerReviews(parent, product, reviewSummaryTarget) {
+async function addCustomerReviews(parent, product, reviewSummaryTarget, minimumOrder) {
   const section = document.createElement("section");
   section.className = "reviews-section";
   section.id = "customer-reviews";
@@ -1093,6 +1096,10 @@ async function addCustomerReviews(parent, product, reviewSummaryTarget) {
   heading.textContent = "Customer Reviews";
   const summary = document.createElement("div");
   summary.className = "reviews-summary";
+  const metaRow = document.createElement("div");
+  metaRow.className = "review-meta-row";
+  metaRow.innerHTML = '<span class="review-meta-item">Minimum Order Quantity (MOQ): <strong></strong></span><span class="review-meta-item">Availability: <strong>In Stock</strong></span>';
+  metaRow.querySelector(".review-meta-item:first-child strong").textContent = String(minimumOrder || "1 Piece");
   const list = document.createElement("div");
   list.className = "reviews-list";
   const form = document.createElement("form");
@@ -1112,7 +1119,7 @@ async function addCustomerReviews(parent, product, reviewSummaryTarget) {
   // The review-writing form remains in the lower review area of the page.
   const display = document.createElement("div");
   display.className = "customer-review-display";
-  display.append(heading, summary, list);
+  display.append(heading, summary, metaRow, list);
   if (reviewSummaryTarget) {
     reviewSummaryTarget.appendChild(display);
   } else {
@@ -1481,8 +1488,7 @@ function renderProduct(product, type, relatedProducts) {
   addInfoRow(summary, modelLabel, product.model);
   addInfoRow(summary, "OEM Number", product.oem || product.oem_number || product.oem_number_1);
   const minimumOrder = product.minimum_order_quantity || product.min_order_quantity || product.moq || "1 Piece";
-  addInfoRow(summary, "Minimum Order Quantity (MOQ)", minimumOrder);
-  addInfoRow(summary, "Availability", "In Stock");
+
 
   if (type === "cummins") {
     addInfoRow(summary, "Engine Series", product.series);
@@ -1573,7 +1579,7 @@ function renderProduct(product, type, relatedProducts) {
   // All product families receive the same research/specification section;
   // type-specific facts are rendered only when the product data contains them.
   addProductResearchPanel(content, product, type, serverResearchSummary);
-  addCustomerReviews(content, product, summary);
+  addCustomerReviews(content, product, summary, minimumOrder);
 }
 
 /* NORMALIZE LEGACY PRODUCT NAMES
