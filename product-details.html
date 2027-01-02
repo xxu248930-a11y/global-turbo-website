@@ -381,7 +381,6 @@ footer{
 .reviews-section h2{font-size:21px;margin:0 0 8px;padding-left:12px;border-left:5px solid var(--red)}
 .reviews-summary{display:flex;align-items:center;gap:12px;margin:14px 0 22px}
 .reviews-stars{color:#d99a19;letter-spacing:2px;font-size:22px}
-.reviews-decoration{color:#d99a19;letter-spacing:3px;font-size:23px;line-height:1;margin:12px 0 4px;text-shadow:0 1px 1px rgba(160,105,0,.12)}
 .review-card{padding:16px 0;border-top:1px solid var(--border)}
 .review-card strong{font-size:14px}
 .review-card p{margin:8px 0 0;color:#555;line-height:1.65;overflow-wrap:anywhere}
@@ -1098,11 +1097,8 @@ async function addCustomerReviews(parent, product) {
     <div class="review-status" role="status" aria-live="polite"></div>
     <p class="review-status">Reviews are checked before publication. Please review only products you have actually purchased or used.</p>
   `;
-  const decorativeStars = document.createElement("div");
-  decorativeStars.className = "reviews-decoration";
-  decorativeStars.textContent = "★★★★★";
-  decorativeStars.setAttribute("aria-hidden", "true");
-  section.append(heading, decorativeStars, summary, form, list);
+  // The reviews section shows stars only when they belong to real, published customer ratings.
+  section.append(heading, summary, form, list);
   parent.appendChild(section);
 
   const productId = String(product.product_id || "").trim();
@@ -1460,14 +1456,25 @@ function renderProduct(product, type, relatedProducts) {
   const summary = document.createElement("div");
   summary.className = "product-summary";
 
+  // Keep the core commercial/product information in the same order for all five product families.
+  const modelLabel = type === "cummins"
+    ? "Engine Model"
+    : type === "turbo"
+      ? "Turbocharger Model"
+      : type === "machinery-part"
+        ? "Machinery Model"
+        : type === "engine-part"
+          ? "Engine Part Model"
+          : "Product Model";
   addInfoRow(summary, "Brand", brandName);
-  addInfoRow(summary, "Availability", "In Stock");
-  addInfoRow(summary, "Price", "The final price varies depending on order quantity. Please contact us for a quotation.");
+  addInfoRow(summary, modelLabel, product.model);
+  addInfoRow(summary, "OEM Number", product.oem || product.oem_number || product.oem_number_1);
   const minimumOrder = product.minimum_order_quantity || product.min_order_quantity || product.moq || "1 Piece";
   addInfoRow(summary, "Minimum Order Quantity (MOQ)", minimumOrder);
+  addInfoRow(summary, "Availability", "In Stock");
+  addInfoRow(summary, "Price", "The final price varies depending on order quantity. Please contact us for a quotation.");
 
   if (type === "cummins") {
-    addInfoRow(summary, "Engine Model", product.model);
     addInfoRow(summary, "Engine Series", product.series);
     addInfoRow(summary, "Engine Type", product.engine_type);
     addInfoRow(summary, "Displacement", product.displacement);
@@ -1479,14 +1486,11 @@ function renderProduct(product, type, relatedProducts) {
     addInfoRow(summary, "Bore × Stroke", product.bore_stroke);
     addInfoRow(summary, "Package Dimensions (L × W × H)", product.package_dimensions);
     addInfoRow(summary, "Wet Weight", product.wet_weight);
-    addInfoRow(summary, "OEM Number", product.oem);
     addInfoRow(summary, "Engine Power", product.power);
   } else {
-    addInfoRow(summary, "Model", product.model);
     addInfoRow(summary, "Engine Series", product.series);
     addInfoRow(summary, "Engine Power", product.power);
     addInfoRow(summary, "Machinery Model", product.machine_model);
-    addInfoRow(summary, "OEM Number", product.oem);
     addInfoRow(summary, "Origin", product.origin);
     addInfoRow(summary, "Condition", product.condition);
     addInfoRow(summary, "Warranty", product.warranty);
