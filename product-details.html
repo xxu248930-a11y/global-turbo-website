@@ -975,13 +975,11 @@ function setProductStructuredData(product, type, seo, canonicalUrl) {
     "description": fullDescription,
     "image": images,
     "url": canonicalUrl,
-    "brand": { "@type": "Brand", "name": seo.brand || "Global Turbo Supplier" },
-    "offers": {
-      "@type": "Offer",
-      "url": canonicalUrl,
-      "availability": "https://schema.org/InStock"
-    }
+    "brand": { "@type": "Brand", "name": seo.brand || "Global Turbo Supplier" }
   };
+
+  // Do not publish an Offer without a genuine price. A quote-based product
+  // must not be assigned an invented price just to trigger a Google rich result.
 
   // SKU is an actual SKU when supplied; otherwise preserve the backend product ID.
   const sku = getSeoText(product.sku) || getSeoText(product.product_id);
@@ -1288,6 +1286,9 @@ function renderProduct(product, type, relatedProducts) {
 
   addInfoRow(summary, "Brand", brandName);
   addInfoRow(summary, "Availability", "In Stock");
+  addInfoRow(summary, "Price", "The final price varies depending on order quantity. Please contact us for a quotation.");
+  const minimumOrder = product.minimum_order_quantity || product.min_order_quantity || product.moq || "1 Piece";
+  addInfoRow(summary, "Minimum Order Quantity (MOQ)", minimumOrder);
 
   if (type === "cummins") {
     addInfoRow(summary, "Engine Model", product.model);
