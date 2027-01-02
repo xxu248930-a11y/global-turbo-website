@@ -13,10 +13,14 @@ header .inner,main{max-width:1080px;margin:auto}
 .brand{font-size:13px;font-weight:700;letter-spacing:.08em;color:#b4232c;text-transform:uppercase}
 h1{font-size:25px;margin:5px 0 0}
 main{padding:24px}
+#login{max-width:480px;background:#fff;border:1px solid #e3e7ec;border-radius:10px;padding:22px;margin:12px 0}
+#password{display:block;width:100%;padding:12px;border:1px solid #cbd2da;border-radius:6px;font-size:16px;margin:10px 0}
+button{border:0;border-radius:6px;padding:10px 15px;font-weight:700;cursor:pointer}
+button:disabled{opacity:.55;cursor:wait}
+#loginButton,#refresh{background:#252d38;color:#fff}
+#loginStatus{color:#b4232c;font-size:14px;margin-top:8px}
 .toolbar{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:18px}
 #status{color:#667085;font-size:14px}
-button{border:0;border-radius:6px;padding:10px 15px;font-weight:700;cursor:pointer}
-#refresh{background:#252d38;color:#fff}
 .review{background:#fff;border:1px solid #e3e7ec;border-radius:10px;padding:18px;margin:0 0 14px;box-shadow:0 2px 8px rgba(20,30,45,.04)}
 .review-top{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 .product{font-weight:700;font-size:16px}
@@ -29,103 +33,110 @@ button{border:0;border-radius:6px;padding:10px 15px;font-weight:700;cursor:point
 .empty,.error{background:#fff;border:1px solid #e3e7ec;border-radius:10px;padding:24px;color:#667085}
 .error{color:#b4232c}
 .small{font-size:12px;color:#667085}
+#moderation{display:none}
 @media(max-width:600px){main{padding:15px}.review{padding:14px}h1{font-size:21px}}
 </style>
 </head>
 <body>
 <header><div class="inner"><div class="brand">YumingCorp · Administration</div><h1>Customer Review Moderation</h1></div></header>
 <main>
-  <div class="toolbar">
-    <div><strong>Pending reviews</strong><div id="status" aria-live="polite">Loading…</div></div>
-    <button id="refresh" type="button">Refresh</button>
-  </div>
-  <section id="reviews" aria-live="polite"><div class="empty">Loading pending reviews…</div></section>
-  <p class="small">Only approve genuine feedback from customers who have purchased or used the product. Approved reviews are published on the matching product page.</p>
+  <section id="login">
+    <strong>Administrator sign-in</strong>
+    <p class="small">Enter your private administrator password to view and moderate customer reviews.</p>
+    <input id="password" type="password" autocomplete="current-password" placeholder="Administrator password" aria-label="Administrator password">
+    <button id="loginButton" type="button">Sign in</button>
+    <div id="loginStatus" role="status"></div>
+  </section>
+  <section id="moderation">
+    <div class="toolbar">
+      <div><strong>Pending reviews</strong><div id="status" aria-live="polite">Loading…</div></div>
+      <div><button id="refresh" type="button">Refresh</button> <button id="logout" type="button">Sign out</button></div>
+    </div>
+    <section id="reviews" aria-live="polite"><div class="empty">Loading pending reviews…</div></section>
+    <p class="small">Only approve genuine feedback from customers who have purchased or used the product. Approved reviews are published on the matching product page.</p>
+  </section>
 </main>
 <script>
-const list = document.getElementById("reviews");
-const statusLine = document.getElementById("status");
-const refreshButton = document.getElementById("refresh");
+const list=document.getElementById("reviews");
+const statusLine=document.getElementById("status");
+const refreshButton=document.getElementById("refresh");
+const passwordInput=document.getElementById("password");
+const loginBox=document.getElementById("login");
+const moderation=document.getElementById("moderation");
+const loginStatus=document.getElementById("loginStatus");
+let adminPassword="";
 
-function make(tag, className, text) {
-  const node = document.createElement(tag);
-  if (className) node.className = className;
-  if (text !== undefined) node.textContent = text;
-  return node;
+function make(tag,className,text){const node=document.createElement(tag);if(className)node.className=className;if(text!==undefined)node.textContent=text;return node}
+
+async function api(path,options={}){
+  const headers=new Headers(options.headers||{});
+  headers.set("x-review-admin-password",adminPassword);
+  return fetch(path,{...options,headers,credentials:"same-origin",cache:"no-store"});
 }
 
-async function loadReviews() {
-  refreshButton.disabled = true;
-  statusLine.textContent = "Loading pending reviews…";
-  list.replaceChildren(make("div", "empty", "Loading pending reviews…"));
-  try {
-    const response = await fetch("/api/reviews/admin", {
-      method: "GET",
-      credentials: "same-origin",
-      cache: "no-store"
-    });
-    const data = await response.json();
-    if (!response.ok) throw new Error(data.message || "Could not load reviews.");
-    list.replaceChildren();
-    const reviews = Array.isArray(data.reviews) ? data.reviews : [];
-    statusLine.textContent = reviews.length + " awaiting review";
-    if (!reviews.length) {
-      list.append(make("div", "empty", "There are no pending reviews."));
-    }
-    if (data.truncated) {
-      list.append(make("div", "error", "The list reached its safety limit. Please review the displayed items before refreshing."));
-    }
-    for (const item of reviews) {
-      const card = make("article", "review");
-      const top = make("div", "review-top");
-      top.append(make("div", "product", item.product_name));
-      top.append(make("div", "small", item.created_at ? new Date(item.created_at).toLocaleString() : ""));
-      card.append(top);
-      card.append(make("div", "meta", "Customer: " + item.name + " · Product ID: " + item.product_id));
-      card.append(make("div", "stars", "★".repeat(Math.max(0, Math.min(5, item.rating))) + "☆".repeat(5 - Math.max(0, Math.min(5, item.rating)))));
-      card.append(make("p", "review-text", item.review));
-      const actions = make("div", "actions");
-      const approve = make("button", "approve", "Approve");
-      const reject = make("button", "reject", "Reject");
-      approve.type = reject.type = "button";
-      approve.addEventListener("click", () => moderate(item.key, "approve", approve, reject));
-      reject.addEventListener("click", () => moderate(item.key, "reject", approve, reject));
-      actions.append(approve, reject);
-      card.append(actions);
-      list.append(card);
-    }
-  } catch (error) {
-    statusLine.textContent = "Unable to load";
-    list.replaceChildren(make("div", "error", error.message + " If you are not signed in, open this page through your Cloudflare Access login."));
-  } finally {
-    refreshButton.disabled = false;
+async function signIn(){
+  const candidate=passwordInput.value;
+  if(!candidate){loginStatus.textContent="Please enter the administrator password.";return}
+  adminPassword=candidate;
+  loginStatus.textContent="Checking password…";
+  document.getElementById("loginButton").disabled=true;
+  try{
+    const response=await api("/api/reviews/admin");
+    const data=await response.json();
+    if(!response.ok)throw new Error(data.message||"Sign-in failed.");
+    loginBox.style.display="none";
+    moderation.style.display="block";
+    passwordInput.value="";
+    renderReviews(data);
+  }catch(error){adminPassword="";loginStatus.textContent=error.message}
+  finally{document.getElementById("loginButton").disabled=false}
+}
+
+function renderReviews(data){
+  list.replaceChildren();
+  const reviews=Array.isArray(data.reviews)?data.reviews:[];
+  statusLine.textContent=reviews.length+" awaiting review";
+  if(!reviews.length)list.append(make("div","empty","There are no pending reviews."));
+  if(data.truncated)list.append(make("div","error","The list reached its safety limit. Please review the displayed items before refreshing."));
+  for(const item of reviews){
+    const card=make("article","review");
+    const top=make("div","review-top");
+    top.append(make("div","product",item.product_name));
+    top.append(make("div","small",item.created_at?new Date(item.created_at).toLocaleString():""));
+    card.append(top);
+    card.append(make("div","meta","Customer: "+item.name+" · Product ID: "+item.product_id));
+    const rating=Math.max(0,Math.min(5,item.rating));
+    card.append(make("div","stars","★".repeat(rating)+"☆".repeat(5-rating)));
+    card.append(make("p","review-text",item.review));
+    const actions=make("div","actions");
+    const approve=make("button","approve","Approve");
+    const reject=make("button","reject","Reject");
+    approve.type=reject.type="button";
+    approve.addEventListener("click",()=>moderate(item.key,"approve",approve,reject));
+    reject.addEventListener("click",()=>moderate(item.key,"reject",approve,reject));
+    actions.append(approve,reject);card.append(actions);list.append(card);
   }
 }
 
-async function moderate(key, action, approveButton, rejectButton) {
-  const question = action === "approve"
-    ? "Approve and publish this review?"
-    : "Reject and permanently delete this pending review?";
-  if (!window.confirm(question)) return;
-  approveButton.disabled = rejectButton.disabled = true;
-  try {
-    const response = await fetch("/api/reviews/admin", {
-      method: "POST",
-      credentials: "same-origin",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ key, action })
-    });
-    const data = await response.json();
-    if (!response.ok) throw new Error(data.message || "Moderation failed.");
-    await loadReviews();
-  } catch (error) {
-    window.alert(error.message);
-    approveButton.disabled = rejectButton.disabled = false;
-  }
+async function loadReviews(){
+  refreshButton.disabled=true;statusLine.textContent="Loading pending reviews…";
+  try{const response=await api("/api/reviews/admin");const data=await response.json();if(!response.ok)throw new Error(data.message||"Could not load reviews.");renderReviews(data)}
+  catch(error){statusLine.textContent="Unable to load";list.replaceChildren(make("div","error",error.message))}
+  finally{refreshButton.disabled=false}
 }
 
-refreshButton.addEventListener("click", loadReviews);
-loadReviews();
+async function moderate(key,action,approveButton,rejectButton){
+  const question=action==="approve"?"Approve and publish this review?":"Reject and permanently delete this pending review?";
+  if(!window.confirm(question))return;
+  approveButton.disabled=rejectButton.disabled=true;
+  try{const response=await api("/api/reviews/admin",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({key,action})});const data=await response.json();if(!response.ok)throw new Error(data.message||"Moderation failed.");await loadReviews()}
+  catch(error){window.alert(error.message);approveButton.disabled=rejectButton.disabled=false}
+}
+
+document.getElementById("loginButton").addEventListener("click",signIn);
+passwordInput.addEventListener("keydown",event=>{if(event.key==="Enter")signIn()});
+refreshButton.addEventListener("click",loadReviews);
+document.getElementById("logout").addEventListener("click",()=>{adminPassword="";moderation.style.display="none";loginBox.style.display="block";loginStatus.textContent="Signed out.";});
 </script>
 </body>
 </html>
