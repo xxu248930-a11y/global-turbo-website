@@ -1,7 +1,7 @@
 {
   "name": "Perkins 1104D-44TA3054C",
   "main_category": "homepage-categories/test-new-category.json",
-  "subcategory": "homepage-subcategories/test-subcategory-2.json",
+  "subcategory": "homepage-subcategories/perkins.json",
   "brand": "Perkins",
   "model": "3054E",
   "oem": "1104D-44TA3054C",
