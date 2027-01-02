@@ -3,38 +3,129 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Review Moderation Instructions | YumingCorp</title>
+<meta name="robots" content="noindex,nofollow">
+<title>Customer Review Moderation | YumingCorp</title>
 <style>
-*{box-sizing:border-box}body{margin:0;background:#f5f6f8;color:#252a31;font-family:Arial,Helvetica,sans-serif;line-height:1.65}
-main{max-width:850px;margin:36px auto;padding:26px;background:#fff;border:1px solid #e5e7eb;border-radius:10px}
-h1{font-size:24px;margin:0 0 12px}h2{font-size:18px;margin:24px 0 8px;color:#b4232c}
-.note{background:#fff7ed;border-left:4px solid #e58b27;padding:12px 15px;margin:18px 0}
-code{background:#f1f3f5;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere}
-li{margin:8px 0}.muted{color:#667085;font-size:14px}
+*{box-sizing:border-box}
+body{margin:0;background:#f4f6f8;color:#202733;font-family:Arial,Helvetica,sans-serif;line-height:1.55}
+header{background:#fff;border-bottom:1px solid #e5e8ec;padding:20px 24px}
+header .inner,main{max-width:1080px;margin:auto}
+.brand{font-size:13px;font-weight:700;letter-spacing:.08em;color:#b4232c;text-transform:uppercase}
+h1{font-size:25px;margin:5px 0 0}
+main{padding:24px}
+.toolbar{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:18px}
+#status{color:#667085;font-size:14px}
+button{border:0;border-radius:6px;padding:10px 15px;font-weight:700;cursor:pointer}
+#refresh{background:#252d38;color:#fff}
+.review{background:#fff;border:1px solid #e3e7ec;border-radius:10px;padding:18px;margin:0 0 14px;box-shadow:0 2px 8px rgba(20,30,45,.04)}
+.review-top{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.product{font-weight:700;font-size:16px}
+.meta{color:#667085;font-size:13px;margin-top:5px}
+.stars{color:#d99a19;letter-spacing:2px;font-size:18px;margin:12px 0}
+.review-text{white-space:pre-wrap;overflow-wrap:anywhere;margin:8px 0 16px}
+.actions{display:flex;gap:9px}
+.approve{background:#18794e;color:#fff}
+.reject{background:#fff;color:#b4232c;border:1px solid #e2b9bd}
+.empty,.error{background:#fff;border:1px solid #e3e7ec;border-radius:10px;padding:24px;color:#667085}
+.error{color:#b4232c}
+.small{font-size:12px;color:#667085}
+@media(max-width:600px){main{padding:15px}.review{padding:14px}h1{font-size:21px}}
 </style>
 </head>
 <body>
+<header><div class="inner"><div class="brand">YumingCorp · Administration</div><h1>Customer Review Moderation</h1></div></header>
 <main>
-<h1>Customer Review Moderation</h1>
-<p>Customer reviews are stored privately until you approve them. This page does not expose pending reviews or provide public approval controls.</p>
-<div class="note"><strong>Important:</strong> Do not create a public no-password approval page. Anyone who can approve reviews could publish fake or malicious content.</div>
-<h2>Where to review submissions</h2>
-<ol>
-<li>Open your Cloudflare dashboard and select the YumingCorp Pages project.</li>
-<li>Open <strong>Workers & Pages</strong> → your Pages project → <strong>Settings</strong> → <strong>Bindings</strong> (or the section where the <code>PRODUCT_RESEARCH</code> KV namespace is connected).</li>
-<li>Open the linked KV namespace in Cloudflare Storage & Databases → KV.</li>
-<li>Find keys beginning with <code>review:pending:</code>. Open each value and check the product name, reviewer name, rating, and review text.</li>
-</ol>
-<h2>Approve a genuine review</h2>
-<ol>
-<li>Copy the complete JSON value of the pending record.</li>
-<li>In the same KV namespace, create a new key using the same suffix, changing only the prefix from <code>review:pending:</code> to <code>review:approved:</code>.</li>
-<li>In the copied JSON value, remove the <code>product_key</code> property and its value. Keep the other fields unchanged. You may change <code>status</code> to <code>approved</code> and add an <code>approved_at</code> timestamp.</li>
-<li>Save the new approved key, then delete the original pending key.</li>
-</ol>
-<h2>Reject a review</h2>
-<p>Delete its <code>review:pending:</code> key. Do not create an approved key.</p>
-<p class="muted">Only publish genuine customer feedback. The product page reads approved reviews only; rating/review structured data is intended to appear only when approved reviews exist.</p>
+  <div class="toolbar">
+    <div><strong>Pending reviews</strong><div id="status" aria-live="polite">Loading…</div></div>
+    <button id="refresh" type="button">Refresh</button>
+  </div>
+  <section id="reviews" aria-live="polite"><div class="empty">Loading pending reviews…</div></section>
+  <p class="small">Only approve genuine feedback from customers who have purchased or used the product. Approved reviews are published on the matching product page.</p>
 </main>
+<script>
+const list = document.getElementById("reviews");
+const statusLine = document.getElementById("status");
+const refreshButton = document.getElementById("refresh");
+
+function make(tag, className, text) {
+  const node = document.createElement(tag);
+  if (className) node.className = className;
+  if (text !== undefined) node.textContent = text;
+  return node;
+}
+
+async function loadReviews() {
+  refreshButton.disabled = true;
+  statusLine.textContent = "Loading pending reviews…";
+  list.replaceChildren(make("div", "empty", "Loading pending reviews…"));
+  try {
+    const response = await fetch("/api/reviews/admin", {
+      method: "GET",
+      credentials: "same-origin",
+      cache: "no-store"
+    });
+    const data = await response.json();
+    if (!response.ok) throw new Error(data.message || "Could not load reviews.");
+    list.replaceChildren();
+    const reviews = Array.isArray(data.reviews) ? data.reviews : [];
+    statusLine.textContent = reviews.length + " awaiting review";
+    if (!reviews.length) {
+      list.append(make("div", "empty", "There are no pending reviews."));
+    }
+    if (data.truncated) {
+      list.append(make("div", "error", "The list reached its safety limit. Please review the displayed items before refreshing."));
+    }
+    for (const item of reviews) {
+      const card = make("article", "review");
+      const top = make("div", "review-top");
+      top.append(make("div", "product", item.product_name));
+      top.append(make("div", "small", item.created_at ? new Date(item.created_at).toLocaleString() : ""));
+      card.append(top);
+      card.append(make("div", "meta", "Customer: " + item.name + " · Product ID: " + item.product_id));
+      card.append(make("div", "stars", "★".repeat(Math.max(0, Math.min(5, item.rating))) + "☆".repeat(5 - Math.max(0, Math.min(5, item.rating)))));
+      card.append(make("p", "review-text", item.review));
+      const actions = make("div", "actions");
+      const approve = make("button", "approve", "Approve");
+      const reject = make("button", "reject", "Reject");
+      approve.type = reject.type = "button";
+      approve.addEventListener("click", () => moderate(item.key, "approve", approve, reject));
+      reject.addEventListener("click", () => moderate(item.key, "reject", approve, reject));
+      actions.append(approve, reject);
+      card.append(actions);
+      list.append(card);
+    }
+  } catch (error) {
+    statusLine.textContent = "Unable to load";
+    list.replaceChildren(make("div", "error", error.message + " If you are not signed in, open this page through your Cloudflare Access login."));
+  } finally {
+    refreshButton.disabled = false;
+  }
+}
+
+async function moderate(key, action, approveButton, rejectButton) {
+  const question = action === "approve"
+    ? "Approve and publish this review?"
+    : "Reject and permanently delete this pending review?";
+  if (!window.confirm(question)) return;
+  approveButton.disabled = rejectButton.disabled = true;
+  try {
+    const response = await fetch("/api/reviews/admin", {
+      method: "POST",
+      credentials: "same-origin",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ key, action })
+    });
+    const data = await response.json();
+    if (!response.ok) throw new Error(data.message || "Moderation failed.");
+    await loadReviews();
+  } catch (error) {
+    window.alert(error.message);
+    approveButton.disabled = rejectButton.disabled = false;
+  }
+}
+
+refreshButton.addEventListener("click", loadReviews);
+loadReviews();
+</script>
 </body>
 </html>
