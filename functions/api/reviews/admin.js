@@ -9,75 +9,22 @@ function json(data, status = 200) {
   });
 }
 
-function decodeBase64Url(value) {
-  const normalized = value.replace(/-/g, "+").replace(/_/g, "/");
-  const padded = normalized + "=".repeat((4 - normalized.length % 4) % 4);
-  const binary = atob(padded);
-  return Uint8Array.from(binary, (char) => char.charCodeAt(0));
-}
-
-function decodeJsonPart(value) {
-  return JSON.parse(new TextDecoder().decode(decodeBase64Url(value)));
-}
-
-async function verifyAccess(request, env) {
-  const teamDomain = String(env.REVIEW_ACCESS_TEAM_DOMAIN || "").trim().replace(/\/$/, "");
-  const audience = String(env.REVIEW_ACCESS_AUD || "").trim();
-  const allowedEmail = String(env.REVIEW_ADMIN_EMAIL || "").trim().toLowerCase();
-  const token = request.headers.get("cf-access-jwt-assertion");
-
-  if (!teamDomain || !audience || !allowedEmail || !token) return false;
-
-  try {
-    const parts = token.split(".");
-    if (parts.length !== 3) return false;
-
-    const header = decodeJsonPart(parts[0]);
-    const payload = decodeJsonPart(parts[1]);
-    if (header.alg !== "RS256" || !header.kid) return false;
-
-    const now = Math.floor(Date.now() / 1000);
-    const tokenAudiences = Array.isArray(payload.aud) ? payload.aud : [payload.aud];
-    if (
-      payload.iss !== teamDomain ||
-      !tokenAudiences.includes(audience) ||
-      !Number.isFinite(payload.exp) ||
-      payload.exp <= now ||
-      (payload.nbf !== undefined && Number(payload.nbf) > now + 60) ||
-      String(payload.email || "").trim().toLowerCase() !== allowedEmail
-    ) return false;
-
-    const certsResponse = await fetch(teamDomain + "/cdn-cgi/access/certs", {
-      headers: { "Accept": "application/json" },
-      cf: { cacheTtl: 300, cacheEverything: true }
-    });
-    if (!certsResponse.ok) return false;
-    const certs = await certsResponse.json();
-    const jwk = (certs.keys || []).find((key) => key.kid === header.kid && key.kty === "RSA");
-    if (!jwk) return false;
-
-    const publicKey = await crypto.subtle.importKey(
-      "jwk",
-      jwk,
-      { name: "RSASSA-PKCS1-v1_5", hash: "SHA-256" },
-      false,
-      ["verify"]
-    );
-    const signedContent = new TextEncoder().encode(parts[0] + "." + parts[1]);
-    return await crypto.subtle.verify(
-      "RSASSA-PKCS1-v1_5",
-      publicKey,
-      decodeBase64Url(parts[2]),
-      signedContent
-    );
-  } catch (_) {
-    return false;
+function safeEqual(a, b) {
+  const left = new TextEncoder().encode(String(a));
+  const right = new TextEncoder().encode(String(b));
+  let diff = left.length ^ right.length;
+  const length = Math.max(left.length, right.length);
+  for (let i = 0; i < length; i++) {
+    diff |= (left[i % (left.length || 1)] || 0) ^ (right[i % (right.length || 1)] || 0);
   }
+  return diff === 0;
 }
 
 async function requireAdmin(request, env) {
-  if (!await verifyAccess(request, env)) {
-    return json({ message: "Access denied. Sign in with the authorized administrator account." }, 403);
+  const expected = String(env.REVIEW_ADMIN_PASSWORD || "");
+  const supplied = String(request.headers.get("x-review-admin-password") || "");
+  if (expected.length < 20 || !supplied || !safeEqual(supplied, expected)) {
+    return json({ message: "Administrator password is incorrect or not configured." }, 401);
   }
   if (!env.PRODUCT_RESEARCH || typeof env.PRODUCT_RESEARCH.list !== "function") {
     return json({ message: "Review storage is not connected." }, 503);
