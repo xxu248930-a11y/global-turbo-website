@@ -1152,17 +1152,8 @@ async function addCustomerReviews(parent, product, reviewSummaryTarget) {
       list.appendChild(card);
     });
   } else {
-    summary.innerHTML = '<span class="reviews-stars" aria-hidden="true">★★★★★</span><span>No reviews have been published for this product yet.</span>';
-    const empty = document.createElement("p");
-    empty.className = "reviews-empty";
-    empty.textContent = "No reviews yet. Be the first to share your experience.";
-    empty.style.margin = "12px 0";
-    empty.style.padding = "14px";
-    empty.style.border = "1px solid #e5e7eb";
-    empty.style.borderRadius = "8px";
-    empty.style.color = "#666";
-    empty.style.background = "#fafafa";
-    list.appendChild(empty);
+    // Show five solid decorative gold stars only; do not display empty-review messages here.
+    summary.innerHTML = '<span class="reviews-stars" aria-hidden="true">★★★★★</span>';
   }
   applyReviewStructuredData(reviews);
 
