@@ -1,0 +1,16 @@
+{
+  "name": "Brand new, original Caterpillar 305.5E2 / C2.4 engine assembly. #Caterpillar #EngineAssembly",
+  "main_category": "homepage-categories/test-new-category.json",
+  "subcategory": "homepage-subcategories/test-category.json",
+  "brand": "CAT",
+  "model": "305",
+  "image": "/media/ScreenShot_2027-01-02_162454_735.png",
+  "images": [
+    "/media/ScreenShot_2027-01-02_162524_976.png",
+    "/media/ScreenShot_2027-01-02_162537_240.png",
+    "/media/ScreenShot_2027-01-02_162546_512.png",
+    "/media/ScreenShot_2027-01-02_162556_296.png",
+    "/media/ScreenShot_2027-01-02_162609_591.png",
+    "/media/ScreenShot_2027-01-02_162622_206.png"
+  ]
+}
