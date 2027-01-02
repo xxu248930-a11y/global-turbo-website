@@ -150,6 +150,10 @@ nav a:hover{color:var(--red)}
   flex-shrink:0;
   color:var(--muted);
 }
+.info-label.emphasis{
+  color:var(--red);
+  font-weight:700;
+}
 .info-value{color:#333;overflow-wrap:anywhere}
 .quote-button{
   display:inline-block;
@@ -507,6 +511,9 @@ function addInfoRow(container, label, value) {
 
   const left = document.createElement("div");
   left.className = "info-label";
+  if (["Brand", "OEM Number", "Minimum Order Quantity (MOQ)", "Availability", "Machinery Model", "Price"].includes(label)) {
+    left.classList.add("emphasis");
+  }
   left.textContent = label;
 
   const right = document.createElement("div");
