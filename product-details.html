@@ -380,6 +380,7 @@ footer{
 .reviews-section h2{font-size:21px;margin:0 0 8px;padding-left:12px;border-left:5px solid var(--red)}
 .reviews-summary{display:flex;align-items:center;gap:12px;margin:14px 0 22px}
 .reviews-stars{color:#d99a19;letter-spacing:2px;font-size:22px}
+.reviews-decoration{color:#d99a19;letter-spacing:3px;font-size:23px;line-height:1;margin:12px 0 4px;text-shadow:0 1px 1px rgba(160,105,0,.12)}
 .review-card{padding:16px 0;border-top:1px solid var(--border)}
 .review-card strong{font-size:14px}
 .review-card p{margin:8px 0 0;color:#555;line-height:1.65;overflow-wrap:anywhere}
@@ -1091,7 +1092,11 @@ async function addCustomerReviews(parent, product) {
     <div class="review-status" role="status" aria-live="polite"></div>
     <p class="review-status">Reviews are checked before publication. Please review only products you have actually purchased or used.</p>
   `;
-  section.append(heading, summary, form, list);
+  const decorativeStars = document.createElement("div");
+  decorativeStars.className = "reviews-decoration";
+  decorativeStars.textContent = "★★★★★";
+  decorativeStars.setAttribute("aria-hidden", "true");
+  section.append(heading, decorativeStars, summary, form, list);
   parent.appendChild(section);
 
   const productId = String(product.product_id || "").trim();
